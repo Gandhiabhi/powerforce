@@ -53,19 +53,30 @@ export function QuoteForm() {
                   required
                   type="text"
                   placeholder="Your name"
-                  className="mt-1.5 w-full rounded-lg border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
+                  className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
                 />
               </div>
 
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
                   <label className="block text-sm font-medium text-foreground">Phone Number *</label>
-                  <input
-                    required
-                    type="tel"
-                    placeholder="+91 98XXX XXXXX"
-                    className="mt-1.5 w-full rounded-lg border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
-                  />
+                  <div className="mt-1.5 flex items-center overflow-hidden rounded-lg border border-slate-900/40 bg-background focus-within:border-primary">
+                    <span className="border-r border-slate-900/20 bg-slate-50 px-3 py-2.5 text-sm font-medium text-foreground">
+                      +91
+                    </span>
+                    <input
+                      required
+                      type="tel"
+                      inputMode="numeric"
+                      pattern="[0-9]{10}"
+                      maxLength={10}
+                      placeholder="98XXXXXXXX"
+                      onInput={(e) => {
+                        e.currentTarget.value = e.currentTarget.value.replace(/\D/g, "");
+                      }}
+                      className="w-full bg-transparent px-3.5 py-2.5 text-sm outline-none"
+                    />
+                  </div>
                 </div>
                 <div>
                   <label className="block text-sm font-medium text-foreground">Email Address *</label>
@@ -73,7 +84,7 @@ export function QuoteForm() {
                     required
                     type="email"
                     placeholder="you@company.com"
-                    className="mt-1.5 w-full rounded-lg border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
+                    className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
                   />
                 </div>
               </div>
@@ -83,7 +94,7 @@ export function QuoteForm() {
                 <input
                   type="text"
                   placeholder="e.g. Ahmedabad, Vadodara, Surat, Rajkot"
-                  className="mt-1.5 w-full rounded-lg border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
+                  className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
                 />
               </div>
 
@@ -92,7 +103,7 @@ export function QuoteForm() {
                 <textarea
                   rows={4}
                   placeholder="Describe your UPS, battery, stabilizer, or service requirement..."
-                  className="mt-1.5 w-full rounded-lg border bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
+                  className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
                 />
               </div>
 
