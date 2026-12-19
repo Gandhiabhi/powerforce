@@ -1,4 +1,4 @@
-﻿import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import {
   ArrowRight,
@@ -567,8 +567,10 @@ export const reviews = [
 
 export function ReviewsCarousel({
   title = "Trusted by Businesses Across Gujarat",
+  plain = false,
 }: {
   title?: string;
+  plain?: boolean;
 } = {}) {
   const [index, setIndex] = useState(0);
 
@@ -589,8 +591,8 @@ export function ReviewsCarousel({
   ];
 
   return (
-    <section className="border-t bg-muted/30 px-6 py-20">
-      <div className="mx-auto max-w-6xl">
+    <section className={plain ? "py-2" : "border-t bg-muted/30 px-6 py-20"}>
+      <div className={plain ? "" : "mx-auto max-w-6xl"}>
         <div className="max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">
             Client Feedback
