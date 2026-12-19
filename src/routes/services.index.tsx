@@ -8,7 +8,10 @@ export const Route = createFileRoute("/services/")({
       { title: "Support & Services | Powerforce Energy Solution" },
       { name: "description", content: "Keeping your power systems healthy, all year round." },
       { property: "og:title", content: "Support & Services | Powerforce Energy Solution" },
-      { property: "og:description", content: "Keeping your power systems healthy, all year round." },
+      {
+        property: "og:description",
+        content: "Keeping your power systems healthy, all year round.",
+      },
     ],
   }),
   component: ServicesPage,
@@ -29,14 +32,14 @@ function ServicesPage() {
               key={s}
               to="/services/$slug"
               params={{ slug }}
-              className={`${card} animate-fade-up flex flex-col justify-between`}
+              className={`${card} group animate-fade-up flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
             >
               <div>
                 <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
                   <img
                     src={img}
                     alt={s}
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
                 <h3 className="font-semibold text-foreground">{s}</h3>

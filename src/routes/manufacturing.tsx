@@ -6,9 +6,15 @@ export const Route = createFileRoute("/manufacturing")({
   head: () => ({
     meta: [
       { title: "Manufacturing | Powerforce Energy Solution" },
-      { name: "description", content: "Manufacturing capabilities, quality assurance and engineering infrastructure." },
+      {
+        name: "description",
+        content: "Manufacturing capabilities, quality assurance and engineering infrastructure.",
+      },
       { property: "og:title", content: "Manufacturing | Powerforce Energy Solution" },
-      { property: "og:description", content: "Manufacturing capabilities, quality assurance and engineering infrastructure." },
+      {
+        property: "og:description",
+        content: "Manufacturing capabilities, quality assurance and engineering infrastructure.",
+      },
     ],
   }),
   component: ManufacturingPage,
@@ -74,7 +80,6 @@ function ManufacturingPage() {
           </div>
         ))}
       </div>
-
     </Page>
   );
 }

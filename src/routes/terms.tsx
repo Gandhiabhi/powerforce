@@ -5,9 +5,17 @@ export const Route = createFileRoute("/terms")({
   head: () => ({
     meta: [
       { title: "Terms & Conditions | Powerforce Energy Solution" },
-      { name: "description", content: "Terms and conditions for using the Powerforce Energy Solution website and services." },
+      {
+        name: "description",
+        content:
+          "Terms and conditions for using the Powerforce Energy Solution website and services.",
+      },
       { property: "og:title", content: "Terms & Conditions | Powerforce Energy Solution" },
-      { property: "og:description", content: "Terms and conditions for using the Powerforce Energy Solution website and services." },
+      {
+        property: "og:description",
+        content:
+          "Terms and conditions for using the Powerforce Energy Solution website and services.",
+      },
     ],
   }),
   component: TermsPage,

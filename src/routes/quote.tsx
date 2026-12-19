@@ -31,8 +31,8 @@ export function QuoteForm() {
         <CheckCircle2 className="mx-auto h-12 w-12 text-primary" />
         <h2 className="mt-4 text-2xl font-bold text-foreground">Quote Request Received</h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          Thank you for contacting {company.name}. Our team will review your requirements and
-          get back to you shortly. For urgent inquiries, call {company.phones[0]}.
+          Thank you for contacting {company.name}. Our team will review your requirements and get
+          back to you shortly. For urgent inquiries, call {company.phones[0]}.
         </p>
         <button
           type="button"
@@ -47,73 +47,110 @@ export function QuoteForm() {
 
   return (
     <form onSubmit={handleSubmit} className={`${card} space-y-5`}>
-              <div>
-                <label className="block text-sm font-medium text-foreground">Full Name *</label>
-                <input
-                  required
-                  type="text"
-                  placeholder="Your name"
-                  className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
-                />
-              </div>
+      <div>
+        <label htmlFor="quote-name" className="block text-sm font-medium text-foreground">
+          Full Name *
+        </label>
+        <input
+          id="quote-name"
+          name="name"
+          required
+          type="text"
+          minLength={2}
+          maxLength={60}
+          placeholder="Your name"
+          onInput={(e) => {
+            e.currentTarget.value = e.currentTarget.value.replace(/^\s+/, "");
+          }}
+          onBlur={(e) => {
+            e.currentTarget.value = e.currentTarget.value.trim();
+          }}
+          className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
+        />
+      </div>
 
-              <div className="grid gap-4 sm:grid-cols-2">
-                <div>
-                  <label className="block text-sm font-medium text-foreground">Phone Number *</label>
-                  <div className="mt-1.5 flex items-center overflow-hidden rounded-lg border border-slate-900/40 bg-background focus-within:border-primary">
-                    <span className="border-r border-slate-900/20 bg-slate-50 px-3 py-2.5 text-sm font-medium text-foreground">
-                      +91
-                    </span>
-                    <input
-                      required
-                      type="tel"
-                      inputMode="numeric"
-                      pattern="[0-9]{10}"
-                      maxLength={10}
-                      placeholder="98XXXXXXXX"
-                      onInput={(e) => {
-                        e.currentTarget.value = e.currentTarget.value.replace(/\D/g, "");
-                      }}
-                      className="w-full bg-transparent px-3.5 py-2.5 text-sm outline-none"
-                    />
-                  </div>
-                </div>
-                <div>
-                  <label className="block text-sm font-medium text-foreground">Email Address *</label>
-                  <input
-                    required
-                    type="email"
-                    placeholder="you@company.com"
-                    className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
-                  />
-                </div>
-              </div>
+      <div className="grid gap-4 sm:grid-cols-2">
+        <div>
+          <label htmlFor="quote-phone" className="block text-sm font-medium text-foreground">
+            Phone Number *
+          </label>
+          <div className="mt-1.5 flex items-center overflow-hidden rounded-lg border border-slate-900/40 bg-background focus-within:border-primary">
+            <span className="border-r border-slate-900/20 bg-slate-50 px-3 py-2.5 text-sm font-medium text-foreground">
+              +91
+            </span>
+            <input
+              id="quote-phone"
+              name="phone"
+              required
+              type="tel"
+              inputMode="numeric"
+              pattern="[0-9]{10}"
+              maxLength={10}
+              placeholder="98XXXXXXXX"
+              onInput={(e) => {
+                e.currentTarget.value = e.currentTarget.value.replace(/\D/g, "");
+              }}
+              className="w-full bg-transparent px-3.5 py-2.5 text-sm outline-none"
+            />
+          </div>
+        </div>
+        <div>
+          <label htmlFor="quote-email" className="block text-sm font-medium text-foreground">
+            Email Address *
+          </label>
+          <input
+            id="quote-email"
+            name="email"
+            required
+            type="email"
+            minLength={5}
+            maxLength={100}
+            placeholder="you@company.com"
+            onInput={(e) => {
+              e.currentTarget.value = e.currentTarget.value.replace(/\s+/g, "");
+            }}
+            className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
+          />
+        </div>
+      </div>
 
-              <div>
-                <label className="block text-sm font-medium text-foreground">City / Location</label>
-                <input
-                  type="text"
-                  placeholder="e.g. Ahmedabad, Vadodara, Surat, Rajkot"
-                  className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
-                />
-              </div>
+      <div>
+        <label htmlFor="quote-location" className="block text-sm font-medium text-foreground">
+          City / Location
+        </label>
+        <input
+          id="quote-location"
+          name="location"
+          type="text"
+          minLength={2}
+          maxLength={100}
+          placeholder="e.g. Ahmedabad, Vadodara, Surat, Rajkot"
+          onInput={(e) => {
+            e.currentTarget.value = e.currentTarget.value.replace(/^\s+/, "");
+          }}
+          onBlur={(e) => {
+            e.currentTarget.value = e.currentTarget.value.trim();
+          }}
+          className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
+        />
+      </div>
 
-              <div>
-                <label className="block text-sm font-medium text-foreground">Requirement Details</label>
-                <textarea
-                  rows={4}
-                  placeholder="Describe your UPS, battery, stabilizer, or service requirement..."
-                  className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
-                />
-              </div>
+      <div>
+        <label className="block text-sm font-medium text-foreground">Requirement Details</label>
+        <textarea
+          rows={4}
+          placeholder="Describe your UPS, battery, stabilizer, or service requirement..."
+          className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
+        />
+      </div>
 
-              <button
-                type="submit"
-                className="rounded-full bg-primary px-7 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-primary/90"
-              >
-                Submit Quote Request
-              </button>
-            </form>
+      <button
+        type="submit"
+        className="rounded-full bg-primary px-7 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-primary/90"
+      >
+        Submit Quote Request
+      </button>
+    </form>
   );
 }
 

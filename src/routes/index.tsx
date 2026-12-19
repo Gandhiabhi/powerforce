@@ -19,9 +19,7 @@ import {
   card,
   nav,
   processSteps,
-  products,
-  productDetails,
-  productImages,
+  productCategories,
   services,
   serviceDetails,
   serviceImages,
@@ -48,7 +46,16 @@ function ProcessTimeline() {
 
   const icons = [
     /* Step 1: Assess — Detailed Power-Quality Audit & Load Analyzer */
-    <svg key="assess" viewBox="0 0 80 80" className="h-24 w-24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <svg
+      key="assess"
+      viewBox="0 0 80 80"
+      className="h-24 w-24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
       <rect x="14" y="12" width="40" height="54" rx="5" fill="currentColor" fillOpacity="0.08" />
       <rect x="26" y="7" width="16" height="9" rx="2.5" fill="#ffffff" />
       <rect x="20" y="22" width="28" height="14" rx="2.5" fill="#ffffff" />
@@ -60,8 +67,21 @@ function ProcessTimeline() {
       <path d="m64 62 7 7" strokeWidth="2.5" />
     </svg>,
     /* Step 2: Design — Detailed UPS & Battery Architecture Blueprint */
-    <svg key="design" viewBox="0 0 80 80" className="h-24 w-24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M12 14a4 4 0 0 1 4-4h38l14 14v42a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V14z" fill="currentColor" fillOpacity="0.08" />
+    <svg
+      key="design"
+      viewBox="0 0 80 80"
+      className="h-24 w-24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path
+        d="M12 14a4 4 0 0 1 4-4h38l14 14v42a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4V14z"
+        fill="currentColor"
+        fillOpacity="0.08"
+      />
       <path d="M54 10v14h14" />
       <rect x="20" y="28" width="16" height="26" rx="2.5" fill="#ffffff" />
       <path d="M24 34h8M24 39h8M26 46h4" />
@@ -71,7 +91,16 @@ function ProcessTimeline() {
       <path d="M20 60h40M20 58v4M60 58v4" strokeWidth="1.4" />
     </svg>,
     /* Step 3: Install — Detailed Commissioning, Switchgear & Load Testing */
-    <svg key="install" viewBox="0 0 80 80" className="h-24 w-24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+    <svg
+      key="install"
+      viewBox="0 0 80 80"
+      className="h-24 w-24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
       <rect x="14" y="14" width="36" height="48" rx="5" fill="currentColor" fillOpacity="0.08" />
       <rect x="21" y="21" width="22" height="12" rx="2" fill="#ffffff" />
       <path d="M25 27h6M35 27h4" />
@@ -84,8 +113,21 @@ function ProcessTimeline() {
       <circle cx="58" cy="52" r="4" fill="currentColor" fillOpacity="0.2" />
     </svg>,
     /* Step 4: Support — Detailed 24/7 Monitoring Shield & Engineer Care */
-    <svg key="support" viewBox="0 0 80 80" className="h-24 w-24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
-      <path d="M40 70s22-10 22-28V20L40 11 18 20v22c0 18 22 28 22 28z" fill="currentColor" fillOpacity="0.08" />
+    <svg
+      key="support"
+      viewBox="0 0 80 80"
+      className="h-24 w-24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path
+        d="M40 70s22-10 22-28V20L40 11 18 20v22c0 18 22 28 22 28z"
+        fill="currentColor"
+        fillOpacity="0.08"
+      />
       <path d="M26 38v-3a14 14 0 0 1 28 0v3" />
       <rect x="22" y="36" width="6" height="11" rx="2.5" fill="#ffffff" />
       <rect x="52" y="36" width="6" height="11" rx="2.5" fill="#ffffff" />
@@ -114,8 +156,9 @@ function ProcessTimeline() {
           const textBlock = (
             <div className={`space-y-2.5 ${textOnRight ? "md:text-left" : "md:text-right"}`}>
               <span
-                className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white transition-colors duration-300 ${active ? "bg-primary" : "bg-slate-300"
-                  }`}
+                className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white transition-colors duration-300 ${
+                  active ? "bg-primary" : "bg-slate-300"
+                }`}
               >
                 {idx + 1}
               </span>
@@ -125,18 +168,16 @@ function ProcessTimeline() {
           );
           const iconBlock = (
             <div
-              className={`flex items-center justify-center transition-colors duration-300 ${active ? "text-primary" : "text-slate-300"
-                }`}
+              className={`flex items-center justify-center transition-colors duration-300 ${
+                active ? "text-primary" : "text-slate-300"
+              }`}
             >
               {icons[idx]}
             </div>
           );
 
           return (
-            <div
-              key={s.step}
-              className="grid items-center gap-8 md:grid-cols-2 md:gap-20"
-            >
+            <div key={s.step} className="grid items-center gap-8 md:grid-cols-2 md:gap-20">
               <div className={textOnRight ? "md:order-1" : "md:order-2"}>{iconBlock}</div>
               <div className={textOnRight ? "md:order-2" : "md:order-1"}>{textBlock}</div>
             </div>
@@ -149,73 +190,80 @@ function ProcessTimeline() {
 
 function PortfolioCards() {
   const items = [
-    [
-      "/products/$slug",
-      "online-ups",
-      "Online UPS Systems",
-      "1 kVA – 500 kVA double-conversion UPS from Vertiv (Liebert), Hitachi Hi-Rel, APC, Delta, and BPE.",
-    ],
-    [
-      "/products/$slug",
-      "smf-batteries",
-      "SMF, Tubular & Lithium Batteries",
-      "Exide SMF VRLA (7Ah–65Ah), PowerSafe Plus, Hitachi, Vertiv, and Chloride backup batteries.",
-    ],
-    [
-      "/products/$slug",
-      "servo-stabilizers",
-      "Servo Voltage Stabilizers",
-      "10 kVA – 500 kVA single & three-phase air/oil-cooled stabilizers for machinery and IT loads.",
-    ],
-    [
-      "/products/$slug",
-      "inverters",
-      "Inverters & DC Chargers",
-      "Pure sine wave inverters (1–5 kVA) from Genus & Luminous, plus Stallion DSP battery chargers.",
-    ],
-    [
-      "/solutions/$slug",
-      "data-center-industrial",
-      "Data Centre & Industrial",
-      "Vertiv EXL S1 (300–1200 kW), Trinergy Cube, server racks, and LV/HT electrical turnkey projects.",
-    ],
-    [
-      "/services/$slug",
-      "ups-hire",
-      "1–500 kVA UPS Hire & AMC",
-      "Temporary UPS rental for events & outages, plus 24/7 breakdown support and remote monitoring.",
-    ],
-  ] as const;
+    {
+      to: "/products/ups" as const,
+      img: "/products/online-ups.jpg",
+      title: "Online UPS Systems",
+      desc: "1 kVA – 500 kVA double-conversion UPS from Vertiv (Liebert), Hitachi Hi-Rel, APC, Delta, and BPE.",
+    },
+    {
+      to: "/products/battery" as const,
+      img: "/products/smf-batteries.jpg",
+      title: "SMF, Tubular & Lithium Batteries",
+      desc: "Exide SMF VRLA (7Ah–65Ah), PowerSafe Plus, Hitachi, Vertiv, and Chloride backup batteries.",
+    },
+    {
+      to: "/products/servo-stabilizer" as const,
+      img: "/products/servo-stabilizers.jpg",
+      title: "Servo Voltage Stabilizers",
+      desc: "10 kVA – 500 kVA single & three-phase air/oil-cooled stabilizers for machinery and IT loads.",
+    },
+    {
+      to: "/products/inverter" as const,
+      img: "/products/inverters.jpg",
+      title: "Inverters & DC Chargers",
+      desc: "Pure sine wave inverters (1–5 kVA) from Genus & Luminous, plus Stallion DSP battery chargers.",
+    },
+    {
+      to: "/solutions/$slug" as const,
+      slug: "data-center-industrial",
+      img: "/solutions/data-center-industrial.jpg",
+      title: "Data Centre & Industrial",
+      desc: "Vertiv EXL S1 (300–1200 kW), Trinergy Cube, server racks, and LV/HT electrical turnkey projects.",
+    },
+    {
+      to: "/services/$slug" as const,
+      slug: "ups-hire",
+      img: "/services/ups-hire.jpg",
+      title: "1–500 kVA UPS Hire & AMC",
+      desc: "Temporary UPS rental for events & outages, plus 24/7 breakdown support and remote monitoring.",
+    },
+  ];
+  const cardClass = `${card} group animate-fade-up flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`;
 
   return (
     <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {items.map(([to, slug, title, desc]) => {
-        const imgMap: Record<string, string> = {
-          "online-ups": "/products/online-ups.jpg",
-          "smf-batteries": "/products/smf-batteries.jpg",
-          "servo-stabilizers": "/products/servo-stabilizers.jpg",
-          inverters: "/products/inverters.jpg",
-          "data-center-industrial": "/products/industrial-ups.jpg",
-          "ups-hire": "/services/ups-hire.jpg",
-        };
-        const img = imgMap[slug] ?? "/products/online-ups.jpg";
-        return (
-          <Link
-            key={`${to}-${slug}`}
-            to={to}
-            params={{ slug }}
-            className={`${card} animate-fade-up flex flex-col justify-between`}
-          >
+      {items.map((item) => {
+        const inner = (
+          <>
             <div>
               <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
-                <img src={img} alt={title} className="h-full w-full object-cover" />
+                <img
+                  src={item.img}
+                  alt={item.title}
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                />
               </div>
-              <h3 className="text-lg font-semibold text-foreground">{title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{desc}</p>
+              <h3 className="text-lg font-semibold text-foreground">{item.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
             </div>
             <p className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary">
               Explore <ArrowRight className="h-3.5 w-3.5" />
             </p>
+          </>
+        );
+        return "slug" in item ? (
+          <Link
+            key={`${item.to}-${item.slug}`}
+            to={item.to}
+            params={{ slug: item.slug }}
+            className={cardClass}
+          >
+            {inner}
+          </Link>
+        ) : (
+          <Link key={item.to} to={item.to} className={cardClass}>
+            {inner}
           </Link>
         );
       })}
@@ -274,14 +322,17 @@ function Index() {
             </div>
 
             {/* Right Column: 3D Realistic Animated UPS & Battery System (No Card) */}
-            <div className="relative mx-auto w-full max-w-3xl lg:col-span-6 lg:mt-[74px] lg:ml-auto lg:mr-0 lg:-translate-x-40">
+            <div className="relative mx-auto w-full max-w-3xl lg:col-span-6 lg:mt-[89px] lg:ml-auto lg:mr-0 lg:-translate-x-[191px]">
               <video
+                ref={(el) => {
+                  if (el) el.playbackRate = 0.5;
+                }}
                 src="/hero-animation.mp4"
                 autoPlay
                 loop
                 muted
                 playsInline
-                className="h-auto w-full mix-blend-multiply brightness-105 contrast-105 lg:scale-[1.75] [mask-image:radial-gradient(ellipse_at_center,black_70%,transparent_100%)]"
+                className="h-auto w-full mix-blend-multiply brightness-115 contrast-115 lg:scale-[1.75] [mask-image:radial-gradient(ellipse_at_center,black_75%,transparent_100%)]"
               />
             </div>
           </div>
@@ -392,7 +443,7 @@ function Index() {
                 Exide: { src: "/logo/exide.png", scale: "scale-125" },
                 Delta: { src: "/logo/delta.png", scale: "scale-110" },
                 BPE: { src: "/logo/BPE.png", scale: "scale-110" },
-                Comtech: { src: "/logo/comptech.png", scale: "scale-105" },
+                Comtech: { src: "/logo/comtech.svg", scale: "scale-105" },
                 Chloride: { src: "/logo/Chloride.png", scale: "scale-150" },
                 Genus: { src: "/logo/genus.png", scale: "scale-90" },
                 Luminous: { src: "/logo/luminous.png", scale: "scale-105" },
@@ -440,35 +491,27 @@ function Index() {
             </Link>
           </div>
           <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {products.slice(0, 4).map((item) => {
-              const slug = slugify(item);
-              const img = productImages[slug] ?? "/products/online-ups.jpg";
-              const summary =
-                productDetails[slug]?.summary ??
-                "Reliable power-backup and conditioning equipment from Powerforce.";
-              return (
-                <Link
-                  key={item}
-                  to="/products/$slug"
-                  params={{ slug }}
-                  className={`${card} animate-fade-up flex flex-col justify-between p-5`}
-                >
-                  <div>
-                    <div className="mb-3 aspect-[4/3] w-full overflow-hidden rounded-xl bg-gradient-to-b from-[#d6dadb] via-[#e2e5e7] to-[#eceeef]">
-                      <img
-                        src={img}
-                        alt={item}
-                        className="mx-auto h-full w-auto object-contain [mask-image:linear-gradient(to_right,transparent,black_18%,black_82%,transparent)]"
-                      />
-                    </div>
-                    <h3 className="font-semibold text-foreground">{item}</h3>
-                    <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
-                      {summary}
-                    </p>
+            {productCategories.map((cat) => (
+              <Link
+                key={cat.slug}
+                to={`/products/${cat.slug}` as "/products/ups"}
+                className={`${card} group animate-fade-up flex flex-col justify-between p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
+              >
+                <div>
+                  <div className="mb-3 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-xl bg-white p-2">
+                    <img
+                      src={cat.image}
+                      alt={cat.name}
+                      className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                    />
                   </div>
-                </Link>
-              );
-            })}
+                  <h3 className="font-semibold text-foreground">{cat.name}</h3>
+                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
+                    {cat.description}
+                  </p>
+                </div>
+              </Link>
+            ))}
           </div>
         </div>
       </section>
@@ -502,11 +545,15 @@ function Index() {
                   key={item}
                   to="/services/$slug"
                   params={{ slug }}
-                  className={`${card} animate-fade-up flex flex-col justify-between p-5`}
+                  className={`${card} group animate-fade-up flex flex-col justify-between p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
                 >
                   <div>
                     <div className="mb-3 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
-                      <img src={img} alt={item} className="h-full w-full object-cover" />
+                      <img
+                        src={img}
+                        alt={item}
+                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
                     </div>
                     <h3 className="font-semibold text-foreground">{item}</h3>
                     <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
@@ -597,9 +644,7 @@ export function ReviewsCarousel({
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">
             Client Feedback
           </p>
-          <h2 className="mt-2 text-3xl font-bold text-foreground">
-            {title}
-          </h2>
+          <h2 className="mt-2 text-3xl font-bold text-foreground">{title}</h2>
         </div>
 
         <div className="relative mt-10 flex items-center gap-3">
@@ -655,6 +700,3 @@ export function ReviewsCarousel({
     </section>
   );
 }
-
-
-

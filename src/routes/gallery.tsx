@@ -5,9 +5,15 @@ export const Route = createFileRoute("/gallery")({
   head: () => ({
     meta: [
       { title: "Gallery | Powerforce Energy Solution" },
-      { name: "description", content: "Installations, projects, and equipment deployments across India." },
+      {
+        name: "description",
+        content: "Installations, projects, and equipment deployments across India.",
+      },
       { property: "og:title", content: "Gallery | Powerforce Energy Solution" },
-      { property: "og:description", content: "Installations, projects, and equipment deployments across India." },
+      {
+        property: "og:description",
+        content: "Installations, projects, and equipment deployments across India.",
+      },
     ],
   }),
   component: GalleryPage,
@@ -53,13 +59,18 @@ function GalleryPage() {
     <Page title="Gallery" sub="Installations, projects, and equipment deployments.">
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
         {galleryItems.map((item) => (
-          <div key={item.title} className={`${card} animate-fade-up overflow-hidden p-3`}>
-            <img
-              src={item.src}
-              alt={item.title}
-              loading="lazy"
-              className="aspect-square w-full rounded-xl object-cover"
-            />
+          <div
+            key={item.title}
+            className={`${card} group animate-fade-up overflow-hidden p-3 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
+          >
+            <div className="aspect-square w-full overflow-hidden rounded-xl bg-slate-50">
+              <img
+                src={item.src}
+                alt={item.title}
+                loading="lazy"
+                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+            </div>
             <p className="mt-3 px-1 text-sm font-semibold text-foreground">{item.title}</p>
           </div>
         ))}

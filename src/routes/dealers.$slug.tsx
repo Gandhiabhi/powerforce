@@ -49,45 +49,45 @@ function DealerDetailPage() {
       </div>
       <div className="grid gap-8 lg:grid-cols-12">
         <div className={`${card} space-y-5 lg:col-span-8`}>
-        <h2 className="text-xl font-bold text-foreground">Connect with {title} Support</h2>
-        <p className="leading-relaxed text-muted-foreground">
-          {extra?.note ??
-            `For dealership inquiries, regional distribution, or on-site service in ${title}, reach out to our Ahmedabad headquarters.`}
-        </p>
+          <h2 className="text-xl font-bold text-foreground">Connect with {title} Support</h2>
+          <p className="leading-relaxed text-muted-foreground">
+            {extra?.note ??
+              `For dealership inquiries, regional distribution, or on-site service in ${title}, reach out to our Ahmedabad headquarters.`}
+          </p>
 
-        {extra && (
-          <div className="flex items-start gap-2.5 rounded-xl bg-slate-50 p-4 text-sm text-foreground">
-            <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-            <div>
-              <span className="font-semibold">Key Service Hubs: </span>
-              <span className="text-muted-foreground">{extra.hubs}</span>
+          {extra && (
+            <div className="flex items-start gap-2.5 rounded-xl bg-slate-50 p-4 text-sm text-foreground">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+              <div>
+                <span className="font-semibold">Key Service Hubs: </span>
+                <span className="text-muted-foreground">{extra.hubs}</span>
+              </div>
             </div>
-          </div>
-        )}
+          )}
 
-        <ul className="space-y-2 text-sm text-muted-foreground">
-          <li className="flex items-center gap-2">
-            <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-            <span>Authorized UPS, battery, and servo stabilizer supply</span>
-          </li>
-          <li className="flex items-center gap-2">
-            <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-            <span>Site survey, load sizing, and commissioning coordination</span>
-          </li>
-          <li className="flex items-center gap-2">
-            <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
-            <span>
-              Direct HQ desk: {company.email} · {company.phones[0]}
-            </span>
-          </li>
-        </ul>
+          <ul className="space-y-2 text-sm text-muted-foreground">
+            <li className="flex items-center gap-2">
+              <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+              <span>Authorized UPS, battery, and servo stabilizer supply</span>
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+              <span>Site survey, load sizing, and commissioning coordination</span>
+            </li>
+            <li className="flex items-center gap-2">
+              <CheckCircle2 className="h-4 w-4 shrink-0 text-primary" />
+              <span>
+                Direct HQ desk: {company.email} · {company.phones[0]}
+              </span>
+            </li>
+          </ul>
 
-        <Link
-          to="/quote"
-          className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground"
-        >
-          Send Dealer Inquiry <ArrowRight className="h-4 w-4" />
-        </Link>
+          <Link
+            to="/quote"
+            className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground"
+          >
+            Send Dealer Inquiry <ArrowRight className="h-4 w-4" />
+          </Link>
         </div>
         <div className="lg:col-span-4">
           <DetailSidebar title="Regional Desk" />
