@@ -52,6 +52,7 @@ function ServoStabilizerDetailPage() {
         product?.whoShouldChoose ??
         "Ideal for factories, CNC machining centers, process plants, laboratories, and commercial facilities requiring consistent three-phase voltage regulation."
       }
+      variants={product?.variants}
       specs={
         product?.specs ?? [
           ["Product Line", title],

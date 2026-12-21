@@ -95,167 +95,6 @@ export const productCategories = [
 
 export const products = productCategories.flatMap((c) => c.items);
 
-export const productDetails: Record<
-  string,
-  { category: string; summary: string; applications: string; highlights: string[] }
-> = {
-  "hitachi-ups": {
-    category: "UPS Systems",
-    summary:
-      "Hitachi Hi-Rel & HM Series modular IT UPS systems for mission-critical commercial and enterprise data centres.",
-    applications:
-      "Enterprise data centres, hospitals & ICUs, diagnostic imaging labs, manufacturing plants, telecom hubs, and corporate IT.",
-    highlights: [
-      "True double-conversion online topology",
-      "IGBT-based design & DSP control",
-      "Modular scalable backup configurations",
-      "Wide input voltage window & generator compatibility",
-      "N+1 parallel redundancy & remote SNMP monitoring",
-    ],
-  },
-  "online-ups": {
-    category: "UPS Systems",
-    summary:
-      "True double-conversion online UPS (1 kVA – 500 kVA, plus Vertiv Liebert ITA2 40 kVA, NXC10 60 kVA, Iton 200 kVA, HIPULSE-U 500 kVA, EXL S1 300–1200 kW, Trinergy Cube 150 kW–3.4 MW).",
-    applications:
-      "Server rooms, network closets, diagnostic & pathology labs, retail POS networks, banking branches, and enterprise data centres.",
-    highlights: [
-      "1 kVA – 20 kVA (1-Ph/3-Ph) up to 3.4 MW",
-      "IGBT-based with LCD fault-logging display",
-      "Zero transfer time & pure sine wave output",
-      "Built-in static & manual maintenance bypass",
-      "Smart battery management & temperature compensation",
-    ],
-  },
-  "offline-ups": {
-    category: "UPS Systems",
-    summary:
-      "Compact, cost-effective backup power for desktops, workstations, and home-office electronics.",
-    applications:
-      "Home offices, desktop PCs, Wi-Fi routers, CCTV DVRs, billing counters, and small retail.",
-    highlights: [
-      "Compact footprint for desks and workstations",
-      "Fast 4–8 ms switchover during outages",
-      "Built-in surge, spike & overload protection",
-      "Automatic voltage regulation (AVR)",
-      "Silent operation with cold-start capability",
-    ],
-  },
-  "industrial-ups": {
-    category: "UPS Systems",
-    summary:
-      "Ruggedized three-phase industrial UPS engineered for harsh factory environments and heavy inductive loads.",
-    applications:
-      "CNC & VMC machinery, PLC automation lines, process plants, switchyards, pharma cleanrooms, and heavy manufacturing.",
-    highlights: [
-      "Built-in galvanic isolation transformer",
-      "High overload & short-circuit withstand capacity",
-      "Custom battery bank sizing for long runtimes",
-      "IP20/IP42 ruggedized industrial enclosure",
-      "3-phase independent load & harmonic handling",
-    ],
-  },
-  "smf-batteries": {
-    category: "Energy Storage",
-    summary:
-      "Sealed Maintenance-Free (SMF) VRLA batteries: Exide SMF (12V 7Ah, 18Ah, 26Ah, 32Ah, 65Ah), Exide PowerSafe Plus, Hitachi, Vertiv, and Chloride SafePower (7–12Ah) & Dragon (4–6Ah).",
-    applications:
-      "Online UPS banks, telecom racks, data centres, fire-alarm & security panels, and emergency lighting.",
-    highlights: [
-      "High-discharge rate & rapid recharge",
-      "Spill-proof, maintenance-free VRLA design",
-      "Long float-service cycle life at 25°C",
-      "Low self-discharge & flame-retardant ABS casing",
-      "Available in 7Ah to 65Ah+ capacities",
-    ],
-  },
-  "tubular-batteries": {
-    category: "Energy Storage",
-    summary:
-      "Deep-cycle tubular batteries built for extended backup during frequent and prolonged power cuts.",
-    applications:
-      "Home & office inverters, commercial shops, clinics, schools, and rural/semi-urban backup systems.",
-    highlights: [
-      "Superior deep-discharge recovery",
-      "1200–1500+ cycles at 80% DOD",
-      "Heavy-duty tall tubular positive plates",
-      "Low water-topping frequency",
-      "36–60 month manufacturer warranty",
-    ],
-  },
-  "lithium-batteries": {
-    category: "Energy Storage",
-    summary:
-      "High-density lithium-ion battery packs offering fast recharge, compact footprint, and smart BMS monitoring.",
-    applications:
-      "Modern data centres, edge IT racks, solar hybrid storage, telecom towers, and space-constrained installations.",
-    highlights: [
-      "Fast 1–2 hour charging capability",
-      "Integrated smart BMS with CAN/RS485",
-      "3500–5000+ cycles (3–4× lead-acid life)",
-      "Lightweight & compact rack/wall footprint",
-      "High thermal stability (LiFePO4 chemistry)",
-    ],
-  },
-  "servo-stabilizers": {
-    category: "Power Conditioning",
-    summary:
-      "Comtech & Powerforce single-phase and three-phase servo & automatic voltage stabilizers (10 kVA to 500 kVA), balance and unbalance types.",
-    applications: "Industrial machinery, medical imaging, IT servers, and commercial buildings.",
-    highlights: [
-      "Air-cooled & oil-cooled options (10–500 kVA)",
-      "170V–270V (1-Ph) / 380V–440V (3-Ph) input",
-      "Digital microprocessor controller",
-    ],
-  },
-  inverters: {
-    category: "Backup Power",
-    summary:
-      "Pure sine wave inverters (1–5 kVA) from Genus & Luminous, plus Stallion DSP-based DC Battery Chargers.",
-    applications: "Homes, clinics, retail shops, and small offices.",
-    highlights: [
-      "230V AC output, ~90% efficiency",
-      "BIS compliant & DSP digital control",
-      "Quiet pure sine wave operation",
-    ],
-  },
-  "solar-inverters": {
-    category: "Backup Power",
-    summary:
-      "Hybrid and solar-ready inverter systems designed to pair clean solar generation with reliable battery storage.",
-    applications: "Homes, commercial rooftops, and off-grid backup.",
-    highlights: ["MPPT solar charging", "Grid + battery priority", "Reduced electricity bills"],
-  },
-  "isolation-transformers": {
-    category: "Power Conditioning",
-    summary:
-      "Ultra-isolation transformers that eliminate common-mode noise, spikes, and ground loops.",
-    applications: "CNC machines, medical equipment, and precision instrumentation.",
-    highlights: ["High noise attenuation", "Electrostatic shielding", "Copper-wound reliability"],
-  },
-  "power-conditioners": {
-    category: "Power Conditioning",
-    summary:
-      "Integrated power conditioning units combining voltage regulation, surge suppression, and filtering.",
-    applications: "Sensitive lab instruments, audio-visual setups, and IT loads.",
-    highlights: ["Clean regulated output", "Transient suppression", "Continuous load protection"],
-  },
-  "battery-racks": {
-    category: "Infrastructure",
-    summary:
-      "Heavy-duty powder-coated battery racks and cabinets engineered for safe, ventilated multi-string installations.",
-    applications: "Data centres, UPS rooms, and industrial battery banks.",
-    highlights: ["Modular multi-tier frames", "Acid-resistant finish", "Easy maintenance access"],
-  },
-  "industrial-power-lines": {
-    category: "Electrical Infrastructure",
-    summary:
-      "LV/ELV/HT electrical distribution, switchyard installations, and instrumentation/MEP contracting.",
-    applications: "Factories, commercial campuses, and infrastructure projects.",
-    highlights: ["Turnkey MEP execution", "BMS & SCADA integration", "Safety-compliant testing"],
-  },
-};
-
 export const solutions = [
   ["Home & Office", "Silent, dependable backup for homes, routers, computers, and workplaces."],
   [
@@ -356,19 +195,17 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-30 bg-transparent transition-transform duration-300 ${
-        visible ? "translate-y-0" : "-translate-y-full"
-      }`}
+      className={`fixed inset-x-0 top-0 z-30 bg-transparent transition-transform duration-300 ${visible ? "translate-y-0" : "-translate-y-full"
+        }`}
     >
       <div className="flex w-full items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
         <Link
           to="/"
           aria-label="Powerforce Home"
-          className={`shrink-0 transition-all duration-300 sm:ml-14 ${
-            scrolled
-              ? "rounded-full bg-white/45 px-4 py-1.5 shadow-sm ring-1 ring-slate-900/10 backdrop-blur-lg"
-              : "bg-transparent px-0 py-1.5"
-          }`}
+          className={`shrink-0 transition-all duration-300 sm:ml-14 ${scrolled
+            ? "rounded-full bg-white/45 px-4 py-1.5 shadow-sm ring-1 ring-slate-900/10 backdrop-blur-lg"
+            : "bg-transparent px-0 py-1.5"
+            }`}
         >
           <BrandLogo />
         </Link>
@@ -394,9 +231,8 @@ export function Header() {
                     <Link
                       to={to}
                       onClick={() => setOpenMenu(null)}
-                      className={`whitespace-nowrap transition-colors ${
-                        isOpen || isCurrent ? "font-semibold text-primary" : "text-slate-800"
-                      }`}
+                      className={`whitespace-nowrap transition-colors ${isOpen || isCurrent ? "font-semibold text-primary" : "text-slate-800"
+                        }`}
                     >
                       {n}
                     </Link>
@@ -404,9 +240,8 @@ export function Header() {
                       type="button"
                       onClick={() => setOpenMenu(isOpen ? null : to)}
                       aria-label={`Toggle ${n} menu`}
-                      className={`inline-flex items-center p-0.5 transition-colors ${
-                        isOpen || isCurrent ? "text-primary" : "text-slate-800"
-                      }`}
+                      className={`inline-flex items-center p-0.5 transition-colors ${isOpen || isCurrent ? "text-primary" : "text-slate-800"
+                        }`}
                     >
                       <ChevronDown
                         className={`h-3.5 w-3.5 transition-transform ${isOpen ? "rotate-180" : ""}`}
@@ -417,9 +252,8 @@ export function Header() {
                   <Link
                     to={to}
                     onClick={() => setOpenMenu(null)}
-                    className={`whitespace-nowrap transition-colors ${
-                      isCurrent ? "font-semibold text-primary" : "text-slate-800"
-                    }`}
+                    className={`whitespace-nowrap transition-colors ${isCurrent ? "font-semibold text-primary" : "text-slate-800"
+                      }`}
                   >
                     {n}
                   </Link>
@@ -427,9 +261,8 @@ export function Header() {
                 {items && isOpen && (
                   <div className="absolute top-full left-0 z-40 pt-3">
                     <div
-                      className={`rounded-2xl border bg-white/95 py-2 shadow-lg backdrop-blur-md ${
-                        items.length > 7 ? "w-[26rem]" : "w-60"
-                      }`}
+                      className={`rounded-2xl border bg-white/95 py-2 shadow-lg backdrop-blur-md ${items.length > 7 ? "w-[26rem]" : "w-60"
+                        }`}
                     >
                       <Link
                         to={to}
@@ -588,9 +421,8 @@ export function Header() {
                 key={to}
                 to={to}
                 onClick={() => setMobileOpen(false)}
-                className={`rounded-xl px-4 py-2.5 ${
-                  isCurrent ? "bg-sky-50 font-semibold text-primary" : "text-slate-700"
-                }`}
+                className={`rounded-xl px-4 py-2.5 ${isCurrent ? "bg-sky-50 font-semibold text-primary" : "text-slate-700"
+                  }`}
               >
                 {n}
               </Link>
@@ -953,50 +785,6 @@ export const serviceDetails: Record<string, { summary: string }> = {
       "Round-the-clock field engineer dispatch and rapid fault resolution across Gujarat and India.",
   },
 };
-
-export function Grid({
-  items,
-  cols = "sm:grid-cols-2 lg:grid-cols-4",
-  to,
-}: {
-  items: readonly (string | readonly string[])[];
-  cols?: string | undefined;
-  to?: string | undefined;
-}) {
-  return (
-    <div className={`grid gap-4 ${cols}`}>
-      {items.map((it) => {
-        const [t, d] = Array.isArray(it) ? it : [it];
-        const inner = (
-          <>
-            <div className="mb-3 h-1 w-8 rounded-full bg-primary" />
-            <h3 className="font-semibold text-foreground">{t}</h3>
-            {d && <p className="mt-2 text-sm text-muted-foreground">{d}</p>}
-            {to && (
-              <p className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary">
-                Learn more <ArrowRight className="h-3.5 w-3.5" />
-              </p>
-            )}
-          </>
-        );
-        return to ? (
-          <Link
-            key={t}
-            to={to as "/solutions/$slug"}
-            params={{ slug: slugify(t ?? "") }}
-            className={`${card} animate-fade-up`}
-          >
-            {inner}
-          </Link>
-        ) : (
-          <div key={t} className={`${card} animate-fade-up`}>
-            {inner}
-          </div>
-        );
-      })}
-    </div>
-  );
-}
 
 export function DetailSidebar({
   title = "Need Expert Assistance?",

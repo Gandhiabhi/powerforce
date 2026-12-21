@@ -4,7 +4,6 @@ import {
   ArrowRight,
   BatteryCharging,
   Building2,
-  CheckCircle2,
   ChevronLeft,
   ChevronRight,
   Cpu,
@@ -12,12 +11,10 @@ import {
   Headphones,
   ShieldCheck,
   Star,
-  Zap,
 } from "lucide-react";
 import {
   brands,
   card,
-  nav,
   processSteps,
   productCategories,
   services,
@@ -156,9 +153,8 @@ function ProcessTimeline() {
           const textBlock = (
             <div className={`space-y-2.5 ${textOnRight ? "md:text-left" : "md:text-right"}`}>
               <span
-                className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white transition-colors duration-300 ${
-                  active ? "bg-primary" : "bg-slate-300"
-                }`}
+                className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white transition-colors duration-300 ${active ? "bg-primary" : "bg-slate-300"
+                  }`}
               >
                 {idx + 1}
               </span>
@@ -168,9 +164,8 @@ function ProcessTimeline() {
           );
           const iconBlock = (
             <div
-              className={`flex items-center justify-center transition-colors duration-300 ${
-                active ? "text-primary" : "text-slate-300"
-              }`}
+              className={`flex items-center justify-center transition-colors duration-300 ${active ? "text-primary" : "text-slate-300"
+                }`}
             >
               {icons[idx]}
             </div>
@@ -184,89 +179,6 @@ function ProcessTimeline() {
           );
         })}
       </div>
-    </div>
-  );
-}
-
-function PortfolioCards() {
-  const items = [
-    {
-      to: "/products/ups" as const,
-      img: "/products/online-ups.jpg",
-      title: "Online UPS Systems",
-      desc: "1 kVA – 500 kVA double-conversion UPS from Vertiv (Liebert), Hitachi Hi-Rel, APC, Delta, and BPE.",
-    },
-    {
-      to: "/products/battery" as const,
-      img: "/products/smf-batteries.jpg",
-      title: "SMF, Tubular & Lithium Batteries",
-      desc: "Exide SMF VRLA (7Ah–65Ah), PowerSafe Plus, Hitachi, Vertiv, and Chloride backup batteries.",
-    },
-    {
-      to: "/products/servo-stabilizer" as const,
-      img: "/products/servo-stabilizers.jpg",
-      title: "Servo Voltage Stabilizers",
-      desc: "10 kVA – 500 kVA single & three-phase air/oil-cooled stabilizers for machinery and IT loads.",
-    },
-    {
-      to: "/products/inverter" as const,
-      img: "/products/inverters.jpg",
-      title: "Inverters & DC Chargers",
-      desc: "Pure sine wave inverters (1–5 kVA) from Genus & Luminous, plus Stallion DSP battery chargers.",
-    },
-    {
-      to: "/solutions/$slug" as const,
-      slug: "data-center-industrial",
-      img: "/solutions/data-center-industrial.jpg",
-      title: "Data Centre & Industrial",
-      desc: "Vertiv EXL S1 (300–1200 kW), Trinergy Cube, server racks, and LV/HT electrical turnkey projects.",
-    },
-    {
-      to: "/services/$slug" as const,
-      slug: "ups-hire",
-      img: "/services/ups-hire.jpg",
-      title: "1–500 kVA UPS Hire & AMC",
-      desc: "Temporary UPS rental for events & outages, plus 24/7 breakdown support and remote monitoring.",
-    },
-  ];
-  const cardClass = `${card} group animate-fade-up flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`;
-
-  return (
-    <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-      {items.map((item) => {
-        const inner = (
-          <>
-            <div>
-              <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
-                <img
-                  src={item.img}
-                  alt={item.title}
-                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                />
-              </div>
-              <h3 className="text-lg font-semibold text-foreground">{item.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
-            </div>
-            <p className="mt-4 inline-flex items-center gap-1 text-sm font-medium text-primary">
-              Explore <ArrowRight className="h-3.5 w-3.5" />
-            </p>
-          </>
-        );
-        return "slug" in item ? (
-          <Link
-            key={`${item.to}-${item.slug}`}
-            to={item.to}
-            params={{ slug: item.slug }}
-            className={cardClass}
-          >
-            {inner}
-          </Link>
-        ) : (
-          <Link key={item.to} to={item.to} className={cardClass}>
-            {inner}
-          </Link>
-        );
-      })}
     </div>
   );
 }
@@ -630,12 +542,6 @@ export function ReviewsCarousel({
 
   const prev = () => setIndex((i) => (i - 1 + reviews.length) % reviews.length);
   const next = () => setIndex((i) => (i + 1) % reviews.length);
-
-  const visibleReviews = [
-    reviews[index % reviews.length]!,
-    reviews[(index + 1) % reviews.length]!,
-    reviews[(index + 2) % reviews.length]!,
-  ];
 
   return (
     <section className={plain ? "py-2" : "border-t bg-muted/30 px-6 py-20"}>

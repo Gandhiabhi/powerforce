@@ -60,7 +60,7 @@ export const eatonProducts = [
     capacity: "3 kW",
     phase: "Single Phase",
     summary:
-      "The Eaton 9PX Marine is the first UPS in its class to provide Unity power factor (VA=W). It delivers 11% more power than any other UPS. Energy Star qualified, the 9PX Marine provides the hi.",
+      "The Eaton 9PX Marine is the first UPS in its class to provide Unity power factor (VA=W). It delivers 11% more power than any other UPS.",
   },
   {
     slug: "eaton-9px-lithium-ion-ups",
@@ -92,7 +92,7 @@ export const eatonProducts = [
     capacity: "500 – 1500 VA",
     phase: "Single Phase",
     summary:
-      "Eaton 5SC UPS The Eaton 5SC UPS provides high-quality output voltage for wider compatibility with today - s active power factor corrected (PFC) power supplies in sensitive IT equipment. Wit.",
+      "Eaton 5SC UPS The Eaton 5SC UPS provides high-quality output voltage for wider compatibility with today - s active power factor corrected (PFC) power supplies in sensitive IT equipment.",
   },
   {
     slug: "eaton-5s-workstation-ups",
@@ -148,7 +148,7 @@ export const eatonProducts = [
     capacity: "15 – 200 kVA",
     phase: "Three Phase",
     summary:
-      "The Eaton 93E UPS is three-phase, double-conversion online UPS that helps you address your biggest data center challenges: operating costs, remote management and unplanned downtime. With intern.",
+      "The Eaton 93E UPS is three-phase, double-conversion online UPS that helps you address your biggest data center challenges: operating costs, remote management and unplanned downtime.",
   },
   {
     slug: "eaton-93e-15-200kva-ups",
@@ -172,7 +172,7 @@ export const eatonProducts = [
     capacity: "30 – 500 kVA",
     phase: "Three Phase",
     summary:
-      "The performance of Eaton 93PM UPS is proven with over 500 MVA installed capacity globally. It provides the highest availability for mission-critical applications at the lowest Total Cost of Own.",
+      "The performance of Eaton 93PM UPS is proven with over 500 MVA installed capacity globally.",
   },
   {
     slug: "eaton-93pr-ups",
@@ -180,7 +180,7 @@ export const eatonProducts = [
     capacity: "25 – 600 kW",
     phase: "Three Phase",
     summary:
-      "Eaton 93PR UPS The 93PR UPS is developed by Eaton - s global team using Eaton - s patented advanced power electronics technology that meets military-grade requirements. This UPS amply satis.",
+      "Eaton 93PR UPS The 93PR UPS is developed by Eaton - s global team using Eaton - s patented advanced power electronics technology that meets military-grade requirements.",
   },
   {
     slug: "eaton-93pm-ups",
@@ -196,7 +196,7 @@ export const eatonProducts = [
     capacity: "30 – 200 kW",
     phase: "Three Phase",
     summary:
-      "Eaton 9PHD Marine UPS is a reliable and efficient, state of the art UPS solution that can be configured for a range of marine & offshore applications. It brings the benefits of modern, modular,.",
+      "Eaton 9PHD Marine UPS is a reliable and efficient, state of the art UPS solution that can be configured for a range of marine & offshore applications.",
   },
   {
     slug: "eaton-9355-ups",
@@ -268,7 +268,7 @@ export const eatonProducts = [
     capacity: "1 – 3 kVA",
     phase: "Single Phase",
     summary:
-      "Eaton will, of course, continue to provide services and replacement parts for the 5PX UPS. If you're looking for a replacement UPS, the Eaton 5PX G2 UPS is the replacement offering. The Eat.",
+      "Eaton will, of course, continue to provide services and replacement parts for the 5PX UPS. If you're looking for a replacement UPS, the Eaton 5PX G2 UPS is the replacement offering.",
   },
   {
     slug: "eaton-9145-online-ups-10-20kva",
@@ -276,7 +276,7 @@ export const eatonProducts = [
     capacity: "10 – 20 kVA",
     phase: "Three Phase",
     summary:
-      "Eaton 9145 Online UPS (10-20kVA) The 9145 double-conversion online UPS from Eaton affordably protects mission-critical applications from downtime, data loss and corruption. Its robust desig.",
+      "Eaton 9145 Online UPS (10-20kVA) The 9145 double-conversion online UPS from Eaton affordably protects mission-critical applications from downtime, data loss and corruption.",
   },
   {
     slug: "eaton-aurora-line-interactive-ups-with-inbuilt-batteries-600-1000va",
@@ -292,7 +292,7 @@ export const eatonProducts = [
     capacity: "3 – 10 kVA",
     phase: "Single / Three Phase",
     summary:
-      "The Eaton Micro Data Center represents a cutting-edge solution for eco-friendly data center infrastructure. It combines various subsystems such as UPS, power distribution, cooling, monitoring,.",
+      "The Eaton Micro Data Center represents a cutting-edge solution for eco-friendly data center infrastructure.",
   },
   {
     slug: "eaton-9e-in-online-ups-6-10kw",
@@ -308,7 +308,7 @@ export const eatonProducts = [
     capacity: "550 – 850 VA",
     phase: "Single Phase",
     summary:
-      "The Eaton 3S UPS has reached end-of-life status. Eaton will, of course, continue to provide services and replacement parts for the 3S. If you're looking for a new UPS, the Tripp Lite by Eat.",
+      "The Eaton 3S UPS has reached end-of-life status. Eaton will, of course, continue to provide services and replacement parts for the 3S.",
   },
   {
     slug: "eaton-9e-in-online-ups-1000-3000va",
@@ -324,7 +324,7 @@ export const eatonProducts = [
     capacity: "500 VA – 18 kVA",
     phase: "Single Phase",
     summary:
-      "Eaton will, of course, continue to provide services and replacement parts for the FERRUPS UPS. If you're looking for a new UPS, the Eaton FERRUPS FX UPS is the replacement offering. Deliver.",
+      "Eaton will, of course, continue to provide services and replacement parts for the FERRUPS UPS. If you're looking for a new UPS, the Eaton FERRUPS FX UPS is the replacement offering.",
   },
   {
     slug: "eaton-dxrt-online-ups-6-10kw",
@@ -348,7 +348,7 @@ export const eatonProducts = [
     capacity: "1500 – 1800 kVA",
     phase: "Three Phase",
     summary:
-      "The Eaton 9395XR UPS is a three phase online UPS, with power ratings from 1500  -  1800 kVA. The UPS is available in a modular form factor and is compatible with Lithium-ion UPS batteries. ....",
+      "The Eaton 9395XR UPS is a three phase online UPS, with power ratings from 1500 - 1800 kVA. The UPS is available in a modular form factor and is compatible with Lithium-ion UPS batteries.",
   },
 ];
 

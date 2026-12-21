@@ -208,6 +208,12 @@
   <!-- Servo Stabilizer Models -->
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/servo-control-oil-cooled-voltage-stabilizer</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/servo-control-air-cooled-voltage-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/oil-cooled-servo-voltage-stabilizers</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/three-phase-servo-voltage-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/single-phase-servo-voltage-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/servo-stabilizer-for-home</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/industrial-servo-voltage-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/digital-servo-voltage-stabilizer</loc><priority>0.7</priority></url>
 
   <!-- Static Stabilizer Models -->
   <url><loc>https://www.powerforceindia.com/products/static-stabilizer/three-phase-static-voltage-stabilizer</loc><priority>0.7</priority></url>
