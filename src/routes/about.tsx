@@ -5,9 +5,7 @@ import {
   card,
   company,
   processSteps,
-  products,
-  productDetails,
-  productImages,
+  productCategories,
   services,
   serviceDetails,
   serviceImages,
@@ -38,22 +36,21 @@ function AboutPage() {
         <div className="space-y-4 lg:col-span-2">
           <h2 className="text-2xl font-bold text-foreground">Who We Are</h2>
           <blockquote className="rounded-2xl border-l-4 border-primary bg-sky-50/70 px-5 py-3.5 text-sm italic text-foreground">
-            &ldquo;Serve every customer with such integrity and technical excellence that every client
-            becomes our advocate.&rdquo;
+            &ldquo;Serve every customer with such integrity and technical excellence that every
+            client becomes our advocate.&rdquo;
           </blockquote>
           <p className="leading-relaxed text-muted-foreground">
             Headquartered in Ahmedabad, Gujarat, {company.name} (incorporated in 2012) brings
-            together over three decades of leadership experience in power electronics and
-            electrical infrastructure. Under the leadership of Managing Director{" "}
-            <strong className="text-foreground">Rajendra Kalariya</strong> and Director{" "}
+            together over three decades of leadership experience in power electronics and electrical
+            infrastructure. Under the leadership of Managing Founder{" "}
+            <strong className="text-foreground">Rajendra Kalariya</strong> and Founder{" "}
             <strong className="text-foreground">Chandubhai Thumar</strong>, we have grown into one
             of Gujarat&apos;s most trusted distributors and engineering partners for industrial UPS
             systems, VRLA/tubular batteries, servo stabilizers, and turnkey electrical projects.
           </p>
           <p className="leading-relaxed text-muted-foreground">
             Backed by 32+ skilled professionals and a ready inventory of critical spares, we provide
-            comprehensive coverage across Ahmedabad, Gandhinagar, Mehsana, Patan, Banaskantha,
-            Sabarkantha, Anand, and across Gujarat.
+            comprehensive coverage across Gujarat.
           </p>
         </div>
         <div className={card}>
@@ -134,10 +131,7 @@ function AboutPage() {
                     ? "md:order-4"
                     : "md:order-3";
             return (
-              <div
-                key={s.step}
-                className={`${card} ${orderClass} flex items-start gap-4 p-7`}
-              >
+              <div key={s.step} className={`${card} ${orderClass} flex items-start gap-4 p-7`}>
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border-2 border-primary bg-white text-sm font-bold text-primary shadow-sm">
                   {s.step}
                 </div>
@@ -164,31 +158,27 @@ function AboutPage() {
           </Link>
         </div>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {products.slice(0, 4).map((item) => {
-            const slug = slugify(item);
-            const img = productImages[slug] ?? "/products/online-ups.jpg";
-            const summary =
-              productDetails[slug]?.summary ??
-              "Reliable power-backup and conditioning equipment from Powerforce.";
-            return (
-              <Link
-                key={item}
-                to="/products/$slug"
-                params={{ slug }}
-                className={`${card} flex flex-col justify-between p-5`}
-              >
-                <div>
-                  <div className="mb-3 aspect-[4/3] w-full overflow-hidden rounded-xl">
-                    <img src={img} alt={item} className="h-full w-full object-cover" />
-                  </div>
-                  <div className="font-semibold text-foreground">{item}</div>
-                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
-                    {summary}
-                  </p>
+          {productCategories.map((cat) => (
+            <Link
+              key={cat.slug}
+              to={`/products/${cat.slug}` as "/products/ups"}
+              className={`${card} group flex flex-col justify-between p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
+            >
+              <div>
+                <div className="mb-3 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-xl bg-white p-2">
+                  <img
+                    src={cat.image}
+                    alt={cat.name}
+                    className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                  />
                 </div>
-              </Link>
-            );
-          })}
+                <div className="font-semibold text-foreground">{cat.name}</div>
+                <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
+                  {cat.description}
+                </p>
+              </div>
+            </Link>
+          ))}
         </div>
       </div>
 
@@ -216,11 +206,15 @@ function AboutPage() {
                 key={item}
                 to="/services/$slug"
                 params={{ slug }}
-                className={`${card} flex flex-col justify-between p-5`}
+                className={`${card} group flex flex-col justify-between p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
               >
                 <div>
                   <div className="mb-3 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
-                    <img src={img} alt={item} className="h-full w-full object-cover" />
+                    <img
+                      src={img}
+                      alt={item}
+                      className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    />
                   </div>
                   <div className="font-semibold text-foreground">{item}</div>
                   <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
@@ -232,7 +226,6 @@ function AboutPage() {
           })}
         </div>
       </div>
-
     </Page>
   );
 }

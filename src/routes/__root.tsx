@@ -79,10 +79,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Powerforce Energy Solution" },
-      { name: "description", content: "UPS systems, batteries and power solutions by Powerforce Energy Solution Pvt. Ltd." },
+      {
+        name: "description",
+        content:
+          "UPS systems, batteries and power solutions by Powerforce Energy Solution Pvt. Ltd.",
+      },
       { name: "author", content: "Powerforce Energy Solution Pvt. Ltd." },
       { property: "og:title", content: "Powerforce Energy Solution" },
-      { property: "og:description", content: "UPS systems, batteries and power solutions by Powerforce Energy Solution Pvt. Ltd." },
+      {
+        property: "og:description",
+        content:
+          "UPS systems, batteries and power solutions by Powerforce Energy Solution Pvt. Ltd.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -123,7 +131,9 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       <Header />
-      <main className="min-h-[60vh]"><Outlet /></main>
+      <main className="min-h-[60vh]">
+        <Outlet />
+      </main>
       <Footer />
     </QueryClientProvider>
   );

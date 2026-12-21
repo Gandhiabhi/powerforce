@@ -10,10 +10,7 @@ export const Route = createFileRoute("/services/$slug")({
   component: ServiceDetailPage,
 });
 
-const serviceDetails: Record<
-  string,
-  { summary: string; includes: string[]; idealFor: string }
-> = {
+const serviceDetails: Record<string, { summary: string; includes: string[]; idealFor: string }> = {
   "ups-maintenance-contracts": {
     summary:
       "Comprehensive and non-comprehensive Annual Maintenance Contracts (AMCs) for UPS systems, servo stabilizers, and battery banks across Gujarat and pan-India.",
@@ -23,7 +20,8 @@ const serviceDetails: Record<
       "Detailed health reports with load, ripple, and battery impedance logs",
       "Genuine spare parts replacement and firmware/calibration checks",
     ],
-    idealFor: "Hospitals, data centres, banks, and manufacturing plants requiring guaranteed uptime.",
+    idealFor:
+      "Hospitals, data centres, banks, and manufacturing plants requiring guaranteed uptime.",
   },
   "battery-monitoring": {
     summary:
@@ -34,7 +32,8 @@ const serviceDetails: Record<
       "Capacity testing and planned replacement scheduling",
       "Detailed cell-health trend reports for audit compliance",
     ],
-    idealFor: "Critical UPS rooms, telecom sites, and multi-tier SMF/VRLA or tubular battery banks.",
+    idealFor:
+      "Critical UPS rooms, telecom sites, and multi-tier SMF/VRLA or tubular battery banks.",
   },
   "remote-monitoring": {
     summary:
@@ -89,7 +88,8 @@ const serviceDetails: Record<
       "Neutral-to-earth voltage and earthing resistance measurement",
       "Actionable engineering report with kVA sizing and mitigation steps",
     ],
-    idealFor: "Facilities experiencing unexplained PLC/CNC faults, breaker trips, or high power bills.",
+    idealFor:
+      "Facilities experiencing unexplained PLC/CNC faults, breaker trips, or high power bills.",
   },
   "24-7-breakdown-support": {
     summary:
@@ -124,41 +124,41 @@ function ServiceDetailPage() {
       </div>
       <div className="grid gap-8 lg:grid-cols-12">
         <div className={`${card} space-y-5 lg:col-span-8`}>
-        <div className="aspect-[16/10] w-full overflow-hidden rounded-xl">
-          <img
-            src={serviceImages[slug] ?? "/services/ups-maintenance-contracts.jpg"}
-            alt={title}
-            className="h-full w-full object-cover"
-          />
-        </div>
-        <h2 className="text-xl font-bold text-foreground">{title}</h2>
-        <p className="leading-relaxed text-muted-foreground">
-          {extra?.summary ??
-            `Our trained field engineers deliver ${title.toLowerCase()} across Ahmedabad, Gujarat, and pan-India client sites—helping maximize uptime, extend battery life, and prevent unplanned outages.`}
-        </p>
-
-        {extra && (
-          <div>
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-foreground">
-              What&apos;s Included
-            </h3>
-            <ul className="mt-3 space-y-2.5">
-              {extra.includes.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-muted-foreground">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
+          <div className="aspect-[16/10] w-full overflow-hidden rounded-xl">
+            <img
+              src={serviceImages[slug] ?? "/services/ups-maintenance-contracts.jpg"}
+              alt={title}
+              className="h-full w-full object-cover"
+            />
           </div>
-        )}
+          <h2 className="text-xl font-bold text-foreground">{title}</h2>
+          <p className="leading-relaxed text-muted-foreground">
+            {extra?.summary ??
+              `Our trained field engineers deliver ${title.toLowerCase()} across Ahmedabad, Gujarat, and pan-India client sites—helping maximize uptime, extend battery life, and prevent unplanned outages.`}
+          </p>
 
-        <Link
-          to="/quote"
-          className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground"
-        >
-          Schedule Service <ArrowRight className="h-4 w-4" />
-        </Link>
+          {extra && (
+            <div>
+              <h3 className="text-sm font-semibold uppercase tracking-wider text-foreground">
+                What&apos;s Included
+              </h3>
+              <ul className="mt-3 space-y-2.5">
+                {extra.includes.map((item) => (
+                  <li key={item} className="flex items-start gap-2.5 text-sm text-muted-foreground">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <Link
+            to="/quote"
+            className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground"
+          >
+            Schedule Service <ArrowRight className="h-4 w-4" />
+          </Link>
         </div>
         <div className="lg:col-span-4">
           <DetailSidebar title="Book This Service" />

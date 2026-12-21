@@ -5,9 +5,17 @@ export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
       { title: "Privacy Policy | Powerforce Energy Solution" },
-      { name: "description", content: "How Powerforce Energy Solution Pvt. Ltd. collects, uses, and protects your information." },
+      {
+        name: "description",
+        content:
+          "How Powerforce Energy Solution Pvt. Ltd. collects, uses, and protects your information.",
+      },
       { property: "og:title", content: "Privacy Policy | Powerforce Energy Solution" },
-      { property: "og:description", content: "How Powerforce Energy Solution Pvt. Ltd. collects, uses, and protects your information." },
+      {
+        property: "og:description",
+        content:
+          "How Powerforce Energy Solution Pvt. Ltd. collects, uses, and protects your information.",
+      },
     ],
   }),
   component: PrivacyPage,
@@ -16,7 +24,7 @@ export const Route = createFileRoute("/privacy")({
 const sections = [
   {
     title: "1. Information We Collect",
-    body: "Powerforce Energy Solution Pvt. Ltd. (\"Powerforce,\" \"we,\" or \"us\") collects personal and business contact details voluntarily submitted via our Get a Quote, Contact, Support/Complaint, and Dealer Inquiry forms (name, company, designation, phone, email, and site location).",
+    body: 'Powerforce Energy Solution Pvt. Ltd. ("Powerforce," "we," or "us") collects personal and business contact details voluntarily submitted via our Get a Quote, Contact, Support/Complaint, and Dealer Inquiry forms (name, company, designation, phone, email, and site location).',
   },
   {
     title: "2. How We Use Your Information",

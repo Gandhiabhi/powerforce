@@ -32,11 +32,15 @@ function BlogPage() {
               key={p}
               to="/blog/$slug"
               params={{ slug }}
-              className={`${card} animate-fade-up flex flex-col justify-between`}
+              className={`${card} group animate-fade-up flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
             >
               <div>
                 <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
-                  <img src={img} alt={p} className="h-full w-full object-cover" />
+                  <img
+                    src={img}
+                    alt={p}
+                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
                 </div>
                 <div className="text-xs font-semibold uppercase tracking-wider text-primary">
                   Article

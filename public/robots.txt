@@ -12,5 +12,9 @@ Allow: /
 
 User-agent: *
 Allow: /
+Allow: /sitemap.xml
+Allow: /sitemap.html
+Disallow: /_server
+Disallow: /_serverFn
 
 Sitemap: https://www.powerforceindia.com/sitemap.xml

@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import { Page, solutions, slugify, card } from "../components/site";
+import { Page, solutions, solutionImages, slugify, card } from "../components/site";
 
 export const Route = createFileRoute("/solutions/")({
   head: () => ({
@@ -14,12 +14,6 @@ export const Route = createFileRoute("/solutions/")({
   component: SolutionsPage,
 });
 
-const solutionImages: Record<string, string> = {
-  "home-office": "/solutions/home-office.jpg",
-  "business-commercial": "/products/online-ups.jpg",
-  "data-center-industrial": "/products/industrial-ups.jpg",
-};
-
 function SolutionsPage() {
   return (
     <Page title="Solutions" sub="Power solutions for every scale.">
@@ -32,11 +26,15 @@ function SolutionsPage() {
               key={title}
               to="/solutions/$slug"
               params={{ slug }}
-              className={`${card} animate-fade-up flex flex-col justify-between`}
+              className={`${card} group animate-fade-up flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
             >
               <div>
                 <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
-                  <img src={img} alt={title} className="h-full w-full object-cover" />
+                  <img
+                    src={img}
+                    alt={title}
+                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                  />
                 </div>
                 <h3 className="font-semibold text-foreground">{title}</h3>
                 <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{desc}</p>

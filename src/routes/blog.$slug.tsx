@@ -8,7 +8,10 @@ export const Route = createFileRoute("/blog/$slug")({
     return {
       meta: [
         { title: `${title} | Powerforce Energy Solution` },
-        { name: "description", content: "Technical insights on UPS systems, batteries, and power quality." },
+        {
+          name: "description",
+          content: "Technical insights on UPS systems, batteries, and power quality.",
+        },
       ],
     };
   },
@@ -74,46 +77,48 @@ function BlogDetailPage() {
       </div>
       <div className="grid gap-8 lg:grid-cols-12">
         <article className={`${card} space-y-5 lg:col-span-8`}>
-        <div className="aspect-[16/10] w-full overflow-hidden rounded-xl">
-          <img
-            src={postImages[slug] ?? "/blog/choose-right-ups.jpg"}
-            alt={title}
-            className="h-full w-full object-cover"
-          />
-        </div>
-        <h2 className="text-2xl font-bold text-foreground">{title}</h2>
-
-        {(extra?.paragraphs ?? [
-          "Selecting and maintaining the right power-protection equipment—whether online UPS, industrial batteries, or servo voltage stabilizers—directly impacts equipment lifespan and uptime. Contact our Ahmedabad engineering team for site-specific sizing guidance.",
-        ]).map((para) => (
-          <p key={para} className="leading-relaxed text-muted-foreground">
-            {para}
-          </p>
-        ))}
-
-        {extra && (
-          <div className="rounded-xl bg-slate-50 p-5">
-            <h3 className="text-sm font-semibold uppercase tracking-wider text-foreground">
-              Key Takeaways
-            </h3>
-            <ul className="mt-3 space-y-2">
-              {extra.takeaways.map((pt) => (
-                <li key={pt} className="flex items-start gap-2.5 text-sm text-muted-foreground">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                  <span>{pt}</span>
-                </li>
-              ))}
-            </ul>
+          <div className="aspect-[16/10] w-full overflow-hidden rounded-xl">
+            <img
+              src={postImages[slug] ?? "/blog/choose-right-ups.jpg"}
+              alt={title}
+              className="h-full w-full object-cover"
+            />
           </div>
-        )}
+          <h2 className="text-2xl font-bold text-foreground">{title}</h2>
 
-        <Link
-          to="/quote"
-          className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground"
-        >
-          Talk to an Engineer <ArrowRight className="h-4 w-4" />
-        </Link>
-      </article>
+          {(
+            extra?.paragraphs ?? [
+              "Selecting and maintaining the right power-protection equipment—whether online UPS, industrial batteries, or servo voltage stabilizers—directly impacts equipment lifespan and uptime. Contact our Ahmedabad engineering team for site-specific sizing guidance.",
+            ]
+          ).map((para) => (
+            <p key={para} className="leading-relaxed text-muted-foreground">
+              {para}
+            </p>
+          ))}
+
+          {extra && (
+            <div className="rounded-xl bg-slate-50 p-5">
+              <h3 className="text-sm font-semibold uppercase tracking-wider text-foreground">
+                Key Takeaways
+              </h3>
+              <ul className="mt-3 space-y-2">
+                {extra.takeaways.map((pt) => (
+                  <li key={pt} className="flex items-start gap-2.5 text-sm text-muted-foreground">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <span>{pt}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
+          <Link
+            to="/quote"
+            className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground"
+          >
+            Talk to an Engineer <ArrowRight className="h-4 w-4" />
+          </Link>
+        </article>
         <div className="lg:col-span-4">
           <DetailSidebar title="Need Power Advice?" />
         </div>
