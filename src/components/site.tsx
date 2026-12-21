@@ -89,7 +89,7 @@ export const productCategories = [
     slug: "isolation-transformers",
     image: "/products/isolation-transformers.jpg",
     description: "Galvanic isolation & noise-free clean power for medical and CNC systems.",
-    items: ["Ultra Isolation Transformers", "Normal Isolation Transformers"],
+    items: ["Ultra Isolation Transformers"],
   },
 ] as const;
 
@@ -261,7 +261,7 @@ export function Header() {
                 {items && isOpen && (
                   <div className="absolute top-full left-0 z-40 pt-3">
                     <div
-                      className={`rounded-2xl border bg-white/95 py-2 shadow-lg backdrop-blur-md ${items.length > 7 ? "w-[26rem]" : "w-60"
+                      className={`rounded-2xl border bg-white py-2 shadow-lg ${items.length > 7 ? "w-[26rem]" : "w-60"
                         }`}
                     >
                       <Link
@@ -289,7 +289,7 @@ export function Header() {
                                   <ChevronDown className="h-3.5 w-3.5 -rotate-90 text-muted-foreground" />
                                 </Link>
                                 <div className="invisible absolute top-0 left-full z-50 pl-1.5 opacity-0 transition-all group-hover/sub:visible group-hover/sub:opacity-100">
-                                  <div className="w-60 rounded-2xl border bg-white/95 py-2 shadow-lg backdrop-blur-md">
+                                  <div className="w-60 rounded-2xl border bg-white py-2 shadow-lg">
                                     {subItems.map((sub) => (
                                       <Link
                                         key={sub}
@@ -717,7 +717,6 @@ export const productImages: Record<string, string> = {
   "servo-stabilizer": "/products/servo-stabilizers.jpg",
   "static-stabilizer": "/products/static-stabilizer.jpg",
   "ultra-isolation-transformers": "/products/isolation-transformers.jpg",
-  "normal-isolation-transformers": "/products/normal-isolation-transformers.jpg",
   "hitachi-ups": "/products/hitachi-ups.jpg",
   "online-ups": "/products/online-ups.jpg",
   "offline-ups": "/products/offline-ups.jpg",

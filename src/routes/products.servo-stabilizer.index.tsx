@@ -18,6 +18,10 @@ export const servoStabilizerImages: Record<string, string> = {
   "industrial-servo-voltage-stabilizer":
     "/servo-stabilizer/industrial-servo-voltage-stabilizer.png",
   "digital-servo-voltage-stabilizer": "/servo-stabilizer/digital-servo-voltage-stabilizer.png",
+  "comtech-servo-voltage-stabilizer-3-phase":
+    "/servo-stabilizer/comtech-servo-voltage-stabilizer-3-phase.jpg",
+  "comtech-servo-voltage-stabilizer-1-phase":
+    "/servo-stabilizer/comtech-servo-voltage-stabilizer-1-phase.png",
 };
 
 export interface ServoStabilizerProduct {
@@ -459,6 +463,86 @@ export const servoStabilizerProducts: ServoStabilizerProduct[] = [
       ["Operating Mode", "Auto / Manual selectable"],
       ["Protections", "High/Low Voltage, Overload, Single-phasing & Surge Protection"],
       ["Installation & Support", "Site survey, kVA sizing, commissioning & AMC by Powerforce"],
+    ],
+  },
+  {
+    slug: "comtech-servo-voltage-stabilizer-3-phase",
+    name: "Comtech Servo Voltage Stabilizer (3-Phase)",
+    capacity: "6 kVA – 2000 kVA",
+    phase: "3-Phase Air / Oil Cooled",
+    summary:
+      "Comtech 3-phase servo voltage stabilizer (6–100 kVA Air Cooled, 50–2000 kVA Oil Cooled) with >98% efficiency, up to 60 V/sec correction speed, and 10 ms response time.",
+    about:
+      "Engineered with a specially designed high-performance controller-based control circuit, the Comtech 3-Phase Servo Voltage Stabilizer delivers ±1% accuracy from no load to full load with true reproduction of input waveform and plug-and-play single control card serviceability.",
+    whoShouldChoose:
+      "Ideal for industrial plants, CNC/VMC machinery, laser cutters, printing presses, and commercial facilities needing 6 kVA to 2000 kVA three-phase voltage stabilization.",
+    features: [
+      "6 kVA to 100 kVA Air Cooled & 50 kVA to 2000 kVA Oil Cooled (3-Phase)",
+      "Fast correction speed up to 60 V/sec with 10 ms response time",
+      "High efficiency > 98% and ±1% accuracy from no load to full load",
+      "Auto / Manual operation facility with plug-and-play single control card",
+      "All parameters (O/P V, I/P V, high/low cut-off, time delay, overload) settable from front control",
+      "300% short-circuit withstand for 250 ms & Class F insulation",
+    ],
+    highlights: [
+      "300–460 V / 340–480 V / 360–460 V AC 3-Phase 50 Hz input options",
+      "380 to 415 V AC adjustable output (±1% regulation)",
+      "Low/high voltage, single-phasing, overload, short-circuit & MCB/MCCB protection",
+      "Optional input bypass switch for emergency bypass",
+    ],
+    specs: [
+      ["Product Line", "Comtech Servo Voltage Stabilizer (3-Phase)"],
+      ["Capacity", "6–100 kVA Air Cooled / 50–2000 kVA Oil Cooled (3-Phase)"],
+      ["Input Voltage Range", "300–460 V, 340–480 V, 360–460 V AC 3-Phase 50 Hz"],
+      ["System & Frequency", "4 Wire · 47 to 53 Hz"],
+      ["Output Voltage Adjustable", "380 to 415 V AC (± 1% regulation)"],
+      ["Speed of Correction", "Up to 60 V/sec (10 ms response)"],
+      ["Overload & Short Circuit", "1.2× Overload · 300% for 250 ms short circuit"],
+      ["Insulation & Climate", "Class F · 0 to 55°C · 90% RH non-condensing at 50°C"],
+      ["Cooling & Mode", "Natural Air Cooled (up to 100 kVA) / Oil Cooled (up to 2000 kVA) · Auto/Manual"],
+      [
+        "Protection",
+        "Low/High Voltage, Single Phasing, Overload, Short-circuit & MCB/MCCB at Input",
+      ],
+      ["Optional Features", "Bypass switch at input for emergency bypass"],
+    ],
+  },
+  {
+    slug: "comtech-servo-voltage-stabilizer-1-phase",
+    name: "Comtech Servo Voltage Stabilizer (1-Phase)",
+    capacity: "1 kVA – 20 kVA",
+    phase: "1-Phase Air Cooled",
+    summary:
+      "Comtech 1-phase air-cooled servo voltage stabilizer (1 kVA to 20 kVA) with 110–270 V / 140–270 V / 170–270 V input options and 220–240 V AC ±1% output.",
+    about:
+      "Designed for single-phase commercial, medical, and office loads, the Comtech 1-Phase Servo Voltage Stabilizer provides 3-wire (P, N + E) protection with up to 60 V/sec correction speed, Class F insulation, and true reproduction of input waveform.",
+    whoShouldChoose:
+      "Ideal for clinics, labs, offices, and single-phase equipment requiring 1 kVA to 20 kVA air-cooled voltage regulation.",
+    features: [
+      "1 kVA to 20 kVA Air Cooled single-phase capacities",
+      "Wide input voltage windows: 110–270 V, 140–270 V, or 170–270 V",
+      "220 to 240 V AC adjustable output (±1% regulation)",
+      "Fast correction speed up to 60 V/sec & Class F insulation",
+      "Fully Automatic / Manual mode with 1.2× overload capacity",
+      "Low/high voltage, overload, short-circuit & input MCB protection",
+    ],
+    highlights: [
+      "1 kVA – 20 kVA Air Cooled (3 Wire: P, N + E)",
+      "47 to 53 Hz input frequency · 0 to 55°C ambient",
+      "True reproduction of input waveform",
+      "Optional input bypass switch for emergency bypass",
+    ],
+    specs: [
+      ["Product Line", "Comtech Servo Voltage Stabilizer (1-Phase)"],
+      ["Capacity", "1 kVA to 20 kVA Air Cooled"],
+      ["Input Voltage Range", "110–270 V, 140–270 V, 170–270 V"],
+      ["System & Frequency", "3 Wire (P, N + E) · 47 to 53 Hz"],
+      ["Output Voltage Adjustable", "220 to 240 V AC (± 1% regulation)"],
+      ["Speed of Correction", "Up to 60 V/sec"],
+      ["Overload & Insulation", "1.2× Overload · Class F · 0 to 55°C"],
+      ["Mode & Waveform", "Fully Automatic / Manual · True Reproduction of Input"],
+      ["Protection", "Low/High Voltage, Overload, Short-circuit & MCB at Input"],
+      ["Optional Features", "Bypass switch at input for emergency bypass"],
     ],
   },
 ];

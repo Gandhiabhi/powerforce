@@ -29,7 +29,6 @@
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/static-stabilizer</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/ultra-isolation-transformers</loc><priority>0.8</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/normal-isolation-transformers</loc><priority>0.8</priority></url>
 
   <!-- Hitachi UPS Models -->
   <url><loc>https://www.powerforceindia.com/products/hitachi/single-phase-industrial-ups</loc><priority>0.7</priority></url>
@@ -214,18 +213,15 @@
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/servo-stabilizer-for-home</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/industrial-servo-voltage-stabilizer</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/digital-servo-voltage-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/comtech-servo-voltage-stabilizer-3-phase</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/comtech-servo-voltage-stabilizer-1-phase</loc><priority>0.7</priority></url>
 
   <!-- Static Stabilizer Models -->
   <url><loc>https://www.powerforceindia.com/products/static-stabilizer/three-phase-static-voltage-stabilizer</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/static-stabilizer/single-phase-static-voltage-stabilizer</loc><priority>0.7</priority></url>
 
   <!-- Ultra Isolation Transformer Models -->
-  <url><loc>https://www.powerforceindia.com/products/ultra-isolation-transformers/three-phase-ultra-isolation-transformer</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/ultra-isolation-transformers/single-phase-ultra-isolation-transformer</loc><priority>0.7</priority></url>
-
-  <!-- Normal Isolation Transformer Models -->
-  <url><loc>https://www.powerforceindia.com/products/normal-isolation-transformers/three-phase-normal-isolation-transformer</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/normal-isolation-transformers/single-phase-normal-isolation-transformer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/ultra-isolation-transformers/ultra-isolation-transformer</loc><priority>0.7</priority></url>
 
   <!-- Solutions -->
   <url><loc>https://www.powerforceindia.com/solutions/home-and-office</loc><priority>0.8</priority></url>

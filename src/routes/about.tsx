@@ -119,6 +119,12 @@ function AboutPage() {
               image: "/achivement/schneider.png",
               desc: "Presented to Rajendra Kalariya, Powerforce Energy Solution Pvt. Ltd., Ahmedabad, for Easy UPS solutions growth across Gujarat.",
             },
+            {
+              title: "Select Partner — APC & IT Solutions",
+              issuer: "Schneider Electric · Since June 2022",
+              image: "/achivement/schneider-select-partner.png",
+              desc: "Official Account Level Certificate confirming Powerforce Energy Solution Pvt. Ltd. as a Schneider Electric Select Partner for APC and IT solutions.",
+            },
           ].map((item) => (
             <button
               key={item.title}
