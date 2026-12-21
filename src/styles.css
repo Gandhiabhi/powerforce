@@ -14,6 +14,7 @@
     opacity: 0;
     transform: translateY(10px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -171,9 +172,12 @@
 }
 
 @keyframes floatSlow {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(0px);
   }
+
   50% {
     transform: translateY(-12px);
   }
@@ -187,6 +191,7 @@
   0% {
     transform: translateX(0%);
   }
+
   100% {
     transform: translateX(-50%);
   }
@@ -207,6 +212,6 @@
   animation: flowDash 1s linear infinite;
 }
 
-main section + section {
+main section+section {
   margin-top: 1.5rem;
 }

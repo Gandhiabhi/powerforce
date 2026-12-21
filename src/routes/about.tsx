@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { CheckCircle2 } from "lucide-react";
+import { useState } from "react";
+import { CheckCircle2, X, ZoomIn } from "lucide-react";
 import {
   Page,
   card,
@@ -27,6 +28,13 @@ export const Route = createFileRoute("/about")({
 });
 
 function AboutPage() {
+  const [activeAward, setActiveAward] = useState<{
+    title: string;
+    issuer: string;
+    image: string;
+    desc: string;
+  } | null>(null);
+
   return (
     <Page
       title="About Powerforce"
@@ -75,6 +83,115 @@ function AboutPage() {
           </ul>
         </div>
       </div>
+
+      <div className="mt-14">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 className="text-2xl font-bold text-foreground">Achievements &amp; Recognition</h2>
+            <p className="mt-1 text-sm text-muted-foreground">
+              Industry awards and OEM certifications recognizing our performance across Gujarat.
+            </p>
+          </div>
+        </div>
+        <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {[
+            {
+              title: "Exide Industrial All Stars — Titanium Dealer",
+              issuer: "Exide Reserve Power · 2026–2027",
+              image: "/achivement/Gemini_Generated_Image_16f0b933ddd4.png",
+              desc: "Certified Authorised Exide Reserve Power (Industrial) All Stars Titanium Dealer for Powerforce Energy Solution Pvt. Ltd.",
+            },
+            {
+              title: "Emerging 3 Phase Partner — Gujarat",
+              issuer: "Schneider Electric",
+              image: "/achivement/life is on schneider.png",
+              desc: "Recognized by Schneider Electric for excellence in three-phase UPS and critical power deployments across Gujarat.",
+            },
+            {
+              title: "Best HBN Luminous Partner — Gujarat",
+              issuer: "Schneider Electric",
+              image: "/achivement/schneider eletric.png",
+              desc: "Awarded Best HBN Luminous Partner in Gujarat for dependable backup power distribution and customer support.",
+            },
+            {
+              title: "Best Emerging Up-country Easy Partner — Gujarat",
+              issuer: "Schneider Electric",
+              image: "/achivement/schneider.png",
+              desc: "Presented to Rajendra Kalariya, Powerforce Energy Solution Pvt. Ltd., Ahmedabad, for Easy UPS solutions growth across Gujarat.",
+            },
+            {
+              title: "Select Partner — APC & IT Solutions",
+              issuer: "Schneider Electric · Since June 2022",
+              image: "/achivement/schneider-select-partner.png",
+              desc: "Official Account Level Certificate confirming Powerforce Energy Solution Pvt. Ltd. as a Schneider Electric Select Partner for APC and IT solutions.",
+            },
+          ].map((item) => (
+            <button
+              key={item.title}
+              type="button"
+              onClick={() => setActiveAward(item)}
+              className={`${card} group flex flex-col justify-between p-5 text-left transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
+            >
+              <div>
+                <div className="relative mb-4 flex aspect-[4/3] w-full items-center justify-center overflow-hidden rounded-xl bg-white p-2">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    loading="lazy"
+                    className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                  />
+                  <span className="absolute right-2.5 bottom-2.5 inline-flex items-center gap-1 rounded-full bg-slate-900/75 px-2.5 py-1 text-[11px] font-medium text-white opacity-0 transition-opacity group-hover:opacity-100">
+                    <ZoomIn className="h-3.5 w-3.5" /> View full size
+                  </span>
+                </div>
+                <div className="text-xs font-semibold uppercase tracking-wider text-primary">
+                  {item.issuer}
+                </div>
+                <h3 className="mt-1.5 font-semibold text-foreground">{item.title}</h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">{item.desc}</p>
+              </div>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {activeAward && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={activeAward.title}
+          onClick={() => setActiveAward(null)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-h-[90vh] w-full max-w-3xl overflow-auto rounded-2xl bg-white p-5 shadow-2xl"
+          >
+            <button
+              type="button"
+              onClick={() => setActiveAward(null)}
+              aria-label="Close preview"
+              className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full bg-slate-100 text-slate-700 hover:bg-slate-200"
+            >
+              <X className="h-5 w-5" />
+            </button>
+            <div className="flex max-h-[70vh] items-center justify-center overflow-hidden rounded-xl bg-slate-50 p-2">
+              <img
+                src={activeAward.image}
+                alt={activeAward.title}
+                className="max-h-[68vh] w-auto object-contain"
+              />
+            </div>
+            <div className="mt-4">
+              <div className="text-xs font-semibold uppercase tracking-wider text-primary">
+                {activeAward.issuer}
+              </div>
+              <h3 className="mt-1 text-lg font-bold text-foreground">{activeAward.title}</h3>
+              <p className="mt-1 text-sm text-muted-foreground">{activeAward.desc}</p>
+            </div>
+          </div>
+        </div>
+      )}
 
       <div className="mt-14">
         <h2 className="text-2xl font-bold text-foreground">Our 4-Step Delivery Process</h2>

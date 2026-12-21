@@ -38,8 +38,6 @@ import { Route as ProductsHitachiIndexRouteImport } from './routes/products.hita
 import { Route as ProductsHitachiSlugRouteImport } from './routes/products.hitachi.$slug'
 import { Route as ProductsInverterIndexRouteImport } from './routes/products.inverter.index'
 import { Route as ProductsInverterSlugRouteImport } from './routes/products.inverter.$slug'
-import { Route as ProductsNormalIsolationTransformersIndexRouteImport } from './routes/products.normal-isolation-transformers.index'
-import { Route as ProductsNormalIsolationTransformersSlugRouteImport } from './routes/products.normal-isolation-transformers.$slug'
 import { Route as ProductsServoStabilizerIndexRouteImport } from './routes/products.servo-stabilizer.index'
 import { Route as ProductsServoStabilizerSlugRouteImport } from './routes/products.servo-stabilizer.$slug'
 import { Route as ProductsSolarBatteryIndexRouteImport } from './routes/products.solar-battery.index'
@@ -199,18 +197,6 @@ const ProductsInverterSlugRoute = ProductsInverterSlugRouteImport.update({
   path: '/products/inverter/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ProductsNormalIsolationTransformersIndexRoute =
-  ProductsNormalIsolationTransformersIndexRouteImport.update({
-    id: '/products/normal-isolation-transformers/',
-    path: '/products/normal-isolation-transformers/',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const ProductsNormalIsolationTransformersSlugRoute =
-  ProductsNormalIsolationTransformersSlugRouteImport.update({
-    id: '/products/normal-isolation-transformers/$slug',
-    path: '/products/normal-isolation-transformers/$slug',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const ProductsServoStabilizerIndexRoute =
   ProductsServoStabilizerIndexRouteImport.update({
     id: '/products/servo-stabilizer/',
@@ -307,7 +293,6 @@ export interface FileRoutesByFullPath {
   '/products/eaton/$slug': typeof ProductsEatonSlugRoute
   '/products/hitachi/$slug': typeof ProductsHitachiSlugRoute
   '/products/inverter/$slug': typeof ProductsInverterSlugRoute
-  '/products/normal-isolation-transformers/$slug': typeof ProductsNormalIsolationTransformersSlugRoute
   '/products/servo-stabilizer/$slug': typeof ProductsServoStabilizerSlugRoute
   '/products/solar-battery/$slug': typeof ProductsSolarBatterySlugRoute
   '/products/static-stabilizer/$slug': typeof ProductsStaticStabilizerSlugRoute
@@ -318,7 +303,6 @@ export interface FileRoutesByFullPath {
   '/products/eaton/': typeof ProductsEatonIndexRoute
   '/products/hitachi/': typeof ProductsHitachiIndexRoute
   '/products/inverter/': typeof ProductsInverterIndexRoute
-  '/products/normal-isolation-transformers/': typeof ProductsNormalIsolationTransformersIndexRoute
   '/products/servo-stabilizer/': typeof ProductsServoStabilizerIndexRoute
   '/products/solar-battery/': typeof ProductsSolarBatteryIndexRoute
   '/products/static-stabilizer/': typeof ProductsStaticStabilizerIndexRoute
@@ -352,7 +336,6 @@ export interface FileRoutesByTo {
   '/products/eaton/$slug': typeof ProductsEatonSlugRoute
   '/products/hitachi/$slug': typeof ProductsHitachiSlugRoute
   '/products/inverter/$slug': typeof ProductsInverterSlugRoute
-  '/products/normal-isolation-transformers/$slug': typeof ProductsNormalIsolationTransformersSlugRoute
   '/products/servo-stabilizer/$slug': typeof ProductsServoStabilizerSlugRoute
   '/products/solar-battery/$slug': typeof ProductsSolarBatterySlugRoute
   '/products/static-stabilizer/$slug': typeof ProductsStaticStabilizerSlugRoute
@@ -363,7 +346,6 @@ export interface FileRoutesByTo {
   '/products/eaton': typeof ProductsEatonIndexRoute
   '/products/hitachi': typeof ProductsHitachiIndexRoute
   '/products/inverter': typeof ProductsInverterIndexRoute
-  '/products/normal-isolation-transformers': typeof ProductsNormalIsolationTransformersIndexRoute
   '/products/servo-stabilizer': typeof ProductsServoStabilizerIndexRoute
   '/products/solar-battery': typeof ProductsSolarBatteryIndexRoute
   '/products/static-stabilizer': typeof ProductsStaticStabilizerIndexRoute
@@ -398,7 +380,6 @@ export interface FileRoutesById {
   '/products/eaton/$slug': typeof ProductsEatonSlugRoute
   '/products/hitachi/$slug': typeof ProductsHitachiSlugRoute
   '/products/inverter/$slug': typeof ProductsInverterSlugRoute
-  '/products/normal-isolation-transformers/$slug': typeof ProductsNormalIsolationTransformersSlugRoute
   '/products/servo-stabilizer/$slug': typeof ProductsServoStabilizerSlugRoute
   '/products/solar-battery/$slug': typeof ProductsSolarBatterySlugRoute
   '/products/static-stabilizer/$slug': typeof ProductsStaticStabilizerSlugRoute
@@ -409,7 +390,6 @@ export interface FileRoutesById {
   '/products/eaton/': typeof ProductsEatonIndexRoute
   '/products/hitachi/': typeof ProductsHitachiIndexRoute
   '/products/inverter/': typeof ProductsInverterIndexRoute
-  '/products/normal-isolation-transformers/': typeof ProductsNormalIsolationTransformersIndexRoute
   '/products/servo-stabilizer/': typeof ProductsServoStabilizerIndexRoute
   '/products/solar-battery/': typeof ProductsSolarBatteryIndexRoute
   '/products/static-stabilizer/': typeof ProductsStaticStabilizerIndexRoute
@@ -445,7 +425,6 @@ export interface FileRouteTypes {
     | '/products/eaton/$slug'
     | '/products/hitachi/$slug'
     | '/products/inverter/$slug'
-    | '/products/normal-isolation-transformers/$slug'
     | '/products/servo-stabilizer/$slug'
     | '/products/solar-battery/$slug'
     | '/products/static-stabilizer/$slug'
@@ -456,7 +435,6 @@ export interface FileRouteTypes {
     | '/products/eaton/'
     | '/products/hitachi/'
     | '/products/inverter/'
-    | '/products/normal-isolation-transformers/'
     | '/products/servo-stabilizer/'
     | '/products/solar-battery/'
     | '/products/static-stabilizer/'
@@ -490,7 +468,6 @@ export interface FileRouteTypes {
     | '/products/eaton/$slug'
     | '/products/hitachi/$slug'
     | '/products/inverter/$slug'
-    | '/products/normal-isolation-transformers/$slug'
     | '/products/servo-stabilizer/$slug'
     | '/products/solar-battery/$slug'
     | '/products/static-stabilizer/$slug'
@@ -501,7 +478,6 @@ export interface FileRouteTypes {
     | '/products/eaton'
     | '/products/hitachi'
     | '/products/inverter'
-    | '/products/normal-isolation-transformers'
     | '/products/servo-stabilizer'
     | '/products/solar-battery'
     | '/products/static-stabilizer'
@@ -535,7 +511,6 @@ export interface FileRouteTypes {
     | '/products/eaton/$slug'
     | '/products/hitachi/$slug'
     | '/products/inverter/$slug'
-    | '/products/normal-isolation-transformers/$slug'
     | '/products/servo-stabilizer/$slug'
     | '/products/solar-battery/$slug'
     | '/products/static-stabilizer/$slug'
@@ -546,7 +521,6 @@ export interface FileRouteTypes {
     | '/products/eaton/'
     | '/products/hitachi/'
     | '/products/inverter/'
-    | '/products/normal-isolation-transformers/'
     | '/products/servo-stabilizer/'
     | '/products/solar-battery/'
     | '/products/static-stabilizer/'
@@ -581,7 +555,6 @@ export interface RootRouteChildren {
   ProductsEatonSlugRoute: typeof ProductsEatonSlugRoute
   ProductsHitachiSlugRoute: typeof ProductsHitachiSlugRoute
   ProductsInverterSlugRoute: typeof ProductsInverterSlugRoute
-  ProductsNormalIsolationTransformersSlugRoute: typeof ProductsNormalIsolationTransformersSlugRoute
   ProductsServoStabilizerSlugRoute: typeof ProductsServoStabilizerSlugRoute
   ProductsSolarBatterySlugRoute: typeof ProductsSolarBatterySlugRoute
   ProductsStaticStabilizerSlugRoute: typeof ProductsStaticStabilizerSlugRoute
@@ -592,7 +565,6 @@ export interface RootRouteChildren {
   ProductsEatonIndexRoute: typeof ProductsEatonIndexRoute
   ProductsHitachiIndexRoute: typeof ProductsHitachiIndexRoute
   ProductsInverterIndexRoute: typeof ProductsInverterIndexRoute
-  ProductsNormalIsolationTransformersIndexRoute: typeof ProductsNormalIsolationTransformersIndexRoute
   ProductsServoStabilizerIndexRoute: typeof ProductsServoStabilizerIndexRoute
   ProductsSolarBatteryIndexRoute: typeof ProductsSolarBatteryIndexRoute
   ProductsStaticStabilizerIndexRoute: typeof ProductsStaticStabilizerIndexRoute
@@ -806,20 +778,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductsInverterSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/products/normal-isolation-transformers/': {
-      id: '/products/normal-isolation-transformers/'
-      path: '/products/normal-isolation-transformers'
-      fullPath: '/products/normal-isolation-transformers/'
-      preLoaderRoute: typeof ProductsNormalIsolationTransformersIndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/products/normal-isolation-transformers/$slug': {
-      id: '/products/normal-isolation-transformers/$slug'
-      path: '/products/normal-isolation-transformers/$slug'
-      fullPath: '/products/normal-isolation-transformers/$slug'
-      preLoaderRoute: typeof ProductsNormalIsolationTransformersSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/products/servo-stabilizer/': {
       id: '/products/servo-stabilizer/'
       path: '/products/servo-stabilizer'
@@ -933,8 +891,6 @@ const rootRouteChildren: RootRouteChildren = {
   ProductsEatonSlugRoute: ProductsEatonSlugRoute,
   ProductsHitachiSlugRoute: ProductsHitachiSlugRoute,
   ProductsInverterSlugRoute: ProductsInverterSlugRoute,
-  ProductsNormalIsolationTransformersSlugRoute:
-    ProductsNormalIsolationTransformersSlugRoute,
   ProductsServoStabilizerSlugRoute: ProductsServoStabilizerSlugRoute,
   ProductsSolarBatterySlugRoute: ProductsSolarBatterySlugRoute,
   ProductsStaticStabilizerSlugRoute: ProductsStaticStabilizerSlugRoute,
@@ -946,8 +902,6 @@ const rootRouteChildren: RootRouteChildren = {
   ProductsEatonIndexRoute: ProductsEatonIndexRoute,
   ProductsHitachiIndexRoute: ProductsHitachiIndexRoute,
   ProductsInverterIndexRoute: ProductsInverterIndexRoute,
-  ProductsNormalIsolationTransformersIndexRoute:
-    ProductsNormalIsolationTransformersIndexRoute,
   ProductsServoStabilizerIndexRoute: ProductsServoStabilizerIndexRoute,
   ProductsSolarBatteryIndexRoute: ProductsSolarBatteryIndexRoute,
   ProductsStaticStabilizerIndexRoute: ProductsStaticStabilizerIndexRoute,

@@ -259,14 +259,14 @@ export const apcProducts = [
   },
   {
     slug: "apcsmt1500rmi2uch",
-    name: "APC Smart UPS T series 1000VA rack",
+    name: "APC Smart UPS T series 1500VA rack",
     capacity: "1500VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
     summary:
       "Overview Presentation Intelligent and efficient network power protection from entry level to scalable runtime. Ideal UPS for servers, point-of-sale, routers, switches, hubs and other network devices. Lead time Usually in Stock",
     specs: [
-      ["Model", "APC Smart UPS T series 1000VA rack"],
+      ["Model", "APC Smart UPS T series 1500VA rack"],
       ["Capacity", "1500VA"],
       ["Phase", "Single Phase"],
       ["Topology", "Line-Interactive"],
@@ -331,7 +331,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua750ich",
-    name: "APC Smart UPS T series 750VA",
+    name: "APC Smart-UPS SUA 750VA",
     capacity: "750VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -354,7 +354,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua1000ich",
-    name: "APC Smart UPS T series 1000VA",
+    name: "APC Smart-UPS SUA 1000VA",
     capacity: "1000VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -377,7 +377,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua1500ich",
-    name: "APC Smart UPS T series 1500VA",
+    name: "APC Smart-UPS SUA 1500VA",
     capacity: "1500VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -400,7 +400,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua2200ich",
-    name: "APC Smart UPS T series 2200VA",
+    name: "APC Smart-UPS SUA 2200VA",
     capacity: "2200VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -423,7 +423,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua3000ich",
-    name: "APC Smart UPS T series 3000VA",
+    name: "APC Smart-UPS SUA 3000VA",
     capacity: "3000VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -446,7 +446,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua1000uxich",
-    name: "APC Smart UPS T series 1000VA Long-effect model without built-in battery",
+    name: "APC Smart-UPS SUA 1000VA Long-effect model without built-in battery",
     capacity: "1000VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -469,7 +469,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua2200uxich",
-    name: "APC Smart UPS T series 2200VA Long-effect model without built-in battery",
+    name: "APC Smart-UPS SUA 2200VA Long-effect model without built-in battery",
     capacity: "2200VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -492,7 +492,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua3000uxich",
-    name: "APC Smart UPS T series 3000VA Long-effect model without built-in battery",
+    name: "APC Smart-UPS SUA 3000VA Long-effect model without built-in battery",
     capacity: "3000VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -515,7 +515,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua1000r2ich",
-    name: "APC Smart UPS T series 1000VA rack",
+    name: "APC Smart-UPS SUA 1000VA rack",
     capacity: "1000VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -538,7 +538,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua1500r2ich",
-    name: "APC Smart UPS T series 1500VA rack",
+    name: "APC Smart-UPS SUA 1500VA rack",
     capacity: "1500VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -561,7 +561,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua2200r2ich",
-    name: "APC Smart UPS T series 2200VA rack",
+    name: "APC Smart-UPS SUA 2200VA rack",
     capacity: "2200VA",
     phase: "Single Phase",
     topology: "Online Double-Conversion",
@@ -587,7 +587,7 @@ export const apcProducts = [
   },
   {
     slug: "apcsua3000r2ich",
-    name: "APC Smart UPS T series 3000VA rack",
+    name: "APC Smart-UPS SUA 3000VA rack",
     capacity: "3000VA",
     phase: "Single Phase",
     topology: "Line-Interactive",
@@ -615,7 +615,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "Physical Colour Black Height 6.50 in (16.5 cm) Width 3.58 in (9.1 cm) Depth 11.18 in (28.4 cm) Net weight 13.89 lb(US) (6.3 kg) Mounting location Front Mounting preference No preference Mounting mode Not rack-mountable Two post mountable...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BXS Series 500VA"],
       ["Capacity", "500VA"],
@@ -623,11 +623,11 @@ export const apcProducts = [
       ["Topology", "Online Double-Conversion / Line-Interactive"],
       ["Run time for load WMin-max: 33-330 W", "2min 33s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "330 W"],
       ["Rated power in VA", "550 VA"],
-      ["Input Connection Type", "NEMA 5-15P"],
+      ["Input Connection Type", "IEC / India 3-Pin"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
   },
@@ -638,7 +638,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "Physical Colour Black Height 6.30 in (160 mm) Width 4.72 in (120 mm) Depth 13.98 in (355 mm) Net weight 12.13 lb(US) (5.5 kg) USB compatible Yes Input plug standard 5-15P Input voltage limits 108...150 V Input protection type Circuit bre...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BXS Series 750VA"],
       ["Capacity", "750VA"],
@@ -646,10 +646,10 @@ export const apcProducts = [
       ["Topology", "Online Double-Conversion / Line-Interactive"],
       ["Run time for load WMin-max: 41-410 W", "1min 56s"],
       ["Max. Capacity Used", "100 %"],
-      ["Other Input Voltage", "108...150 V"],
+      ["Other Input Voltage", "140...300 V"],
       ["Rated power in W", "410 W"],
       ["Rated power in VA", "750 VA"],
-      ["output connection type", "4 NEMA 5-15R"],
+      ["output connection type", "4 Universal / IEC outlets"],
       ["Number of cables", "1"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
@@ -661,7 +661,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "Input plug standard 5-15P Input voltage limits 108...150 V Input protection type Circuit breaker Output Maximum configurable power in W 480 W Output frequency 50/60 Hz Wave type Stepped approximation to a sinewave Environmental IP degree...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BXS Series 950VA"],
       ["Capacity", "950VA"],
@@ -669,10 +669,10 @@ export const apcProducts = [
       ["Topology", "Online Double-Conversion / Line-Interactive"],
       ["Run time for load WMin-max: 48-480 W", "1min 31s"],
       ["Max. Capacity Used", "100 %"],
-      ["Other Input Voltage", "108...150 V"],
+      ["Other Input Voltage", "140...300 V"],
       ["Rated power in W", "480 W"],
       ["Rated power in VA", "950 VA"],
-      ["output connection type", "6 NEMA 5-15R"],
+      ["output connection type", "6 Universal / IEC outlets"],
       ["Number of cables", "1"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
@@ -684,7 +684,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "Input plug standard 5-15P Input voltage limits 108...150 V Input protection type Circuit breaker Output Maximum configurable power in W 650 W Output frequency 50/60 Hz Wave type Stepped approximation to a sinewave Environmental IP degree...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BXS Series 1200VA"],
       ["Capacity", "1200VA"],
@@ -692,10 +692,10 @@ export const apcProducts = [
       ["Topology", "Online Double-Conversion / Line-Interactive"],
       ["Run time for load WMin-max: 65-650 W", "1min 1s"],
       ["Max. Capacity Used", "100 %"],
-      ["Other Input Voltage", "108...150 V"],
+      ["Other Input Voltage", "140...300 V"],
       ["Rated power in W", "650 W"],
       ["Rated power in VA", "1200 VA"],
-      ["output connection type", "8 NEMA 5-15R"],
+      ["output connection type", "8 Universal / IEC outlets"],
       ["Number of cables", "1"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
@@ -707,7 +707,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "General Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Beige Height 6.50 in (16.5 cm) Width 3.58 in (9.1 cm) Depth 11.18 in (28.4 cm) Net weight 12.52 lb(US) (5.68 kg) Mounting loca...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BK Series 350VA"],
       ["Capacity", "210 W"],
@@ -716,8 +716,8 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 21-210 W", "5min 17s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "210 W"],
       ["Rated power in VA", "350 VA"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
@@ -730,7 +730,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "General Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Beige Height 6.50 in (16.5 cm) Width 3.58 in (9.1 cm) Depth 11.18 in (28.4 cm) Net weight 13.82 lb(US) (6.27 kg) Mounting loca...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BK Series 500VA"],
       ["Capacity", "300 W"],
@@ -739,8 +739,8 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 30-300 W", "3min 24s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "300 W"],
       ["Rated power in VA", "500 VA"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
@@ -753,7 +753,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "General Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Beige Height 6.50 in (16.5 cm) Width 3.58 in (9.1 cm) Depth 11.18 in (28.4 cm) Net weight 13.82 lb(US) (6.27 kg) Mounting loca...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BK Series 650VA"],
       ["Capacity", "300 W"],
@@ -762,8 +762,8 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 30-300 W", "3min 24s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "300 W"],
       ["Rated power in VA", "500 VA"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
@@ -776,7 +776,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "General Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Beige Height 6.50 in (16.5 cm) Width 3.58 in (9.1 cm) Depth 11.18 in (28.4 cm) Net weight 13.82 lb(US) (6.27 kg) Mounting loca...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BK Series 650VA AS"],
       ["Capacity", "300 W"],
@@ -785,8 +785,8 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 30-300 W", "3min 24s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "300 W"],
       ["Rated power in VA", "500 VA"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
@@ -799,7 +799,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Line-Interactive",
     summary:
-      "General Provided equipment CD with software telephone cable user manual USB cable warranty card Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Black Height 9.84 in (25 cm) Width 3.9...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS PRO Series 550VA"],
       ["Capacity", "550VA"],
@@ -811,7 +811,7 @@ export const apcProducts = [
       ["Main Input Voltage", "230 V"],
       ["Rated power in W", "600 W"],
       ["Rated power in VA", "1000 VA"],
-      ["output connection type", "3 chinese outlet 3 chinese outlet surge"],
+      ["output connection type", "3 Universal / IEC outlets + 3 surge"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
   },
@@ -822,7 +822,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Line-Interactive",
     summary:
-      "General Provided equipment CD with software telephone cable user manual USB cable warranty card Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Black Height 9.84 in (25 cm) Width 3.9...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS PRO Series 1000VA"],
       ["Capacity", "1000VA"],
@@ -834,7 +834,7 @@ export const apcProducts = [
       ["Main Input Voltage", "230 V"],
       ["Rated power in W", "600 W"],
       ["Rated power in VA", "1000 VA"],
-      ["output connection type", "3 chinese outlet 3 chinese outlet surge"],
+      ["output connection type", "3 Universal / IEC outlets + 3 surge"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
   },
@@ -845,7 +845,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Line-Interactive",
     summary:
-      "General Provided equipment User manual USB cable Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Height 11.85 in (30.1 cm) Width 4.41 in (11.2 cm) Depth 15.04 in (38.2 cm) Net weight 26.68 ...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS PRO Series 1500VA"],
       ["Capacity", "1500VA"],
@@ -854,10 +854,10 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 87-865 W", "3min 50s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
       ["Rated power in W", "865 W"],
       ["Rated power in VA", "1500 VA"],
-      ["output connection type", "5 NEMA 5-15R 5 NEMA 5-15R surge"],
+      ["output connection type", "5 Universal / IEC outlets + surge"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
   },
@@ -868,7 +868,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "Overview Lead time Usually in Stock Main Number of cables 1 Battery type Lead-acid battery Provided equipment User manual Physical Colour Black Height 11.85 in (30.1 cm) Width 4.41 in (11.2 cm) Depth 15.04 in (38.2 cm) Net weight 29.54 l...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS PRO Series BR24BPG"],
       ["Capacity", "1500VA"],
@@ -887,21 +887,21 @@ export const apcProducts = [
   {
     slug: "apc-bx650ci-cn",
     name: "APC Back-UPS BX Series 650VA",
-    capacity: "1100VA",
+    capacity: "650VA",
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "General Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Black Height 6.50 in (16.5 cm) Width 3.58 in (9.1 cm) Depth 11.18 in (28.4 cm) Net weight 13.82 lb(US) (6.27 kg) Mounting loca...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BX Series 650VA"],
-      ["Capacity", "1100VA"],
+      ["Capacity", "650VA"],
       ["Phase", "Single Phase"],
       ["Topology", "Online Double-Conversion / Line-Interactive"],
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 30-300 W", "3min 24s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "300 W"],
       ["Rated power in VA", "500 VA"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
@@ -937,7 +937,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Line-Interactive",
     summary:
-      "General Provided equipment User manual USB cable Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Height 11.85 in (30.1 cm) Width 4.41 in (11.2 cm) Depth 15.04 in (38.2 cm) Net weight 26.68 ...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS PRO Series 1500VA"],
       ["Capacity", "1500VA"],
@@ -946,10 +946,10 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 87-865 W", "3min 50s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
       ["Rated power in W", "865 W"],
       ["Rated power in VA", "1500 VA"],
-      ["output connection type", "5 NEMA 5-15R 5 NEMA 5-15R surge"],
+      ["output connection type", "5 Universal / IEC outlets + surge"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
   },
@@ -960,7 +960,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Line-Interactive",
     summary:
-      "General Provided equipment User manual USB cable Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Height 11.85 in (30.1 cm) Width 4.41 in (11.2 cm) Depth 15.04 in (38.2 cm) Net weight 26.68 ...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS PRO Series 1500VA"],
       ["Capacity", "1500VA"],
@@ -969,10 +969,10 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 87-865 W", "3min 50s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
       ["Rated power in W", "865 W"],
       ["Rated power in VA", "1500 VA"],
-      ["output connection type", "5 NEMA 5-15R 5 NEMA 5-15R surge"],
+      ["output connection type", "5 Universal / IEC outlets + surge"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
   },
@@ -983,7 +983,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "General Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Black Height 6.50 in (16.5 cm) Width 3.58 in (9.1 cm) Depth 11.18 in (28.4 cm) Net weight 13.82 lb(US) (6.27 kg) Mounting loca...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BP Series 650VA"],
       ["Capacity", "650VA"],
@@ -992,8 +992,8 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 30-300 W", "3min 24s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "300 W"],
       ["Rated power in VA", "500 VA"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
@@ -1006,7 +1006,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "General Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Black Height 6.50 in (16.5 cm) Width 3.58 in (9.1 cm) Depth 11.18 in (28.4 cm) Net weight 13.82 lb(US) (6.27 kg) Mounting loca...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BP Series 1000VA"],
       ["Capacity", "1000VA"],
@@ -1015,8 +1015,8 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 30-300 W", "3min 24s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "300 W"],
       ["Rated power in VA", "500 VA"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
@@ -1029,7 +1029,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Online Double-Conversion / Line-Interactive",
     summary:
-      "General Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Colour Black Height 5.47 in (13.9 cm) Width 10.79 in (27.4 cm) Depth 4.13 in (10.5 cm) Net weight 7.69 lb(US) (3.49 kg) Mounting pref...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BK Series 500VA"],
       ["Capacity", "500VA"],
@@ -1038,8 +1038,8 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 36-360 W", "2min 31s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
-      ["Main Output Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
+      ["Main Output Voltage", "230 V"],
       ["Rated power in W", "360 W"],
       ["Rated power in VA", "650 VA"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
@@ -1052,7 +1052,7 @@ export const apcProducts = [
     phase: "Single Phase",
     topology: "Line-Interactive",
     summary:
-      "General Provided equipment User manual Number of power module free slots 0 Number of power module filled slots 0 Redundant No Physical Height 5.47 in (13.9 cm) Width 4.13 in (10.5 cm) Depth 10.79 in (27.4 cm) Net weight 6.83 lb(US) (3.1 ...",
+      "Reliable APC single-phase UPS providing clean battery backup, surge protection, and automatic voltage regulation for workstations, network gear, and commercial IT.",
     specs: [
       ["Model", "APC Back-UPS BK Series 650VA"],
       ["Capacity", "650VA"],
@@ -1061,10 +1061,10 @@ export const apcProducts = [
       ["Lead time", "Usually in Stock"],
       ["Run time for load WMin-max: 36-360 W", "1min 54s"],
       ["Max. Capacity Used", "100 %"],
-      ["Main Input Voltage", "120 V"],
+      ["Main Input Voltage", "230 V"],
       ["Rated power in W", "360 W"],
       ["Rated power in VA", "650 VA"],
-      ["output connection type", "5 NEMA 5-15R 2 NEMA 5-15R surge"],
+      ["output connection type", "5 Universal / IEC outlets + 2 surge"],
       ["Installation & Support", "Site survey, load-bank commissioning & 24/7 AMC by Powerforce"],
     ] as Array<[string, string]>,
   },

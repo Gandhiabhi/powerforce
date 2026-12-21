@@ -839,6 +839,32 @@ export const vertivCatalogSpecs: Record<string, VertivCatalogDetail> = {
   },
 };
 
+const vertivSlugAliases: Record<string, string> = {
+  "vertiv-liebert-ita2": "vertiv-liebert-ita2-ups-1-3-kva",
+  "vertiv-trinergy-cube": "vertiv-trinergy-3-phase-large-ups-1500-2000-kw-400v-ce",
+  "vertiv-powerups-9000": "vertiv-powerups-9000-high-performance-modular-ups-1250-1800kw-ce",
+  "vertiv-liebert-exm2": "liebert-exm2",
+  "vertiv-liebert-apm2": "vertiv-liebert-apm2-30-600kw",
+  "vertiv-energycore-lithium-ion": "vertiv-energycore-lithium-ion-battery-cabinets",
+  "liebert-aps": "liebert-aps-5kva-20kva",
+  "liebert-hipulse-u": "liebert-hipulse-u-30kva-500kva",
+  "vertiv-powerups-9000-modular":
+    "vertiv-powerups-9000-high-performance-modular-ups-1250-1800kw-ce",
+  "liebert-apm": "liebert-apm-ups-30-600-kw",
+  "liebert-gxt-mt-plus-cx": "liebert-gxt-mt-cx-16a",
+  "liebert-gxt-mt-plus-20-kva": "liebert-gxt-mt-3x1-10-20kva",
+  "liebert-ita2-5-20-kva": "liebert-ita2-ups",
+  "liebert-80-enet": "liebert-sx-60kva-200kva",
+  "vertiv-hpl-lithium-ion": "vertiv-hpl-lithium-ion-battery-energy-storage-system",
+  "liebert-apm-150-300": "liebert-apm-30kw-300kw",
+  "vertiv-battery-monitoring-unit": "ibmu-battery-monitoring-unit",
+  "liebert-apm-30-150": "liebert-apm-18kw-90kw",
+  "liebert-gxt-mt-plus-1-3-kva": "liebert-gxt-mt-1-2-3kva",
+  "liebert-gxt-mt-plus-6-10-kva": "liebert-gxt-mt-1x1-6-10kva",
+  "liebert-hipulse-e": "liebert-hipulse-ex-80kva-200kva",
+  "liebert-powerbank-600": "liebert-powerbank-600-rt-3-x-1",
+};
+
 export function findVertivCatalogDetails(
   slug: string,
   name: string,
@@ -849,16 +875,10 @@ export function findVertivCatalogDetails(
       .replace(/[®™]/g, "")
       .replace(/[^a-z0-9]+/g, "-")
       .replace(/^-|-$/g, "");
-  const targetName = norm(name);
+  const aliasKey = vertivSlugAliases[slug];
+  if (aliasKey && vertivCatalogSpecs[aliasKey]) return vertivCatalogSpecs[aliasKey];
   if (vertivCatalogSpecs[slug]) return vertivCatalogSpecs[slug];
+  const targetName = norm(name);
   if (vertivCatalogSpecs[targetName]) return vertivCatalogSpecs[targetName];
-  const tokens = targetName
-    .split("-")
-    .filter((t) => t.length >= 2 && t !== "vertiv" && t !== "liebert" && t !== "ups");
-  for (const [k, v] of Object.entries(vertivCatalogSpecs)) {
-    if (tokens.length > 0 && tokens.every((tok) => k.includes(tok))) {
-      return v;
-    }
-  }
   return undefined;
 }
