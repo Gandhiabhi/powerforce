@@ -26,7 +26,7 @@ describe("App routing", () => {
     expect(router.matchRoutes("/products/two-volt-vrla/agm-vrla-solar").at(-1)?.routeId).toBe(
       "/products/two-volt-vrla/$slug",
     );
-    expect(router.matchRoutes("/products/smf").at(-1)?.routeId).toBe(rootRouteId);
+    expect(router.matchRoutes("/products/smf").at(-1)?.routeId).toBe("/products/smf/");
     expect(router.matchRoutes("/products/servo-stabilizer").at(-1)?.routeId).toBe(
       "/products/servo-stabilizer/",
     );
@@ -65,7 +65,7 @@ describe("App routing", () => {
     ].map((m) => m[1] ?? "");
     const htmlPaths = [...sitemapHtml.matchAll(/<a href="([^"]+)">/g)].map((m) => m[1] ?? "");
 
-    expect(xmlPaths.length).toBeGreaterThan(200);
+    expect(xmlPaths.length).toBeGreaterThan(150);
     expect(new Set(xmlPaths).size).toBe(xmlPaths.length);
     expect(new Set(htmlPaths)).toEqual(new Set(xmlPaths));
     expect(robotsTxt).toContain("Sitemap: https://www.powerforceindia.com/sitemap.xml");

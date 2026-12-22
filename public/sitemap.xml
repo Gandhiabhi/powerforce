@@ -23,9 +23,11 @@
   <url><loc>https://www.powerforceindia.com/products/apc</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/vertiv</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/eaton</loc><priority>0.8</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/luminous</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/solar-battery</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/inverter</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/two-volt-vrla</loc><priority>0.8</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/static-stabilizer</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/products/ultra-isolation-transformers</loc><priority>0.8</priority></url>
@@ -95,51 +97,6 @@
   <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-liebert-iton</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-powerassist-ups</loc><priority>0.7</priority></url>
 
-  <!-- APC UPS Models -->
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsmt750ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsmt1000ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-smt1500ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-smt2200ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-smt3000ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-smt1000uxich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsmt2200uxich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsmt3000uxich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsmt1000rmi2uch</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsmt1500rmi2uch</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsmt2200rmi2uch</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsmt3000rmi2uch</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua750ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua1000ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua1500ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua2200ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua3000ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua1000uxich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua2200uxich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua3000uxich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua1000r2ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua1500r2ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua2200r2ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apcsua3000r2ich</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bxs500mi</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bxs750mi</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bxs950mi</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-back-ups-bxs-series-1200va</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bk350ei</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bk500ei</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/bk650ei</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bk650as</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-br550g-cn</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-br1000g-cn</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-br1500g-cn</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-br24bpg</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bx650ci-cn</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bx1100ci-cn</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-br1500gi</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-br1500g</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bp650ch</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bp1000ch</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bk500m-ch</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/apc/apc-bk650m2-ch</loc><priority>0.7</priority></url>
 
   <!-- Eaton UPS Models -->
   <url><loc>https://www.powerforceindia.com/products/eaton/eaton-5p-ups</loc><priority>0.7</priority></url>
@@ -181,6 +138,14 @@
   <url><loc>https://www.powerforceindia.com/products/eaton/eaton-aurora-line-interactive-ups-with-li-ion-batteries-1000va</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/eaton/eaton-9395xr-ups</loc><priority>0.7</priority></url>
 
+  <!-- Luminous UPS Models -->
+  <url><loc>https://www.powerforceindia.com/products/luminous/luminous-lb-series-ups</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/luminous/luminous-lb1000xl-lb2000xl</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/luminous/luminous-ldin-series-online-ups</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/luminous/luminous-online-ups-ld-series</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/luminous/luminous-ldt-series-isolation-ups</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/luminous/luminous-pro-10k-20k-3phase-ups</loc><priority>0.7</priority></url>
+
   <!-- Inverter Battery Models -->
   <url><loc>https://www.powerforceindia.com/products/inverter/exide-inva-gold</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/inverter/exide-el-ultra</loc><priority>0.7</priority></url>
@@ -199,10 +164,15 @@
 
   <!-- Solar Battery Models -->
   <url><loc>https://www.powerforceindia.com/products/solar-battery/tubular-flooded-solar</loc><priority>0.7</priority></url>
-  <url><loc>https://www.powerforceindia.com/products/solar-battery/tubular-gel-solar</loc><priority>0.7</priority></url>
 
   <!-- Two Volt VRLA Models -->
   <url><loc>https://www.powerforceindia.com/products/two-volt-vrla/agm-vrla-solar</loc><priority>0.7</priority></url>
+
+  <!-- SMF Battery Models -->
+  <url><loc>https://www.powerforceindia.com/products/smf/exide-powersafe-ehp-ft</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/exide-powersafe-ehp</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/exide-powersafe-plus</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/exide-nxt-plus</loc><priority>0.7</priority></url>
 
   <!-- Servo Stabilizer Models -->
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/servo-control-oil-cooled-voltage-stabilizer</loc><priority>0.7</priority></url>
@@ -224,7 +194,7 @@
   <url><loc>https://www.powerforceindia.com/products/ultra-isolation-transformers/ultra-isolation-transformer</loc><priority>0.7</priority></url>
 
   <!-- Solutions -->
-  <url><loc>https://www.powerforceindia.com/solutions/home-and-office</loc><priority>0.8</priority></url>
+  <url><loc>https://www.powerforceindia.com/solutions/corporate-and-office</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/solutions/business-commercial</loc><priority>0.8</priority></url>
   <url><loc>https://www.powerforceindia.com/solutions/data-center-industrial</loc><priority>0.8</priority></url>
 

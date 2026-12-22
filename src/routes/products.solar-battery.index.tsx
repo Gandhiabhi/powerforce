@@ -4,7 +4,6 @@ import { Page, card } from "../components/site";
 
 export const solarBatteryImages: Record<string, string> = {
   "tubular-flooded-solar": "/solar-battery/tubular-flooded-solar.jpg",
-  "tubular-gel-solar": "/solar-battery/tubular-gel-solar.jpg",
 };
 
 export interface SolarBatteryProduct {
@@ -42,31 +41,6 @@ export const solarBatteryProducts: SolarBatteryProduct[] = [
       ["Casting Process", "100-bar High-Pressure HADI Casting"],
       ["Operating Profile", "Daily Deep Cyclic Duty / Partial State of Charge (PSOC)"],
       ["Maintenance", "Ultra-low water topping up via ceramic vent plugs"],
-      ["Installation & Support", "Site survey, Ah sizing, commissioning & AMC by Powerforce"],
-    ],
-  },
-  {
-    slug: "tubular-gel-solar",
-    name: "Exide Tubular Gel Solar Batteries",
-    capacity: "Deep-Cycle Gel Range",
-    phase: "Maintenance-Free Gel",
-    summary:
-      "Maintenance-free tubular gel solar batteries offering zero electrolyte spillage, high cycle longevity, and reliable daily solar storage.",
-    about:
-      "Exide Tubular Gel Solar Batteries pair tubular positive plate durability with immobilized gel electrolyte technology, eliminating regular water topping-up while delivering dependable energy storage across daily solar charge-discharge cycles and variable temperatures.",
-    features: [
-      "Maintenance-free tubular gel design with no regular water topping-up",
-      "Engineered to withstand daily deep charge-discharge solar cycles",
-      "High capability to operate under Partial State of Charge (PSOC) conditions",
-      "Robust construction with imported microporous separators",
-      "Additional fast-recharge capability for off-grid and hybrid solar systems",
-    ],
-    specs: [
-      ["Product Line", "Exide Tubular Gel Solar Batteries"],
-      ["Technology", "Maintenance-Free Tubular Gel"],
-      ["Operating Profile", "Partial State of Charge (PSOC) & Deep Cyclic Duty"],
-      ["Electrolyte", "Immobilized Gel (Zero Spillage)"],
-      ["Recharge Profile", "Fast recharge capability for solar PV arrays"],
       ["Installation & Support", "Site survey, Ah sizing, commissioning & AMC by Powerforce"],
     ],
   },

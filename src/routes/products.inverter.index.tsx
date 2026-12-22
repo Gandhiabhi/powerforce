@@ -254,7 +254,7 @@ export { commonInverterFeatures };
 
 export const Route = createFileRoute("/products/inverter/")({
   head: () => ({
-    meta: [{ title: "Inverter Batteries | Powerforce Energy Solution" }],
+    meta: [{ title: "Inverter Battery | Powerforce Energy Solution" }],
   }),
   component: InverterPage,
 });
@@ -262,8 +262,8 @@ export const Route = createFileRoute("/products/inverter/")({
 function InverterPage() {
   return (
     <Page
-      title="Exide Tubular Inverter Batteries"
-      sub="Torr Tubular inverter batteries engineered with 100-bar HADI casting for frequent outages and long backup life."
+      title="Inverter Battery"
+      sub="Exide Torr Tubular inverter batteries engineered with 100-bar HADI casting for frequent outages and long backup life."
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {inverterProducts.map((item) => {

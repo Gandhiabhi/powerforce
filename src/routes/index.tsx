@@ -351,15 +351,12 @@ function Index() {
               const brandLogos: Record<string, { src: string; scale?: string }> = {
                 "Hitachi / Hitachi Hi-Rel": { src: "/logo/hitachi.png", scale: "scale-95" },
                 "Vertiv (Liebert)": { src: "/logo/virtiv.png", scale: "scale-110" },
-                "APC / Schneider Electric": { src: "/logo/APC.png", scale: "scale-125" },
-                Exide: { src: "/logo/exide.png", scale: "scale-125" },
-                Delta: { src: "/logo/delta.png", scale: "scale-110" },
+                "Schneider Electric": { src: "/logo/schneider.png", scale: "scale-110" },
+                Exide: { src: "/logo/exide 1.png", scale: "scale-125" },
+                Eaton: { src: "/logo/eaton.png", scale: "scale-110" },
                 BPE: { src: "/logo/BPE.png", scale: "scale-110" },
                 Comtech: { src: "/logo/comtech.svg", scale: "scale-105" },
-                Chloride: { src: "/logo/Chloride.png", scale: "scale-150" },
-                Genus: { src: "/logo/genus.png", scale: "scale-90" },
                 Luminous: { src: "/logo/luminous.png", scale: "scale-105" },
-                Stallion: { src: "/logo/stallion.png", scale: "scale-105" },
               };
               const logo = brandLogos[b];
               return (

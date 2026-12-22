@@ -27,15 +27,12 @@ export const company = {
 export const brands = [
   "Hitachi / Hitachi Hi-Rel",
   "Vertiv (Liebert)",
-  "APC / Schneider Electric",
+  "Schneider Electric",
   "Exide",
-  "Delta",
+  "Eaton",
   "BPE",
   "Comtech",
-  "Chloride",
-  "Genus",
   "Luminous",
-  "Stallion",
 ];
 
 export const processSteps = [
@@ -67,14 +64,14 @@ export const productCategories = [
     slug: "ups",
     image: "/products/online-ups.jpg",
     description: "Online, line-interactive & industrial backup systems for mission-critical loads.",
-    items: ["Comtech", "Hitachi", "APC", "Vertiv", "Eaton"],
+    items: ["Comtech", "Hitachi", "APC", "Vertiv", "Eaton", "Luminous"],
   },
   {
     name: "Battery",
     slug: "battery",
     image: "/products/smf-batteries.jpg",
     description: "Solar, inverter & 2V VRLA energy storage built for long-life reliability.",
-    items: ["Solar Battery", "Inverter", "Two Volt VRLA"],
+    items: ["SMF", "Solar Battery", "Inverter Battery", "Two Volt VRLA"],
   },
   {
     name: "Stabilizer",
@@ -96,7 +93,7 @@ export const productCategories = [
 export const products = productCategories.flatMap((c) => c.items);
 
 export const solutions = [
-  ["Home & Office", "Silent, dependable backup for homes, routers, computers, and workplaces."],
+  ["Corporate & Office", "Silent, dependable backup for corporate offices, routers, computers, and workplaces."],
   [
     "Business / Commercial",
     "Scalable power protection for shops, hospitals, labs, banks, and offices.",
@@ -126,6 +123,8 @@ export const posts = [
   "Why stabilizers matter",
 ];
 
+export const productSlug = (t: string) =>
+  t === "Inverter Battery" ? "inverter" : slugify(t);
 export const slugify = (t: string) =>
   t
     .toLowerCase()
@@ -293,7 +292,7 @@ export function Header() {
                                     {subItems.map((sub) => (
                                       <Link
                                         key={sub}
-                                        to={`/products/${slugify(sub)}` as "/products/comtech"}
+                                        to={`/products/${productSlug(sub)}` as "/products/comtech"}
                                         onClick={() => setOpenMenu(null)}
                                         className="block px-4 py-2 text-sm text-slate-700 hover:bg-muted/60 hover:text-primary"
                                       >
@@ -335,7 +334,7 @@ export function Header() {
                   e.preventDefault();
                   const first = matches[0];
                   if (first) {
-                    navigate({ to: `/products/${slugify(first)}` as "/products/comtech" });
+                    navigate({ to: `/products/${productSlug(first)}` as "/products/comtech" });
                     setSearchOpen(false);
                     setQuery("");
                   }
@@ -368,7 +367,7 @@ export function Header() {
                   {matches.map((p) => (
                     <Link
                       key={p}
-                      to={`/products/${slugify(p)}` as "/products/comtech"}
+                      to={`/products/${productSlug(p)}` as "/products/comtech"}
                       onClick={() => {
                         setSearchOpen(false);
                         setQuery("");
@@ -708,12 +707,15 @@ export function Page({
 export const productImages: Record<string, string> = {
   comtech: "/logo/comtech.svg",
   hitachi: "/logo/hitachi.png",
-  apc: "/logo/APC.png",
+  apc: "/logo/schneider.png",
   vertiv: "/logo/virtiv.png",
-  eaton: "/logo/eaton.svg",
+  eaton: "/logo/eaton.png",
+  luminous: "/logo/luminous.png",
   "solar-battery": "/products/solar-battery.jpg",
+  "inverter-battery": "/products/tubular-batteries.jpg",
   inverter: "/products/tubular-batteries.jpg",
   "two-volt-vrla": "/products/two-volt-vrla.jpg",
+  smf: "/products/smf-batteries.jpg",
   "servo-stabilizer": "/products/servo-stabilizers.jpg",
   "static-stabilizer": "/products/static-stabilizer.jpg",
   "ultra-isolation-transformers": "/products/isolation-transformers.jpg",
@@ -734,7 +736,7 @@ export const productImages: Record<string, string> = {
 };
 
 export const solutionImages: Record<string, string> = {
-  "home-and-office": "/solutions/home-office.jpg",
+  "corporate-and-office": "/solutions/home-office.jpg",
   "business-commercial": "/solutions/business-commercial.jpg",
   "data-center-industrial": "/solutions/data-center-industrial.jpg",
 };
