@@ -1,7 +1,68 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { createServerFn } from "@tanstack/react-start";
 import { useState, type FormEvent } from "react";
-import { CheckCircle2, Mail, MapPin, Phone } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
+import { z } from "zod";
 import { Page, card, company } from "../components/site";
+
+const quoteInputSchema = z.object({
+  name: z.string().trim().min(2).max(60),
+  phone: z.string().regex(/^[0-9]{10}$/),
+  email: z.string().trim().email().min(5).max(100),
+  location: z.string().trim().max(100).optional().default(""),
+  message: z.string().trim().max(2000).optional().default(""),
+});
+
+function escapeHtml(value: string): string {
+  return value
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+const submitQuoteFn = createServerFn({ method: "POST" })
+  .inputValidator(quoteInputSchema)
+  .handler(async ({ data }) => {
+    const apiKey = process.env["BREVO_API_KEY"];
+    const senderEmail = process.env["BREVO_SENDER_EMAIL"];
+    const senderName = process.env["BREVO_SENDER_NAME"] || "Powerforce Energy Solution";
+    const notifyEmail = process.env["BREVO_NOTIFY_EMAIL"];
+
+    if (!apiKey || !senderEmail || !notifyEmail) {
+      throw new Error("Email service is not configured.");
+    }
+
+    const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+      method: "POST",
+      headers: {
+        accept: "application/json",
+        "content-type": "application/json",
+        "api-key": apiKey,
+      },
+      body: JSON.stringify({
+        sender: { name: senderName, email: senderEmail },
+        to: [{ email: notifyEmail, name: senderName }],
+        replyTo: { email: data.email, name: data.name },
+        subject: `New Quote Request from ${data.name}`,
+        htmlContent: [
+          `<h2>New Quote Request</h2>`,
+          `<p><strong>Name:</strong> ${escapeHtml(data.name)}</p>`,
+          `<p><strong>Phone:</strong> +91 ${escapeHtml(data.phone)}</p>`,
+          `<p><strong>Email:</strong> ${escapeHtml(data.email)}</p>`,
+          `<p><strong>City / Location:</strong> ${escapeHtml(data.location || "Not provided")}</p>`,
+          `<p><strong>Requirement Details:</strong><br/>${escapeHtml(data.message || "Not provided").replace(/\n/g, "<br/>")}</p>`,
+        ].join(""),
+      }),
+    });
+
+    if (!res.ok) {
+      throw new Error("Failed to send quote request. Please try again or call us directly.");
+    }
+
+    return { ok: true };
+  });
 
 export const Route = createFileRoute("/quote")({
   head: () => ({
@@ -18,32 +79,35 @@ export const Route = createFileRoute("/quote")({
 });
 
 export function QuoteForm() {
-  const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
-  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setSubmitted(true);
-  };
+    setSubmitting(true);
+    setErrorMessage(null);
 
-  if (submitted) {
-    return (
-      <div className={`${card} border-primary/40 bg-emerald-50/50 text-center`}>
-        <CheckCircle2 className="mx-auto h-12 w-12 text-primary" />
-        <h2 className="mt-4 text-2xl font-bold text-foreground">Quote Request Received</h2>
-        <p className="mt-2 text-sm text-muted-foreground">
-          Thank you for contacting {company.name}. Our team will review your requirements and get
-          back to you shortly. For urgent inquiries, call {company.phones[0]}.
-        </p>
-        <button
-          type="button"
-          onClick={() => setSubmitted(false)}
-          className="mt-6 rounded-full bg-primary px-6 py-2.5 text-sm font-semibold text-primary-foreground"
-        >
-          Submit Another Request
-        </button>
-      </div>
-    );
-  }
+    const formData = new FormData(e.currentTarget);
+    const payload = {
+      name: String(formData.get("name") ?? "").trim(),
+      phone: String(formData.get("phone") ?? "").trim(),
+      email: String(formData.get("email") ?? "").trim(),
+      location: String(formData.get("location") ?? "").trim(),
+      message: String(formData.get("message") ?? "").trim(),
+    };
+
+    try {
+      await submitQuoteFn({ data: payload });
+      window.location.assign("/thank-you");
+    } catch (err) {
+      setErrorMessage(
+        err instanceof Error
+          ? err.message
+          : "Unable to submit right now. Please try again or call us directly.",
+      );
+      setSubmitting(false);
+    }
+  };
 
   return (
     <form onSubmit={handleSubmit} className={`${card} space-y-5`}>
@@ -136,19 +200,34 @@ export function QuoteForm() {
       </div>
 
       <div>
-        <label className="block text-sm font-medium text-foreground">Requirement Details</label>
+        <label htmlFor="quote-message" className="block text-sm font-medium text-foreground">
+          Requirement Details
+        </label>
         <textarea
+          id="quote-message"
+          name="message"
           rows={4}
+          maxLength={2000}
           placeholder="Describe your UPS, battery, stabilizer, or service requirement..."
           className="mt-1.5 w-full rounded-lg border border-slate-900/40 bg-background px-3.5 py-2.5 text-sm outline-none focus:border-primary"
         />
       </div>
 
+      {errorMessage && (
+        <p
+          role="alert"
+          className="rounded-lg border border-red-200 bg-red-50 px-3.5 py-2 text-sm text-red-700"
+        >
+          {errorMessage}
+        </p>
+      )}
+
       <button
         type="submit"
-        className="rounded-full bg-primary px-7 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-primary/90"
+        disabled={submitting}
+        className="rounded-full bg-primary px-7 py-3 text-sm font-semibold text-primary-foreground shadow-sm transition hover:bg-primary/90 disabled:opacity-60"
       >
-        Submit Quote Request
+        {submitting ? "Submitting..." : "Submit Quote Request"}
       </button>
     </form>
   );
