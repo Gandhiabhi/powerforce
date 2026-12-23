@@ -171,7 +171,17 @@ function QuotePage() {
             <div className="mt-4 space-y-3 text-sm text-muted-foreground">
               <div className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-                <span>{company.address}</span>
+                <span>
+                  <strong className="font-semibold text-foreground">Head Office:</strong>{" "}
+                  {company.address}
+                </span>
+              </div>
+              <div className="flex items-start gap-2.5">
+                <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                <span>
+                  <strong className="font-semibold text-foreground">Branch Office:</strong>{" "}
+                  {company.branchAddress}
+                </span>
               </div>
               <div className="flex items-center gap-2.5">
                 <Phone className="h-4 w-4 shrink-0 text-primary" />

@@ -22,6 +22,8 @@ export const company = {
   phones: ["+91 98258 37732", "+91 98254 14061"],
   address:
     "Block No. 4/40, Ground Floor, Gayatri Apartment, Opp. Ghatlodia Police Station, Ahmedabad – 380061, Gujarat, India",
+  branchAddress:
+    "19, Lotus Enora, Opp Rutu Villa Bungalow, New Alkapuri, Gotri Road, Vadodara - 390021",
 };
 
 export const brands = [
@@ -126,8 +128,7 @@ export const posts = [
   "Why stabilizers matter",
 ];
 
-export const productSlug = (t: string) =>
-  t === "Inverter Battery" ? "inverter" : t === "Schneider" ? "apc" : slugify(t);
+export const productSlug = (t: string) => (t === "Inverter Battery" ? "inverter" : slugify(t));
 export const slugify = (t: string) =>
   t
     .toLowerCase()
@@ -605,7 +606,16 @@ export function Footer() {
             <div className="font-semibold text-white">Contact Us</div>
             <div className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" />
-              <span>{company.address}</span>
+              <span>
+                <strong className="font-medium text-white">Head Office:</strong> {company.address}
+              </span>
+            </div>
+            <div className="flex items-start gap-2">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" />
+              <span>
+                <strong className="font-medium text-white">Branch Office:</strong>{" "}
+                {company.branchAddress}
+              </span>
             </div>
             <div className="flex items-center gap-2">
               <Phone className="h-4 w-4 shrink-0 text-sky-400" />
@@ -717,7 +727,7 @@ export function Page({
 export const productImages: Record<string, string> = {
   comtech: "/logo/comtech.svg",
   hitachi: "/logo/hitachi.png",
-  apc: "/logo/schneider.png",
+  schneider: "/logo/schneider.png",
   vertiv: "/logo/virtiv.png",
   eaton: "/logo/eaton.png",
   luminous: "/logo/luminous.png",

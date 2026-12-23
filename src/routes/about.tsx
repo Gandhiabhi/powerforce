@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { CheckCircle2, X, ZoomIn } from "lucide-react";
 import {
   Page,
@@ -28,12 +28,48 @@ export const Route = createFileRoute("/about")({
 });
 
 function AboutPage() {
+  const videoRef = useRef<HTMLVideoElement>(null);
   const [activeAward, setActiveAward] = useState<{
     title: string;
     issuer: string;
     image: string;
     desc: string;
   } | null>(null);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    let isVisible = false;
+
+    const syncPlayback = () => {
+      if (isVisible && document.visibilityState === "visible") {
+        void video.play().catch(() => {
+          // Ignore browser autoplay restrictions if blocked
+        });
+      } else {
+        video.pause();
+      }
+    };
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        isVisible = Boolean(entry?.isIntersecting);
+        syncPlayback();
+      },
+      { threshold: 0.35 },
+    );
+
+    observer.observe(video);
+    document.addEventListener("visibilitychange", syncPlayback);
+
+    return () => {
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", syncPlayback);
+      video.pause();
+      video.currentTime = 0;
+    };
+  }, []);
 
   return (
     <Page
@@ -81,6 +117,39 @@ function AboutPage() {
               <span>Gujarat-wide &amp; pan-India service capability</span>
             </li>
           </ul>
+        </div>
+      </div>
+
+      <div className="mt-14">
+        <div className={`${card} overflow-hidden p-6 sm:p-8`}>
+          <div className="grid items-center gap-6 lg:grid-cols-12">
+            <div className="space-y-3 lg:col-span-6">
+              <span className="inline-flex rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
+                Inside Powerforce
+              </span>
+              <h2 className="text-2xl font-bold text-foreground">Powerforce in Action</h2>
+              <p className="text-sm leading-relaxed text-muted-foreground">
+                See how our Ahmedabad and Vadodara teams engineer, supply, and support
+                mission-critical UPS, battery, and power-conditioning infrastructure across Gujarat.
+              </p>
+            </div>
+            <div className="flex justify-center lg:col-span-6">
+              <div className="w-full max-w-[290px] overflow-hidden rounded-2xl border border-slate-200/80 bg-slate-950 shadow-sm">
+                <video
+                  ref={videoRef}
+                  src="/about/company-video.mp4"
+                  muted
+                  loop
+                  controls
+                  playsInline
+                  preload="auto"
+                  className="max-h-[480px] w-full object-contain"
+                >
+                  Your browser does not support the video tag.
+                </video>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
