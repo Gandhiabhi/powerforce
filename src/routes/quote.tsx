@@ -29,12 +29,13 @@ const submitQuoteFn = createServerFn({ method: "POST" })
     const senderEmail = process.env["BREVO_SENDER_EMAIL"];
     const senderName = process.env["BREVO_SENDER_NAME"] || "Powerforce Energy Solution";
     const notifyEmail = process.env["BREVO_NOTIFY_EMAIL"];
+    const sheetWebhookUrl = process.env["GOOGLE_SHEET_WEBHOOK_URL"];
 
     if (!apiKey || !senderEmail || !notifyEmail) {
       throw new Error("Email service is not configured.");
     }
 
-    const res = await fetch("https://api.brevo.com/v3/smtp/email", {
+    const emailRequest = fetch("https://api.brevo.com/v3/smtp/email", {
       method: "POST",
       headers: {
         accept: "application/json",
@@ -56,6 +57,17 @@ const submitQuoteFn = createServerFn({ method: "POST" })
         ].join(""),
       }),
     });
+
+    const sheetRequest = sheetWebhookUrl
+      ? fetch(sheetWebhookUrl, {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify(data),
+          redirect: "follow",
+        }).catch(() => null)
+      : Promise.resolve(null);
+
+    const [res] = await Promise.all([emailRequest, sheetRequest]);
 
     if (!res.ok) {
       throw new Error("Failed to send quote request. Please try again or call us directly.");
