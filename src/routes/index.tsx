@@ -235,19 +235,19 @@ function Index() {
               </div>
             </div>
 
-            {/* Right Column: 3D Realistic Animated UPS & Battery System (No Card) */}
-            <div className="relative mx-auto w-full max-w-3xl lg:col-span-6 lg:mt-[89px] lg:ml-auto lg:mr-0 lg:-translate-x-[191px]">
+            {/* Right Column: Hero Showcase Video */}
+            <div className="relative mx-auto w-full max-w-2xl lg:col-span-6 lg:translate-y-[0.2cm] lg:-translate-x-[6.5cm]">
               <video
-                ref={(el) => {
-                  if (el) el.playbackRate = 0.5;
-                }}
-                src="/hero-animation.mp4"
+                src="/hero-video.mp4"
                 autoPlay
                 loop
                 muted
                 playsInline
-                className="h-auto w-full mix-blend-multiply brightness-115 contrast-115 lg:scale-[1.75] [mask-image:radial-gradient(ellipse_at_center,black_75%,transparent_100%)]"
-              />
+                preload="auto"
+                className="h-auto w-full mix-blend-multiply brightness-110 contrast-110 lg:w-[calc(100%+3cm)] lg:max-w-none lg:translate-x-[1cm] lg:translate-y-[0.5cm] lg:scale-x-[1.47] lg:scale-y-[1.57] [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_96%)]"
+              >
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
 
