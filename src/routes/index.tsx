@@ -200,6 +200,15 @@ export const Route = createFileRoute("/")({
 });
 
 function Index() {
+  const heroVideoRef = useRef<HTMLVideoElement>(null);
+
+  useEffect(() => {
+    const video = heroVideoRef.current;
+    if (video) {
+      video.playbackRate = 0.75;
+    }
+  }, []);
+
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -238,12 +247,16 @@ function Index() {
             {/* Right Column: Hero Showcase Video */}
             <div className="relative mx-auto w-full max-w-2xl lg:col-span-6 lg:translate-y-[0.2cm] lg:-translate-x-[6.5cm]">
               <video
+                ref={heroVideoRef}
                 src="/hero-video.mp4"
                 autoPlay
                 loop
                 muted
                 playsInline
                 preload="auto"
+                onLoadedMetadata={(e) => {
+                  e.currentTarget.playbackRate = 0.75;
+                }}
                 className="h-auto w-full mix-blend-multiply brightness-110 contrast-110 lg:w-[calc(100%+3cm)] lg:max-w-none lg:translate-x-[1cm] lg:translate-y-[0.5cm] lg:scale-x-[1.47] lg:scale-y-[1.57] [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_96%)]"
               >
                 Your browser does not support the video tag.
