@@ -16,19 +16,15 @@ const solutionContent: Record<
   string,
   { overview: string; highlights: string[]; equipment: string[] }
 > = {
-  "home-and-office": {
+  "corporate-and-office": {
     overview:
-      "Designed for residential setups, home offices, and workstations that need clean, silent, and uninterrupted power during grid outages and voltage dips.",
+      "Designed for corporate offices, workstations, and commercial workplaces that need clean, silent, and uninterrupted power during grid outages and voltage dips.",
     highlights: [
-      "Pure sine-wave output safe for laptops, routers, and sensitive electronics",
+      "Pure sine-wave output safe for desktops, laptops, routers, and office IT",
       "Compact footprint with low-noise operation and fast changeover",
       "Long-life SMF VRLA or tubular battery pairing for extended backup",
     ],
-    equipment: [
-      "Offline UPS (600 VA – 2 kVA)",
-      "Home & Office Inverters",
-      "SMF & Tubular Batteries",
-    ],
+    equipment: ["Online & Offline UPS", "Office Inverters", "SMF & Tubular Batteries"],
   },
   "business-commercial": {
     overview:

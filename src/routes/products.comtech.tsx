@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ProductDetailView } from "../components/product-detail";
+import { comtechVariants } from "./products.comtech.$slug";
 
 export const Route = createFileRoute("/products/comtech")({
   head: () => ({
@@ -45,26 +46,10 @@ function ComtechProductPage() {
         "Site survey, installation, commissioning & 24/7 AMC by Powerforce",
       ]}
       whoShouldChoose="Ideal for CNC & laser machinery, pharmaceutical & processing plants, medical imaging, networking equipment, and enterprise server rooms requiring rugged three-phase isolation."
-      variants={[
-        {
-          name: "Comtech 10 kVA – 30 kVA Online UPS",
-          capacity: "10 / 15 / 20 / 30 kVA (8–24 kW)",
-          image: "/products/comtech-ups.jpg",
-          summary: "20×4 LCD display, castors, 125–215 kg, compact tower footprint.",
-        },
-        {
-          name: "Comtech 40 kVA – 50 kVA Online UPS",
-          capacity: "40 / 50 kVA (32–40 kW)",
-          image: "/products/comtech-ups.jpg",
-          summary: "20×4 LCD display, manual bypass switch, 280–320 kg, 460×780×1260 mm.",
-        },
-        {
-          name: "Comtech 60 kVA – 120 kVA Online UPS",
-          capacity: "60 / 80 / 100 / 120 kVA (48–96 kW)",
-          image: "/products/comtech-ups.jpg",
-          summary: "7-inch touch display, front-access maintenance, 530–800 kg, pallet-mounted.",
-        },
-      ]}
+      variants={comtechVariants.map((v) => ({
+        ...v,
+        to: `/products/comtech/${v.slug}`,
+      }))}
       specs={[
         ["Model Series", "Comtech Online UPS (10 – 120 kVA, range up to 1000 kVA)"],
         ["Nominal Input Voltage", "380 / 400 / 415 VAC three-phase + N"],

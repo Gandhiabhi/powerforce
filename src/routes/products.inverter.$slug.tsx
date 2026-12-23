@@ -30,7 +30,7 @@ function InverterDetailPage() {
 
   return (
     <ProductDetailView
-      brandName="Inverter"
+      brandName="Inverter Battery"
       brandPath="/products/inverter"
       title={title}
       capacity={capacity}

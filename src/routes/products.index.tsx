@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { Page, productCategories, slugify } from "../components/site";
+import { Page, productCategories, productSlug } from "../components/site";
 
 export const Route = createFileRoute("/products/")({
   head: () => ({
@@ -65,7 +65,7 @@ function ProductsPage() {
                     {cat.items.map((item) => (
                       <li key={item}>
                         <Link
-                          to={`/products/${slugify(item)}` as "/products/comtech"}
+                          to={`/products/${productSlug(item)}` as "/products/comtech"}
                           className="group/item flex items-center justify-between gap-2 rounded-xl border border-slate-200/80 bg-slate-50/80 px-3 py-2 text-xs font-semibold text-slate-700 transition-all duration-200 hover:border-primary/40 hover:bg-primary/5 hover:text-primary sm:text-[13px]"
                         >
                           <span className="leading-snug">{item}</span>

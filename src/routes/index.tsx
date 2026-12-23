@@ -153,8 +153,9 @@ function ProcessTimeline() {
           const textBlock = (
             <div className={`space-y-2.5 ${textOnRight ? "md:text-left" : "md:text-right"}`}>
               <span
-                className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white transition-colors duration-300 ${active ? "bg-primary" : "bg-slate-300"
-                  }`}
+                className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white transition-colors duration-300 ${
+                  active ? "bg-primary" : "bg-slate-300"
+                }`}
               >
                 {idx + 1}
               </span>
@@ -164,8 +165,9 @@ function ProcessTimeline() {
           );
           const iconBlock = (
             <div
-              className={`flex items-center justify-center transition-colors duration-300 ${active ? "text-primary" : "text-slate-300"
-                }`}
+              className={`flex items-center justify-center transition-colors duration-300 ${
+                active ? "text-primary" : "text-slate-300"
+              }`}
             >
               {icons[idx]}
             </div>
@@ -233,19 +235,19 @@ function Index() {
               </div>
             </div>
 
-            {/* Right Column: 3D Realistic Animated UPS & Battery System (No Card) */}
-            <div className="relative mx-auto w-full max-w-3xl lg:col-span-6 lg:mt-[89px] lg:ml-auto lg:mr-0 lg:-translate-x-[191px]">
+            {/* Right Column: Hero Showcase Video */}
+            <div className="relative mx-auto w-full max-w-2xl lg:col-span-6 lg:translate-y-[0.2cm] lg:-translate-x-[6.5cm]">
               <video
-                ref={(el) => {
-                  if (el) el.playbackRate = 0.5;
-                }}
-                src="/hero-animation.mp4"
+                src="/hero-video.mp4"
                 autoPlay
                 loop
                 muted
                 playsInline
-                className="h-auto w-full mix-blend-multiply brightness-115 contrast-115 lg:scale-[1.75] [mask-image:radial-gradient(ellipse_at_center,black_75%,transparent_100%)]"
-              />
+                preload="auto"
+                className="h-auto w-full mix-blend-multiply brightness-110 contrast-110 lg:w-[calc(100%+3cm)] lg:max-w-none lg:translate-x-[1cm] lg:translate-y-[0.5cm] lg:scale-x-[1.47] lg:scale-y-[1.57] [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_96%)]"
+              >
+                Your browser does not support the video tag.
+              </video>
             </div>
           </div>
 
@@ -351,15 +353,12 @@ function Index() {
               const brandLogos: Record<string, { src: string; scale?: string }> = {
                 "Hitachi / Hitachi Hi-Rel": { src: "/logo/hitachi.png", scale: "scale-95" },
                 "Vertiv (Liebert)": { src: "/logo/virtiv.png", scale: "scale-110" },
-                "APC / Schneider Electric": { src: "/logo/APC.png", scale: "scale-125" },
-                Exide: { src: "/logo/exide.png", scale: "scale-125" },
-                Delta: { src: "/logo/delta.png", scale: "scale-110" },
+                "Schneider Electric": { src: "/logo/schneider.png", scale: "scale-110" },
+                Exide: { src: "/logo/exide 1.png", scale: "scale-125" },
+                Eaton: { src: "/logo/eaton.png", scale: "scale-110" },
                 BPE: { src: "/logo/BPE.png", scale: "scale-110" },
                 Comtech: { src: "/logo/comtech.svg", scale: "scale-105" },
-                Chloride: { src: "/logo/Chloride.png", scale: "scale-150" },
-                Genus: { src: "/logo/genus.png", scale: "scale-90" },
                 Luminous: { src: "/logo/luminous.png", scale: "scale-105" },
-                Stallion: { src: "/logo/stallion.png", scale: "scale-105" },
               };
               const logo = brandLogos[b];
               return (

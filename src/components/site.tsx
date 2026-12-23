@@ -22,20 +22,19 @@ export const company = {
   phones: ["+91 98258 37732", "+91 98254 14061"],
   address:
     "Block No. 4/40, Ground Floor, Gayatri Apartment, Opp. Ghatlodia Police Station, Ahmedabad – 380061, Gujarat, India",
+  branchAddress:
+    "19, Lotus Enora, Opp Rutu Villa Bungalow, New Alkapuri, Gotri Road, Vadodara - 390021",
 };
 
 export const brands = [
   "Hitachi / Hitachi Hi-Rel",
   "Vertiv (Liebert)",
-  "APC / Schneider Electric",
+  "Schneider Electric",
   "Exide",
-  "Delta",
+  "Eaton",
   "BPE",
   "Comtech",
-  "Chloride",
-  "Genus",
   "Luminous",
-  "Stallion",
 ];
 
 export const processSteps = [
@@ -67,14 +66,14 @@ export const productCategories = [
     slug: "ups",
     image: "/products/online-ups.jpg",
     description: "Online, line-interactive & industrial backup systems for mission-critical loads.",
-    items: ["Comtech", "Hitachi", "APC", "Vertiv", "Eaton"],
+    items: ["Comtech", "Hitachi", "Schneider", "Vertiv", "Eaton", "Luminous"],
   },
   {
     name: "Battery",
     slug: "battery",
     image: "/products/smf-batteries.jpg",
     description: "Solar, inverter & 2V VRLA energy storage built for long-life reliability.",
-    items: ["Solar Battery", "Inverter", "Two Volt VRLA"],
+    items: ["SMF", "Solar Battery", "Inverter Battery", "Two Volt VRLA"],
   },
   {
     name: "Stabilizer",
@@ -96,7 +95,10 @@ export const productCategories = [
 export const products = productCategories.flatMap((c) => c.items);
 
 export const solutions = [
-  ["Home & Office", "Silent, dependable backup for homes, routers, computers, and workplaces."],
+  [
+    "Corporate & Office",
+    "Silent, dependable backup for corporate offices, routers, computers, and workplaces.",
+  ],
   [
     "Business / Commercial",
     "Scalable power protection for shops, hospitals, labs, banks, and offices.",
@@ -126,6 +128,7 @@ export const posts = [
   "Why stabilizers matter",
 ];
 
+export const productSlug = (t: string) => (t === "Inverter Battery" ? "inverter" : slugify(t));
 export const slugify = (t: string) =>
   t
     .toLowerCase()
@@ -195,17 +198,19 @@ export function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-30 bg-transparent transition-transform duration-300 ${visible ? "translate-y-0" : "-translate-y-full"
-        }`}
+      className={`fixed inset-x-0 top-0 z-30 bg-transparent transition-transform duration-300 ${
+        visible ? "translate-y-0" : "-translate-y-full"
+      }`}
     >
       <div className="flex w-full items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
         <Link
           to="/"
           aria-label="Powerforce Home"
-          className={`shrink-0 transition-all duration-300 sm:ml-14 ${scrolled
-            ? "rounded-full bg-white/45 px-4 py-1.5 shadow-sm ring-1 ring-slate-900/10 backdrop-blur-lg"
-            : "bg-transparent px-0 py-1.5"
-            }`}
+          className={`shrink-0 transition-all duration-300 sm:ml-14 ${
+            scrolled
+              ? "rounded-full bg-white/45 px-4 py-1.5 shadow-sm ring-1 ring-slate-900/10 backdrop-blur-lg"
+              : "bg-transparent px-0 py-1.5"
+          }`}
         >
           <BrandLogo />
         </Link>
@@ -231,8 +236,9 @@ export function Header() {
                     <Link
                       to={to}
                       onClick={() => setOpenMenu(null)}
-                      className={`whitespace-nowrap transition-colors ${isOpen || isCurrent ? "font-semibold text-primary" : "text-slate-800"
-                        }`}
+                      className={`whitespace-nowrap transition-colors ${
+                        isOpen || isCurrent ? "font-semibold text-primary" : "text-slate-800"
+                      }`}
                     >
                       {n}
                     </Link>
@@ -240,8 +246,9 @@ export function Header() {
                       type="button"
                       onClick={() => setOpenMenu(isOpen ? null : to)}
                       aria-label={`Toggle ${n} menu`}
-                      className={`inline-flex items-center p-0.5 transition-colors ${isOpen || isCurrent ? "text-primary" : "text-slate-800"
-                        }`}
+                      className={`inline-flex items-center p-0.5 transition-colors ${
+                        isOpen || isCurrent ? "text-primary" : "text-slate-800"
+                      }`}
                     >
                       <ChevronDown
                         className={`h-3.5 w-3.5 transition-transform ${isOpen ? "rotate-180" : ""}`}
@@ -252,8 +259,9 @@ export function Header() {
                   <Link
                     to={to}
                     onClick={() => setOpenMenu(null)}
-                    className={`whitespace-nowrap transition-colors ${isCurrent ? "font-semibold text-primary" : "text-slate-800"
-                      }`}
+                    className={`whitespace-nowrap transition-colors ${
+                      isCurrent ? "font-semibold text-primary" : "text-slate-800"
+                    }`}
                   >
                     {n}
                   </Link>
@@ -261,8 +269,9 @@ export function Header() {
                 {items && isOpen && (
                   <div className="absolute top-full left-0 z-40 pt-3">
                     <div
-                      className={`rounded-2xl border bg-white py-2 shadow-lg ${items.length > 7 ? "w-[26rem]" : "w-60"
-                        }`}
+                      className={`rounded-2xl border bg-white py-2 shadow-lg ${
+                        items.length > 7 ? "w-[26rem]" : "w-60"
+                      }`}
                     >
                       <Link
                         to={to}
@@ -293,7 +302,7 @@ export function Header() {
                                     {subItems.map((sub) => (
                                       <Link
                                         key={sub}
-                                        to={`/products/${slugify(sub)}` as "/products/comtech"}
+                                        to={`/products/${productSlug(sub)}` as "/products/comtech"}
                                         onClick={() => setOpenMenu(null)}
                                         className="block px-4 py-2 text-sm text-slate-700 hover:bg-muted/60 hover:text-primary"
                                       >
@@ -335,7 +344,7 @@ export function Header() {
                   e.preventDefault();
                   const first = matches[0];
                   if (first) {
-                    navigate({ to: `/products/${slugify(first)}` as "/products/comtech" });
+                    navigate({ to: `/products/${productSlug(first)}` as "/products/comtech" });
                     setSearchOpen(false);
                     setQuery("");
                   }
@@ -368,7 +377,7 @@ export function Header() {
                   {matches.map((p) => (
                     <Link
                       key={p}
-                      to={`/products/${slugify(p)}` as "/products/comtech"}
+                      to={`/products/${productSlug(p)}` as "/products/comtech"}
                       onClick={() => {
                         setSearchOpen(false);
                         setQuery("");
@@ -421,8 +430,9 @@ export function Header() {
                 key={to}
                 to={to}
                 onClick={() => setMobileOpen(false)}
-                className={`rounded-xl px-4 py-2.5 ${isCurrent ? "bg-sky-50 font-semibold text-primary" : "text-slate-700"
-                  }`}
+                className={`rounded-xl px-4 py-2.5 ${
+                  isCurrent ? "bg-sky-50 font-semibold text-primary" : "text-slate-700"
+                }`}
               >
                 {n}
               </Link>
@@ -596,7 +606,16 @@ export function Footer() {
             <div className="font-semibold text-white">Contact Us</div>
             <div className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" />
-              <span>{company.address}</span>
+              <span>
+                <strong className="font-medium text-white">Head Office:</strong> {company.address}
+              </span>
+            </div>
+            <div className="flex items-start gap-2">
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-sky-400" />
+              <span>
+                <strong className="font-medium text-white">Branch Office:</strong>{" "}
+                {company.branchAddress}
+              </span>
             </div>
             <div className="flex items-center gap-2">
               <Phone className="h-4 w-4 shrink-0 text-sky-400" />
@@ -708,12 +727,15 @@ export function Page({
 export const productImages: Record<string, string> = {
   comtech: "/logo/comtech.svg",
   hitachi: "/logo/hitachi.png",
-  apc: "/logo/APC.png",
+  schneider: "/logo/schneider.png",
   vertiv: "/logo/virtiv.png",
-  eaton: "/logo/eaton.svg",
+  eaton: "/logo/eaton.png",
+  luminous: "/logo/luminous.png",
   "solar-battery": "/products/solar-battery.jpg",
-  inverter: "/products/tubular-batteries.jpg",
+  "inverter-battery": "/logo/exide 1.png",
+  inverter: "/logo/exide 1.png",
   "two-volt-vrla": "/products/two-volt-vrla.jpg",
+  smf: "/products/smf-batteries.jpg",
   "servo-stabilizer": "/products/servo-stabilizers.jpg",
   "static-stabilizer": "/products/static-stabilizer.jpg",
   "ultra-isolation-transformers": "/products/isolation-transformers.jpg",
@@ -734,7 +756,7 @@ export const productImages: Record<string, string> = {
 };
 
 export const solutionImages: Record<string, string> = {
-  "home-and-office": "/solutions/home-office.jpg",
+  "corporate-and-office": "/solutions/home-office.jpg",
   "business-commercial": "/solutions/business-commercial.jpg",
   "data-center-industrial": "/solutions/data-center-industrial.jpg",
 };
