@@ -50,7 +50,10 @@ export const ultraIsolationProducts: UltraIsolationProduct[] = [
       ["Input Voltage", "230/415 V (Acceptable ± 10%) 1/3+N"],
       ["Output Voltage", "230/415 V (same as Input) 1/3+N"],
       ["Transformer Ratio", "1:1 (or as per customer's requirement)"],
-      ["DC Galvanic Isolation", "Over 100 MΩ between windings or any winding to ground at 500 V DC"],
+      [
+        "DC Galvanic Isolation",
+        "Over 100 MΩ between windings or any winding to ground at 500 V DC",
+      ],
       ["Breakdown Strength", "2500 V AC for 2 Minutes"],
       ["Common Mode Noise Rejection", "Better than 110 dB"],
       ["Coupling Capacitance", "0.005 to 0.009 pF"],

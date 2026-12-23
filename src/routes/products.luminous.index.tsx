@@ -181,9 +181,9 @@ function LuminousPage() {
           >
             <div>
               <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-white">
-                  <img
-                    src={luminousImages[item.slug] ?? "/products/online-ups.jpg"}
-                    alt={item.name}
+                <img
+                  src={luminousImages[item.slug] ?? "/products/online-ups.jpg"}
+                  alt={item.name}
                   loading="lazy"
                   className="h-full w-full object-contain p-2 transition-transform duration-300 group-hover:scale-105"
                 />

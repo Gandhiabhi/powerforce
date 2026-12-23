@@ -8,7 +8,7 @@ export const Route = createFileRoute("/products/apc/$slug")({
     return {
       meta: [
         {
-          title: `${product?.name ?? "APC UPS"} | Powerforce Energy Solution`,
+          title: `${product?.name ?? "Schneider Electric UPS"} | Powerforce Energy Solution`,
         },
       ],
     };
@@ -32,7 +32,7 @@ function ApcProductDetailPage() {
 
   return (
     <ProductDetailView
-      brandName="APC"
+      brandName="Schneider Electric"
       brandPath="/products/apc"
       title={title}
       capacity={capacity}
@@ -45,7 +45,7 @@ function ApcProductDetailPage() {
       about={`${product?.summary ?? ""} Built for ${phase.toLowerCase()} critical power protection (${capacity}, ${product?.topology ?? "Online / Line-Interactive"}) with genuine APC replacement battery support and lifecycle maintenance from Powerforce.`.trim()}
       features={features}
       highlights={[
-        "Authorized APC by Schneider Electric UPS supply across Ahmedabad & Gujarat",
+        "Authorized Schneider Electric UPS supply across Ahmedabad & Gujarat",
         "Site survey, kVA/Ah sizing, installation & load-bank commissioning",
         "24/7 AMC, preventive maintenance & genuine APC RBC battery replacement",
       ]}

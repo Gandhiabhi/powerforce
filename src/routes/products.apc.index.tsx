@@ -18,7 +18,7 @@ export const apcProducts: ApcProduct[] = [];
 
 export const Route = createFileRoute("/products/apc/")({
   head: () => ({
-    meta: [{ title: "APC by Schneider Electric UPS | Powerforce Energy Solution" }],
+    meta: [{ title: "Schneider Electric UPS | Powerforce Energy Solution" }],
   }),
   component: ApcPage,
 });
@@ -26,17 +26,15 @@ export const Route = createFileRoute("/products/apc/")({
 function ApcPage() {
   return (
     <Page
-      title="APC by Schneider Electric UPS"
+      title="Schneider Electric UPS"
       sub="Smart-UPS, Easy UPS, Back-UPS, and Symmetra systems for server rooms, edge IT, and enterprise facilities."
     >
       <div className={`${card} flex flex-wrap items-center justify-between gap-4`}>
         <div>
-          <h2 className="text-lg font-bold text-foreground">
-            APC by Schneider Electric Product Lineup
-          </h2>
+          <h2 className="text-lg font-bold text-foreground">Schneider Electric Product Lineup</h2>
           <p className="mt-1 text-sm text-muted-foreground">
-            Contact our Ahmedabad engineering desk for current APC by Schneider Electric UPS
-            models, kVA sizing, and pricing.
+            Contact our Ahmedabad engineering desk for current Schneider Electric UPS models, kVA
+            sizing, and pricing.
           </p>
         </div>
         <Link

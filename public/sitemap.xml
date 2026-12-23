@@ -173,6 +173,31 @@
   <url><loc>https://www.powerforceindia.com/products/smf/exide-powersafe-ehp</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/smf/exide-powersafe-plus</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/smf/exide-nxt-plus</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-340w-ft</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-450w-ft</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-560w-ft</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-640w-ft</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-750w-ft</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-390w</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-440w</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-540w</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ehp12-730w</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ep-26-12</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ep-42-12</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ep-65-12</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ep-75-12</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ep-100-12</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ep-120-12</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ep-150-12</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/ep-200-12</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/nxt-26</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/nxt-42</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/nxt-65</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/nxt-75</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/nxt-100</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/nxt-120</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/nxt-150</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/smf/nxt-200</loc><priority>0.7</priority></url>
 
   <!-- Servo Stabilizer Models -->
   <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/servo-control-oil-cooled-voltage-stabilizer</loc><priority>0.7</priority></url>
@@ -218,4 +243,35 @@
   <url><loc>https://www.powerforceindia.com/blog/how-to-choose-the-right-ups</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/blog/extending-battery-life</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/blog/why-stabilizers-matter</loc><priority>0.7</priority></url>
+  <!-- Comtech Variant Models -->
+  <url><loc>https://www.powerforceindia.com/products/comtech/comtech-10-30-kva</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/comtech/comtech-40-50-kva</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/comtech/comtech-60-120-kva</loc><priority>0.7</priority></url>
+
+  <!-- Servo Stabilizer Variant Models -->
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/130-250-kva-servo-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/300-650-kva-servo-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/700-1500-kva-servo-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/3-kva-single-phase-servo-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/5-kva-single-phase-servo-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/7-5-kva-single-phase-servo-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/10-kva-single-phase-servo-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/15-kva-single-phase-servo-stabilizer</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/servo-stabilizer/20-kva-single-phase-servo-stabilizer</loc><priority>0.7</priority></url>
+
+  <!-- Vertiv Variant Models -->
+  <url><loc>https://www.powerforceindia.com/products/vertiv/liebert-exl-s1-100-200-kw</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/liebert-exl-s1-300-1200-kw</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-liebert-ita2-30-40-kva-3ph</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-powerups-9000-250-kw</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-powerups-9000-500-kw</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-powerups-9000-750-kw</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-powerups-9000-1000-kw</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-liebert-apm2-30-150-kw</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-liebert-apm2-150-300-kw</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/vertiv-liebert-apm2-300-600-kva</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/liebert-gxt5-500-3000-va</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/liebert-gxt5-5-10-kva</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/liebert-gxt5-16-20-kva</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/vertiv/liebert-apm-up-to-600-kva</loc><priority>0.7</priority></url>
 </urlset>

@@ -32,6 +32,7 @@ import { Route as SolutionsIndexRouteImport } from './routes/solutions.index'
 import { Route as SolutionsSlugRouteImport } from './routes/solutions.$slug'
 import { Route as ProductsApcIndexRouteImport } from './routes/products.apc.index'
 import { Route as ProductsApcSlugRouteImport } from './routes/products.apc.$slug'
+import { Route as ProductsComtechSlugRouteImport } from './routes/products.comtech.$slug'
 import { Route as ProductsEatonIndexRouteImport } from './routes/products.eaton.index'
 import { Route as ProductsEatonSlugRouteImport } from './routes/products.eaton.$slug'
 import { Route as ProductsHitachiIndexRouteImport } from './routes/products.hitachi.index'
@@ -171,6 +172,11 @@ const ProductsApcSlugRoute = ProductsApcSlugRouteImport.update({
   path: '/products/apc/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProductsComtechSlugRoute = ProductsComtechSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => ProductsComtechRoute,
+} as any)
 const ProductsEatonIndexRoute = ProductsEatonIndexRouteImport.update({
   id: '/products/eaton/',
   path: '/products/eaton/',
@@ -302,7 +308,7 @@ export interface FileRoutesByFullPath {
   '/blog/$slug': typeof BlogSlugRoute
   '/dealers/$slug': typeof DealersSlugRoute
   '/products/battery': typeof ProductsBatteryRoute
-  '/products/comtech': typeof ProductsComtechRoute
+  '/products/comtech': typeof ProductsComtechRouteWithChildren
   '/products/isolation-transformers': typeof ProductsIsolationTransformersRoute
   '/products/stabilizer': typeof ProductsStabilizerRoute
   '/products/ups': typeof ProductsUpsRoute
@@ -314,6 +320,7 @@ export interface FileRoutesByFullPath {
   '/services/': typeof ServicesIndexRoute
   '/solutions/': typeof SolutionsIndexRoute
   '/products/apc/$slug': typeof ProductsApcSlugRoute
+  '/products/comtech/$slug': typeof ProductsComtechSlugRoute
   '/products/eaton/$slug': typeof ProductsEatonSlugRoute
   '/products/hitachi/$slug': typeof ProductsHitachiSlugRoute
   '/products/inverter/$slug': typeof ProductsInverterSlugRoute
@@ -349,7 +356,7 @@ export interface FileRoutesByTo {
   '/blog/$slug': typeof BlogSlugRoute
   '/dealers/$slug': typeof DealersSlugRoute
   '/products/battery': typeof ProductsBatteryRoute
-  '/products/comtech': typeof ProductsComtechRoute
+  '/products/comtech': typeof ProductsComtechRouteWithChildren
   '/products/isolation-transformers': typeof ProductsIsolationTransformersRoute
   '/products/stabilizer': typeof ProductsStabilizerRoute
   '/products/ups': typeof ProductsUpsRoute
@@ -361,6 +368,7 @@ export interface FileRoutesByTo {
   '/services': typeof ServicesIndexRoute
   '/solutions': typeof SolutionsIndexRoute
   '/products/apc/$slug': typeof ProductsApcSlugRoute
+  '/products/comtech/$slug': typeof ProductsComtechSlugRoute
   '/products/eaton/$slug': typeof ProductsEatonSlugRoute
   '/products/hitachi/$slug': typeof ProductsHitachiSlugRoute
   '/products/inverter/$slug': typeof ProductsInverterSlugRoute
@@ -397,7 +405,7 @@ export interface FileRoutesById {
   '/blog/$slug': typeof BlogSlugRoute
   '/dealers/$slug': typeof DealersSlugRoute
   '/products/battery': typeof ProductsBatteryRoute
-  '/products/comtech': typeof ProductsComtechRoute
+  '/products/comtech': typeof ProductsComtechRouteWithChildren
   '/products/isolation-transformers': typeof ProductsIsolationTransformersRoute
   '/products/stabilizer': typeof ProductsStabilizerRoute
   '/products/ups': typeof ProductsUpsRoute
@@ -409,6 +417,7 @@ export interface FileRoutesById {
   '/services/': typeof ServicesIndexRoute
   '/solutions/': typeof SolutionsIndexRoute
   '/products/apc/$slug': typeof ProductsApcSlugRoute
+  '/products/comtech/$slug': typeof ProductsComtechSlugRoute
   '/products/eaton/$slug': typeof ProductsEatonSlugRoute
   '/products/hitachi/$slug': typeof ProductsHitachiSlugRoute
   '/products/inverter/$slug': typeof ProductsInverterSlugRoute
@@ -458,6 +467,7 @@ export interface FileRouteTypes {
     | '/services/'
     | '/solutions/'
     | '/products/apc/$slug'
+    | '/products/comtech/$slug'
     | '/products/eaton/$slug'
     | '/products/hitachi/$slug'
     | '/products/inverter/$slug'
@@ -505,6 +515,7 @@ export interface FileRouteTypes {
     | '/services'
     | '/solutions'
     | '/products/apc/$slug'
+    | '/products/comtech/$slug'
     | '/products/eaton/$slug'
     | '/products/hitachi/$slug'
     | '/products/inverter/$slug'
@@ -552,6 +563,7 @@ export interface FileRouteTypes {
     | '/services/'
     | '/solutions/'
     | '/products/apc/$slug'
+    | '/products/comtech/$slug'
     | '/products/eaton/$slug'
     | '/products/hitachi/$slug'
     | '/products/inverter/$slug'
@@ -588,7 +600,7 @@ export interface RootRouteChildren {
   BlogSlugRoute: typeof BlogSlugRoute
   DealersSlugRoute: typeof DealersSlugRoute
   ProductsBatteryRoute: typeof ProductsBatteryRoute
-  ProductsComtechRoute: typeof ProductsComtechRoute
+  ProductsComtechRoute: typeof ProductsComtechRouteWithChildren
   ProductsIsolationTransformersRoute: typeof ProductsIsolationTransformersRoute
   ProductsStabilizerRoute: typeof ProductsStabilizerRoute
   ProductsUpsRoute: typeof ProductsUpsRoute
@@ -788,6 +800,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ProductsApcSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/products/comtech/$slug': {
+      id: '/products/comtech/$slug'
+      path: '/$slug'
+      fullPath: '/products/comtech/$slug'
+      preLoaderRoute: typeof ProductsComtechSlugRouteImport
+      parentRoute: typeof ProductsComtechRoute
+    }
     '/products/eaton/': {
       id: '/products/eaton/'
       path: '/products/eaton'
@@ -945,6 +964,18 @@ declare module '@tanstack/react-router' {
   }
 }
 
+interface ProductsComtechRouteChildren {
+  ProductsComtechSlugRoute: typeof ProductsComtechSlugRoute
+}
+
+const ProductsComtechRouteChildren: ProductsComtechRouteChildren = {
+  ProductsComtechSlugRoute: ProductsComtechSlugRoute,
+}
+
+const ProductsComtechRouteWithChildren = ProductsComtechRoute._addFileChildren(
+  ProductsComtechRouteChildren,
+)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
@@ -956,7 +987,7 @@ const rootRouteChildren: RootRouteChildren = {
   BlogSlugRoute: BlogSlugRoute,
   DealersSlugRoute: DealersSlugRoute,
   ProductsBatteryRoute: ProductsBatteryRoute,
-  ProductsComtechRoute: ProductsComtechRoute,
+  ProductsComtechRoute: ProductsComtechRouteWithChildren,
   ProductsIsolationTransformersRoute: ProductsIsolationTransformersRoute,
   ProductsStabilizerRoute: ProductsStabilizerRoute,
   ProductsUpsRoute: ProductsUpsRoute,

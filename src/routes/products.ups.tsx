@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import { Page, productCategories, productImages, slugify, card } from "../components/site";
+import { Page, productCategories, productImages, productSlug, card } from "../components/site";
 
 export const Route = createFileRoute("/products/ups")({
   head: () => ({
@@ -18,8 +18,8 @@ function CategoryPage() {
     <Page title="UPS" sub="Online, line-interactive & industrial backup systems.">
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((item) => {
-          const slug = slugify(item);
-          const label = item === "APC" ? "APC by Schneider Electric" : item;
+          const slug = productSlug(item);
+          const label = item === "Schneider" ? "Schneider Electric" : item;
           const logo = productImages[slug] ?? defaultImage;
           return (
             <Link

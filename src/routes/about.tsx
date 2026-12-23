@@ -50,7 +50,7 @@ function AboutPage() {
           <p className="leading-relaxed text-muted-foreground">
             Headquartered in Ahmedabad, Gujarat, {company.name} (incorporated in 2012) brings
             together over three decades of leadership experience in power electronics and electrical
-            infrastructure. Under the leadership of Managing Founder{" "}
+            infrastructure. Under the leadership of Founder{" "}
             <strong className="text-foreground">Rajendra Kalariya</strong> and Founder{" "}
             <strong className="text-foreground">Chandubhai Thumar</strong>, we have grown into one
             of Gujarat&apos;s most trusted distributors and engineering partners for industrial UPS

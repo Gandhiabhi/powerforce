@@ -34,7 +34,7 @@ export interface ServoStabilizerProduct {
   whoShouldChoose: string;
   features: string[];
   highlights: string[];
-  variants?: ProductVariantCard[];
+  variants?: Array<ProductVariantCard & { specs?: Array<[string, string]> }>;
   specs: Array<[string, string]>;
 }
 
@@ -201,25 +201,76 @@ export const servoStabilizerProducts: ServoStabilizerProduct[] = [
     ],
     variants: [
       {
+        slug: "130-250-kva-servo-stabilizer",
         name: "130 kVA to 250 kVA Servo Stabilizer",
         capacity: "130 – 250 kVA",
         image: "/servo-stabilizer/oil-cooled-servo-voltage-stabilizers.png",
         summary:
           "Three-phase automatic oil-cooled stabilizer with 415 V ±1% output, MCCB input & bypass switch.",
+        specs: [
+          ["Model Rating", "130 kVA to 250 kVA Oil-Cooled Servo Stabilizer"],
+          ["Capacity Range", "130 kVA – 250 kVA"],
+          ["Phase Configuration", "Three Phase (Automatic)"],
+          ["Cooling Medium", "BS:335 Standard Transformer Oil"],
+          ["Input Voltage Range", "360–460 V / 340–480 V / 300–500 V / 250–500 V"],
+          ["Output Voltage", "415 V AC ±1%"],
+          ["Overload Capacity", "120%"],
+          ["Display & Control", "Digital & Microprocessor-based"],
+          ["Switchgear", "Input MCCB & Output Bypass Changeover Switch"],
+          [
+            "Protections",
+            "Single-phasing, High/Low Voltage, Overload Current, Neutral Failure & Spike/Surge Protection",
+          ],
+          ["Installation & Support", "Site survey, kVA sizing, commissioning & AMC by Powerforce"],
+        ],
       },
       {
+        slug: "300-650-kva-servo-stabilizer",
         name: "300 kVA to 650 kVA Servo Stabilizer",
         capacity: "300 – 650 kVA",
         image: "/servo-stabilizer/oil-cooled-servo-voltage-stabilizers.png",
         summary:
           "Heavy-duty BS:335 oil-cooled unit with 120% overload capacity and microprocessor display.",
+        specs: [
+          ["Model Rating", "300 kVA to 650 kVA Oil-Cooled Servo Stabilizer"],
+          ["Capacity Range", "300 kVA – 650 kVA"],
+          ["Phase Configuration", "Three Phase (Automatic)"],
+          ["Cooling Medium", "BS:335 Standard Transformer Oil"],
+          ["Input Voltage Range", "360–460 V / 340–480 V / 300–500 V / 250–500 V"],
+          ["Output Voltage", "415 V AC ±1%"],
+          ["Overload Capacity", "120%"],
+          ["Display & Control", "Digital & Microprocessor-based"],
+          ["Switchgear", "Input MCCB & Output Bypass Changeover Switch"],
+          [
+            "Protections",
+            "Single-phasing, High/Low Voltage, Overload Current, Neutral Failure & Spike/Surge Protection",
+          ],
+          ["Installation & Support", "Site survey, kVA sizing, commissioning & AMC by Powerforce"],
+        ],
       },
       {
+        slug: "700-1500-kva-servo-stabilizer",
         name: "700 kVA to 1500 kVA Servo Stabilizer",
         capacity: "700 – 1500 kVA",
         image: "/servo-stabilizer/oil-cooled-servo-voltage-stabilizers.png",
         summary:
           "High-capacity industrial oil-cooled stabilizer for continuous-duty factory feeders.",
+        specs: [
+          ["Model Rating", "700 kVA to 1500 kVA Oil-Cooled Servo Stabilizer"],
+          ["Capacity Range", "700 kVA – 1500 kVA"],
+          ["Phase Configuration", "Three Phase (Automatic)"],
+          ["Cooling Medium", "BS:335 Standard Transformer Oil"],
+          ["Input Voltage Range", "360–460 V / 340–480 V / 300–500 V / 250–500 V"],
+          ["Output Voltage", "415 V AC ±1%"],
+          ["Overload Capacity", "120%"],
+          ["Display & Control", "Digital & Microprocessor-based"],
+          ["Switchgear", "Input MCCB & Output Bypass Changeover Switch"],
+          [
+            "Protections",
+            "Single-phasing, High/Low Voltage, Overload Current, Neutral Failure & Spike/Surge Protection",
+          ],
+          ["Installation & Support", "Site survey, kVA sizing, commissioning & AMC by Powerforce"],
+        ],
       },
     ],
     specs: [
@@ -304,40 +355,112 @@ export const servoStabilizerProducts: ServoStabilizerProduct[] = [
     ],
     variants: [
       {
+        slug: "3-kva-single-phase-servo-stabilizer",
         name: "3 kVA Single Phase Servo Stabilizer",
         capacity: "3 kVA",
         image: "/servo-stabilizer/single-phase-servo-voltage-stabilizer.png",
         summary: "Air-cooled 230 V AC ±1% stabilizer for home-office, lab & clinic loads.",
+        specs: [
+          ["Model Rating", "3 kVA Single Phase Servo Stabilizer"],
+          ["Capacity", "3 kVA"],
+          ["Phase Configuration", "Single Phase"],
+          ["Cooling Method", "Air-Cooled"],
+          ["Output Voltage", "230 V AC ±1%"],
+          ["Efficiency", "> 98%"],
+          ["Display", "Digital Input / Output Voltage Display"],
+          ["Protections", "High/Low Voltage cut-off, Overload & Short-circuit protection"],
+          ["Installation & Support", "Site survey, kVA sizing & service support by Powerforce"],
+        ],
       },
       {
+        slug: "5-kva-single-phase-servo-stabilizer",
         name: "5 kVA Single Phase Servo Stabilizer",
         capacity: "5 kVA",
         image: "/servo-stabilizer/single-phase-servo-voltage-stabilizer.png",
         summary: "Compact air-cooled voltage regulation for ACs, imaging & office equipment.",
+        specs: [
+          ["Model Rating", "5 kVA Single Phase Servo Stabilizer"],
+          ["Capacity", "5 kVA"],
+          ["Phase Configuration", "Single Phase"],
+          ["Cooling Method", "Air-Cooled"],
+          ["Output Voltage", "230 V AC ±1%"],
+          ["Efficiency", "> 98%"],
+          ["Display", "Digital Input / Output Voltage Display"],
+          ["Protections", "High/Low Voltage cut-off, Overload & Short-circuit protection"],
+          ["Installation & Support", "Site survey, kVA sizing & service support by Powerforce"],
+        ],
       },
       {
+        slug: "7-5-kva-single-phase-servo-stabilizer",
         name: "7.5 kVA Single Phase Servo Stabilizer",
         capacity: "7.5 kVA",
         image: "/servo-stabilizer/single-phase-servo-voltage-stabilizer.png",
         summary: "High-efficiency single-phase stabilizer with digital voltage display.",
+        specs: [
+          ["Model Rating", "7.5 kVA Single Phase Servo Stabilizer"],
+          ["Capacity", "7.5 kVA"],
+          ["Phase Configuration", "Single Phase"],
+          ["Cooling Method", "Air-Cooled"],
+          ["Output Voltage", "230 V AC ±1%"],
+          ["Efficiency", "> 98%"],
+          ["Display", "Digital Input / Output Voltage Display"],
+          ["Protections", "High/Low Voltage cut-off, Overload & Short-circuit protection"],
+          ["Installation & Support", "Site survey, kVA sizing & service support by Powerforce"],
+        ],
       },
       {
+        slug: "10-kva-single-phase-servo-stabilizer",
         name: "10 kVA Single Phase Servo Stabilizer",
         capacity: "10 kVA",
         image: "/servo-stabilizer/single-phase-servo-voltage-stabilizer.png",
         summary: "Heavy-duty single-phase air-cooled unit for commercial & diagnostic setups.",
+        specs: [
+          ["Model Rating", "10 kVA Single Phase Servo Stabilizer"],
+          ["Capacity", "10 kVA"],
+          ["Phase Configuration", "Single Phase"],
+          ["Cooling Method", "Air-Cooled"],
+          ["Output Voltage", "230 V AC ±1%"],
+          ["Efficiency", "> 98%"],
+          ["Display", "Digital Input / Output Voltage Display"],
+          ["Protections", "High/Low Voltage cut-off, Overload & Short-circuit protection"],
+          ["Installation & Support", "Site survey, kVA sizing & service support by Powerforce"],
+        ],
       },
       {
+        slug: "15-kva-single-phase-servo-stabilizer",
         name: "15 kVA Single Phase Servo Stabilizer",
         capacity: "15 kVA",
         image: "/servo-stabilizer/single-phase-servo-voltage-stabilizer.png",
         summary: "High-capacity single-phase stabilization with over/under-voltage cut-off.",
+        specs: [
+          ["Model Rating", "15 kVA Single Phase Servo Stabilizer"],
+          ["Capacity", "15 kVA"],
+          ["Phase Configuration", "Single Phase"],
+          ["Cooling Method", "Air-Cooled"],
+          ["Output Voltage", "230 V AC ±1%"],
+          ["Efficiency", "> 98%"],
+          ["Display", "Digital Input / Output Voltage Display"],
+          ["Protections", "High/Low Voltage cut-off, Overload & Short-circuit protection"],
+          ["Installation & Support", "Site survey, kVA sizing & service support by Powerforce"],
+        ],
       },
       {
+        slug: "20-kva-single-phase-servo-stabilizer",
         name: "20 kVA Single Phase Servo Stabilizer",
         capacity: "20 kVA",
         image: "/servo-stabilizer/single-phase-servo-voltage-stabilizer.png",
         summary: "Maximum-rating single-phase air-cooled servo stabilizer for large feeders.",
+        specs: [
+          ["Model Rating", "20 kVA Single Phase Servo Stabilizer"],
+          ["Capacity", "20 kVA"],
+          ["Phase Configuration", "Single Phase"],
+          ["Cooling Method", "Air-Cooled"],
+          ["Output Voltage", "230 V AC ±1%"],
+          ["Efficiency", "> 98%"],
+          ["Display", "Digital Input / Output Voltage Display"],
+          ["Protections", "High/Low Voltage cut-off, Overload & Short-circuit protection"],
+          ["Installation & Support", "Site survey, kVA sizing & service support by Powerforce"],
+        ],
       },
     ],
     specs: [
@@ -499,7 +622,10 @@ export const servoStabilizerProducts: ServoStabilizerProduct[] = [
       ["Speed of Correction", "Up to 60 V/sec (10 ms response)"],
       ["Overload & Short Circuit", "1.2× Overload · 300% for 250 ms short circuit"],
       ["Insulation & Climate", "Class F · 0 to 55°C · 90% RH non-condensing at 50°C"],
-      ["Cooling & Mode", "Natural Air Cooled (up to 100 kVA) / Oil Cooled (up to 2000 kVA) · Auto/Manual"],
+      [
+        "Cooling & Mode",
+        "Natural Air Cooled (up to 100 kVA) / Oil Cooled (up to 2000 kVA) · Auto/Manual",
+      ],
       [
         "Protection",
         "Low/High Voltage, Single Phasing, Overload, Short-circuit & MCB/MCCB at Input",

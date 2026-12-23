@@ -24,11 +24,7 @@ const solutionContent: Record<
       "Compact footprint with low-noise operation and fast changeover",
       "Long-life SMF VRLA or tubular battery pairing for extended backup",
     ],
-    equipment: [
-      "Online & Offline UPS",
-      "Office Inverters",
-      "SMF & Tubular Batteries",
-    ],
+    equipment: ["Online & Offline UPS", "Office Inverters", "SMF & Tubular Batteries"],
   },
   "business-commercial": {
     overview:

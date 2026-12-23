@@ -1,6 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
-import type { ProductVariantCard } from "../components/product-detail";
 import { Page, card } from "../components/site";
 
 export const smfImages: Record<string, string> = {
@@ -10,6 +9,15 @@ export const smfImages: Record<string, string> = {
   "exide-nxt-plus": "/smf/exide-nxt-plus.jpg",
 };
 
+export interface SmfVariant {
+  slug: string;
+  name: string;
+  capacity: string;
+  image: string;
+  summary: string;
+  specs: Array<[string, string]>;
+}
+
 export interface SmfProduct {
   slug: string;
   name: string;
@@ -18,7 +26,7 @@ export interface SmfProduct {
   summary: string;
   about: string;
   features: string[];
-  variants?: ProductVariantCard[];
+  variants: SmfVariant[];
   specs: Array<[string, string]>;
 }
 
@@ -41,34 +49,94 @@ export const smfProducts: SmfProduct[] = [
     ],
     variants: [
       {
+        slug: "ehp12-340w-ft",
         name: "EHP12-340W-FT",
         capacity: "340W (15 min) · 34.5 kg",
         image: "/smf/exide-powersafe-ehp-ft.jpg",
         summary: "513 × 110 × 241 mm · 4.50 mΩ IR · 2100A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-340W-FT"],
+          ["15-Min Power Rating (1.67 VPC)", "340 W"],
+          ["Dimensions (L × W × H)", "513 × 110 × 241 mm"],
+          ["Weight (± 5%)", "34.5 kg"],
+          ["Internal Resistance", "4.50 mΩ"],
+          ["Terminal & Torque", "M6 Bolt-on Terminal · 11.3 N-m"],
+          ["Charging Current (Min / Max)", "10.5 A / 26 A"],
+          ["Short Circuit Current", "2100 A"],
+          ["Design Life & Container", "10 Years @ 25°C · Flame Retardant ABS (FRV0)"],
+        ],
       },
       {
+        slug: "ehp12-450w-ft",
         name: "EHP12-450W-FT",
         capacity: "450W (15 min) · 51.3 kg",
         image: "/smf/exide-powersafe-ehp-ft.jpg",
         summary: "568 × 126 × 299 mm · 4.10 mΩ IR · 3200A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-450W-FT"],
+          ["15-Min Power Rating (1.67 VPC)", "450 W"],
+          ["Dimensions (L × W × H)", "568 × 126 × 299 mm"],
+          ["Weight (± 5%)", "51.3 kg"],
+          ["Internal Resistance", "4.10 mΩ"],
+          ["Terminal & Torque", "M6 Bolt-on Terminal · 11.3 N-m"],
+          ["Charging Current (Min / Max)", "16 A / 40 A"],
+          ["Short Circuit Current", "3200 A"],
+          ["Design Life & Container", "10 Years @ 25°C · Flame Retardant ABS (FRV0)"],
+        ],
       },
       {
+        slug: "ehp12-560w-ft",
         name: "EHP12-560W-FT",
         capacity: "560W (15 min) · 54.7 kg",
         image: "/smf/exide-powersafe-ehp-ft.jpg",
         summary: "568 × 126 × 299 mm · 3.60 mΩ IR · 3300A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-560W-FT"],
+          ["15-Min Power Rating (1.67 VPC)", "560 W"],
+          ["Dimensions (L × W × H)", "568 × 126 × 299 mm"],
+          ["Weight (± 5%)", "54.7 kg"],
+          ["Internal Resistance", "3.60 mΩ"],
+          ["Terminal & Torque", "M6 Bolt-on Terminal · 11.3 N-m"],
+          ["Charging Current (Min / Max)", "16.5 A / 42 A"],
+          ["Short Circuit Current", "3300 A"],
+          ["Design Life & Container", "10 Years @ 25°C · Flame Retardant ABS (FRV0)"],
+        ],
       },
       {
+        slug: "ehp12-640w-ft",
         name: "EHP12-640W-FT",
         capacity: "640W (15 min) · 61.3 kg",
         image: "/smf/exide-powersafe-ehp-ft.jpg",
         summary: "568 × 126 × 320 mm · 3.30 mΩ IR · 3700A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-640W-FT"],
+          ["15-Min Power Rating (1.67 VPC)", "640 W"],
+          ["Dimensions (L × W × H)", "568 × 126 × 320 mm"],
+          ["Weight (± 5%)", "61.3 kg"],
+          ["Internal Resistance", "3.30 mΩ"],
+          ["Terminal & Torque", "M6 Bolt-on Terminal · 11.3 N-m"],
+          ["Charging Current (Min / Max)", "18.5 A / 47 A"],
+          ["Short Circuit Current", "3700 A"],
+          ["Design Life & Container", "10 Years @ 25°C · Flame Retardant ABS (FRV0)"],
+        ],
       },
       {
+        slug: "ehp12-750w-ft",
         name: "EHP12-750W-FT",
         capacity: "750W (15 min) · 68.5 kg",
         image: "/smf/exide-powersafe-ehp-ft.jpg",
         summary: "622 × 126 × 326 mm · 3.10 mΩ IR · 4100A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-750W-FT"],
+          ["15-Min Power Rating (1.67 VPC)", "750 W"],
+          ["Dimensions (L × W × H)", "622 × 126 × 326 mm"],
+          ["Weight (± 5%)", "68.5 kg"],
+          ["Internal Resistance", "3.10 mΩ"],
+          ["Terminal & Torque", "M6 Bolt-on Terminal · 11.3 N-m"],
+          ["Charging Current (Min / Max)", "20 A / 50 A"],
+          ["Short Circuit Current", "4100 A"],
+          ["Design Life & Container", "10 Years @ 25°C · Flame Retardant ABS (FRV0)"],
+        ],
       },
     ],
     specs: [
@@ -98,28 +166,72 @@ export const smfProducts: SmfProduct[] = [
     ],
     variants: [
       {
+        slug: "ehp12-390w",
         name: "EHP12-390W",
         capacity: "390W (15 min) · 67 W/kg",
         image: "/smf/exide-powersafe-ehp.jpg",
         summary: "407 × 173 × 235 mm · 4.90 mΩ IR · 2100A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-390W"],
+          ["15-Min Power Rating (1.67 VPC)", "390 W"],
+          ["Dimensions (L × W × H)", "407 × 173 × 235 mm"],
+          ["Specific Power & IR", "67 W/kg · 4.90 mΩ"],
+          ["Terminal & Torque", "M8 Bolt & Nut · 12.3 N-m"],
+          ["Charging Current (Min / Max)", "10.5 A / 26 A"],
+          ["Short Circuit Current", "2100 A"],
+          ["Charging Voltage (20–30°C)", "Float: 13.7 V ± 0.1 V · Boost: 14.1 V ± 0.1 V"],
+        ],
       },
       {
+        slug: "ehp12-440w",
         name: "EHP12-440W",
         capacity: "440W (15 min) · 66 W/kg",
         image: "/smf/exide-powersafe-ehp.jpg",
         summary: "452 × 172 × 239 mm · 4.35 mΩ IR · 2500A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-440W"],
+          ["15-Min Power Rating (1.67 VPC)", "440 W"],
+          ["Dimensions (L × W × H)", "452 × 172 × 239 mm"],
+          ["Specific Power & IR", "66 W/kg · 4.35 mΩ"],
+          ["Terminal & Torque", "M8 Bolt · 12.3 N-m"],
+          ["Charging Current (Min / Max)", "12.5 A / 31 A"],
+          ["Short Circuit Current", "2500 A"],
+          ["Charging Voltage (20–30°C)", "Float: 13.7 V ± 0.1 V · Boost: 14.1 V ± 0.1 V"],
+        ],
       },
       {
+        slug: "ehp12-540w",
         name: "EHP12-540W",
         capacity: "540W (15 min) · 67 W/kg",
         image: "/smf/exide-powersafe-ehp.jpg",
         summary: "536 × 186 × 250 mm · 3.70 mΩ IR · 3100A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-540W"],
+          ["15-Min Power Rating (1.67 VPC)", "540 W"],
+          ["Dimensions (L × W × H)", "536 × 186 × 250 mm"],
+          ["Specific Power & IR", "67 W/kg · 3.70 mΩ"],
+          ["Terminal & Torque", "M8 Bolt · 12.3 N-m"],
+          ["Charging Current (Min / Max)", "15.5 A / 39 A"],
+          ["Short Circuit Current", "3100 A"],
+          ["Charging Voltage (20–30°C)", "Float: 13.7 V ± 0.1 V · Boost: 14.1 V ± 0.1 V"],
+        ],
       },
       {
+        slug: "ehp12-730w",
         name: "EHP12-730W",
         capacity: "730W (15 min) · 65 W/kg",
         image: "/smf/exide-powersafe-ehp.jpg",
         summary: "533 × 250 × 250 mm · 3.15 mΩ IR · 4100A short-circuit current.",
+        specs: [
+          ["Model", "Exide Powersafe EHP12-730W"],
+          ["15-Min Power Rating (1.67 VPC)", "730 W"],
+          ["Dimensions (L × W × H)", "533 × 250 × 250 mm"],
+          ["Specific Power & IR", "65 W/kg · 3.15 mΩ"],
+          ["Terminal & Torque", "M8 Bolt · 12.3 N-m"],
+          ["Charging Current (Min / Max)", "21 A / 53 A"],
+          ["Short Circuit Current", "4100 A"],
+          ["Charging Voltage (20–30°C)", "Float: 13.7 V ± 0.1 V · Boost: 14.1 V ± 0.1 V"],
+        ],
       },
     ],
     specs: [
@@ -148,22 +260,124 @@ export const smfProducts: SmfProduct[] = [
     ],
     variants: [
       {
-        name: "EP 26-12 & EP 42-12",
-        capacity: "26 Ah / 42 Ah @ C20",
+        slug: "ep-26-12",
+        name: "EP 26-12",
+        capacity: "26 Ah @ C20 · 671W (10 min)",
         image: "/smf/exide-powersafe-plus.jpg",
-        summary: "M5 Flag terminals · ABS / PPCP containers · 671–1001 W (10 min).",
+        summary: "178 × 124 × 179 mm · M5 Flag · ABS container.",
+        specs: [
+          ["Model", "Exide Powersafe Plus EP 26-12"],
+          ["Capacity @ C20", "26 Ah"],
+          ["Dimensions (± 5 mm)", "178 × 124 × 179 mm"],
+          ["Constant Power (10m / 15m / 60m)", "671 W / 517 W / 189 W"],
+          ["Terminal & Container", "M5 Flag · ABS"],
+          ["Warranty & Design Life", "24 Months · 10 Years (26Ah & above)"],
+        ],
       },
       {
-        name: "EP 65-12 & EP 75-12",
-        capacity: "65 Ah / 75 Ah @ C20",
+        slug: "ep-42-12",
+        name: "EP 42-12",
+        capacity: "42 Ah @ C20 · 1001W (10 min)",
         image: "/smf/exide-powersafe-plus.jpg",
-        summary: "M6 Flag terminals · PPCP container · 1625–1828 W (10 min).",
+        summary: "199 × 165 × 181 mm · M5 Flag · PPCP container.",
+        specs: [
+          ["Model", "Exide Powersafe Plus EP 42-12"],
+          ["Capacity @ C20", "42 Ah"],
+          ["Dimensions (± 5 mm)", "199 × 165 × 181 mm"],
+          ["Constant Power (10m / 15m / 60m)", "1001 W / 794 W / 299 W"],
+          ["Terminal & Container", "M5 Flag · PPCP"],
+          ["Warranty & Design Life", "24 Months · 10 Years (26Ah & above)"],
+        ],
       },
       {
-        name: "EP 100-12 to EP 200-12",
-        capacity: "100 / 120 / 150 / 200 Ah",
+        slug: "ep-65-12",
+        name: "EP 65-12",
+        capacity: "65 Ah @ C20 · 1625W (10 min)",
         image: "/smf/exide-powersafe-plus.jpg",
-        summary: "M8 Flag / Bolt-on terminals · PPCP-FR flame-retardant container.",
+        summary: "350 × 166 × 181 mm · M6 Flag · PPCP container.",
+        specs: [
+          ["Model", "Exide Powersafe Plus EP 65-12"],
+          ["Capacity @ C20", "65 Ah"],
+          ["Dimensions (± 5 mm)", "350 × 166 × 181 mm"],
+          ["Constant Power (10m / 15m / 60m)", "1625 W / 1290 W / 483 W"],
+          ["Terminal & Container", "M6 Flag · PPCP"],
+          ["Warranty & Design Life", "24 Months · 10 Years (26Ah & above)"],
+        ],
+      },
+      {
+        slug: "ep-75-12",
+        name: "EP 75-12",
+        capacity: "75 Ah @ C20 · 1828W (10 min)",
+        image: "/smf/exide-powersafe-plus.jpg",
+        summary: "391 × 166 × 183 mm · M6 Flag · PPCP container.",
+        specs: [
+          ["Model", "Exide Powersafe Plus EP 75-12"],
+          ["Capacity @ C20", "75 Ah"],
+          ["Dimensions (± 5 mm)", "391 × 166 × 183 mm"],
+          ["Constant Power (10m / 15m / 60m)", "1828 W / 1445 W / 541 W"],
+          ["Terminal & Container", "M6 Flag · PPCP"],
+          ["Warranty & Design Life", "24 Months · 10 Years (26Ah & above)"],
+        ],
+      },
+      {
+        slug: "ep-100-12",
+        name: "EP 100-12",
+        capacity: "100 Ah @ C20 · 2370W (10 min)",
+        image: "/smf/exide-powersafe-plus.jpg",
+        summary: "407 × 173 × 235 mm · M8 Flag · PPCP-FR container.",
+        specs: [
+          ["Model", "Exide Powersafe Plus EP 100-12"],
+          ["Capacity @ C20", "100 Ah"],
+          ["Dimensions (± 5 mm)", "407 × 173 × 235 mm"],
+          ["Constant Power (10m / 15m / 60m)", "2370 W / 1879 W / 703 W"],
+          ["Terminal & Container", "M8 Flag · PPCP-FR"],
+          ["Warranty & Design Life", "24 Months · 10 Years (26Ah & above)"],
+        ],
+      },
+      {
+        slug: "ep-120-12",
+        name: "EP 120-12",
+        capacity: "120 Ah @ C20 · 2844W (10 min)",
+        image: "/smf/exide-powersafe-plus.jpg",
+        summary: "452 × 172 × 239 mm · M8 Bolt-on · PPCP-FR container.",
+        specs: [
+          ["Model", "Exide Powersafe Plus EP 120-12"],
+          ["Capacity @ C20", "120 Ah"],
+          ["Dimensions (± 5 mm)", "452 × 172 × 239 mm"],
+          ["Constant Power (10m / 15m / 60m)", "2844 W / 2255 W / 844 W"],
+          ["Terminal & Container", "M8 Bolt-on · PPCP-FR"],
+          ["Warranty & Design Life", "24 Months · 10 Years (26Ah & above)"],
+        ],
+      },
+      {
+        slug: "ep-150-12",
+        name: "EP 150-12",
+        capacity: "150 Ah @ C20 · 3555W (10 min)",
+        image: "/smf/exide-powersafe-plus.jpg",
+        summary: "536 × 186 × 250 mm · M8 Bolt-on · PPCP-FR container.",
+        specs: [
+          ["Model", "Exide Powersafe Plus EP 150-12"],
+          ["Capacity @ C20", "150 Ah"],
+          ["Dimensions (± 5 mm)", "536 × 186 × 250 mm"],
+          ["Constant Power (10m / 15m / 60m)", "3555 W / 2819 W / 1055 W"],
+          ["Terminal & Container", "M8 Bolt-on · PPCP-FR"],
+          ["Warranty & Design Life", "24 Months · 10 Years (26Ah & above)"],
+        ],
+      },
+      {
+        slug: "ep-200-12",
+        name: "EP 200-12",
+        capacity: "200 Ah @ C20 · 4739W (10 min)",
+        image: "/smf/exide-powersafe-plus.jpg",
+        summary: "536 × 250 × 250 mm · M8 Bolt-on · PPCP-FR container.",
+        specs: [
+          ["Model", "Exide Powersafe Plus EP 200-12"],
+          ["Capacity @ C20", "200 Ah"],
+          ["Dimensions (± 5 mm)", "536 × 250 × 250 mm"],
+          ["Constant Power (10m / 15m / 60m)", "4739 W / 3758 W / 1406 W"],
+          ["Terminal & Container", "M8 Bolt-on · PPCP-FR"],
+          ["Warranty & Design Life", "24 Months · 10 Years (26Ah & above)"],
+        ],
       },
     ],
     specs: [
@@ -192,22 +406,124 @@ export const smfProducts: SmfProduct[] = [
     ],
     variants: [
       {
-        name: "NXT+26 & NXT+42",
-        capacity: "26 Ah / 42 Ah (9 / 14 kg)",
+        slug: "nxt-26",
+        name: "NXT+26",
+        capacity: "26 Ah @ C20 · 9 kg",
         image: "/smf/exide-nxt-plus.jpg",
-        summary: "M5-Flag terminals · 390–420 A max discharge · 2.5 N-m torque.",
+        summary: "178 × 124 × 179 mm · 10.0 mΩ IR · M5-Flag · ABS-FR.",
+        specs: [
+          ["Model", "Exide NXT+26"],
+          ["Rated Capacity @ 25°C (C20)", "26 Ah (12V)"],
+          ["Dimensions (± 3 mm)", "178 × 124 × 179 mm · 9 kg (± 5%)"],
+          ["IR & Max Discharge (5 sec)", "10.0 mΩ · 390 A · 696 A SCC"],
+          ["Terminal & Container", "M5-Flag (2.5 N-m) · ABS-FR"],
+          ["Warranty & Design Life", "36 Months · 10 Years Float Life"],
+        ],
       },
       {
-        name: "NXT+65 & NXT+75",
-        capacity: "65 Ah / 75 Ah (20 / 23 kg)",
+        slug: "nxt-42",
+        name: "NXT+42",
+        capacity: "42 Ah @ C20 · 14 kg",
         image: "/smf/exide-nxt-plus.jpg",
-        summary: "M6-Flag terminals · PPCP-FR container · 500 A max discharge.",
+        summary: "201 × 165 × 181 mm · 8.0 mΩ IR · M5-Flag · ABS-FR.",
+        specs: [
+          ["Model", "Exide NXT+42"],
+          ["Rated Capacity @ 25°C (C20)", "42 Ah (12V)"],
+          ["Dimensions (± 3 mm)", "201 × 165 × 181 mm · 14 kg (± 5%)"],
+          ["IR & Max Discharge (5 sec)", "8.0 mΩ · 420 A · 922 A SCC"],
+          ["Terminal & Container", "M5-Flag (2.5 N-m) · ABS-FR"],
+          ["Warranty & Design Life", "36 Months · 10 Years Float Life"],
+        ],
       },
       {
-        name: "NXT+100 to NXT+200",
-        capacity: "100 / 120 / 150 / 200 Ah",
+        slug: "nxt-65",
+        name: "NXT+65",
+        capacity: "65 Ah @ C20 · 20 kg",
         image: "/smf/exide-nxt-plus.jpg",
-        summary: "M8-Flag / M8-Bolt terminals · PPCP-FR · 600–1200 A max discharge.",
+        summary: "350 × 166 × 181 mm · 5.5 mΩ IR · M6-Flag · PPCP-FR.",
+        specs: [
+          ["Model", "Exide NXT+65"],
+          ["Rated Capacity @ 25°C (C20)", "65 Ah (12V)"],
+          ["Dimensions (± 3 mm)", "350 × 166 × 181 mm · 20 kg (± 5%)"],
+          ["IR & Max Discharge (5 sec)", "5.5 mΩ · 500 A · 1425 A SCC"],
+          ["Terminal & Container", "M6-Flag (4.9 N-m) · PPCP-FR"],
+          ["Warranty & Design Life", "36 Months · 10 Years Float Life"],
+        ],
+      },
+      {
+        slug: "nxt-75",
+        name: "NXT+75",
+        capacity: "75 Ah @ C20 · 23 kg",
+        image: "/smf/exide-nxt-plus.jpg",
+        summary: "391 × 166 × 183 mm · 5.3 mΩ IR · M6-Flag · PPCP-FR.",
+        specs: [
+          ["Model", "Exide NXT+75"],
+          ["Rated Capacity @ 25°C (C20)", "75 Ah (12V)"],
+          ["Dimensions (± 3 mm)", "391 × 166 × 183 mm · 23 kg (± 5%)"],
+          ["IR & Max Discharge (5 sec)", "5.3 mΩ · 500 A · 1767 A SCC"],
+          ["Terminal & Container", "M6-Flag (4.9 N-m) · PPCP-FR"],
+          ["Warranty & Design Life", "36 Months · 10 Years Float Life"],
+        ],
+      },
+      {
+        slug: "nxt-100",
+        name: "NXT+100",
+        capacity: "100 Ah @ C20 · 33 kg",
+        image: "/smf/exide-nxt-plus.jpg",
+        summary: "407 × 173 × 235 mm · 5.0 mΩ IR · M8-Flag · PPCP-FR.",
+        specs: [
+          ["Model", "Exide NXT+100"],
+          ["Rated Capacity @ 25°C (C20)", "100 Ah (12V)"],
+          ["Dimensions (± 3 mm)", "407 × 173 × 235 mm · 33 kg (± 5%)"],
+          ["IR & Max Discharge (5 sec)", "5.0 mΩ · 600 A · 2151 A SCC"],
+          ["Terminal & Container", "M8-Flag (12.3 N-m) · PPCP-FR"],
+          ["Warranty & Design Life", "36 Months · 10 Years Float Life"],
+        ],
+      },
+      {
+        slug: "nxt-120",
+        name: "NXT+120",
+        capacity: "120 Ah @ C20 · 38 kg",
+        image: "/smf/exide-nxt-plus.jpg",
+        summary: "452 × 172 × 239 mm · 4.5 mΩ IR · M8-Bolt · PPCP-FR.",
+        specs: [
+          ["Model", "Exide NXT+120"],
+          ["Rated Capacity @ 25°C (C20)", "120 Ah (12V)"],
+          ["Dimensions (± 3 mm)", "452 × 172 × 239 mm · 38 kg (± 5%)"],
+          ["IR & Max Discharge (5 sec)", "4.5 mΩ · 720 A · 2619 A SCC"],
+          ["Terminal & Container", "M8-Bolt (12.3 N-m) · PPCP-FR"],
+          ["Warranty & Design Life", "36 Months · 10 Years Float Life"],
+        ],
+      },
+      {
+        slug: "nxt-150",
+        name: "NXT+150",
+        capacity: "150 Ah @ C20 · 47 kg",
+        image: "/smf/exide-nxt-plus.jpg",
+        summary: "536 × 186 × 250 mm · 3.9 mΩ IR · M8-Bolt · PPCP-FR.",
+        specs: [
+          ["Model", "Exide NXT+150"],
+          ["Rated Capacity @ 25°C (C20)", "150 Ah (12V)"],
+          ["Dimensions (± 3 mm)", "536 × 186 × 250 mm · 47 kg (± 5%)"],
+          ["IR & Max Discharge (5 sec)", "3.9 mΩ · 900 A · 3432 A SCC"],
+          ["Terminal & Container", "M8-Bolt (12.3 N-m) · PPCP-FR"],
+          ["Warranty & Design Life", "36 Months · 10 Years Float Life"],
+        ],
+      },
+      {
+        slug: "nxt-200",
+        name: "NXT+200",
+        capacity: "200 Ah @ C20 · 65 kg",
+        image: "/smf/exide-nxt-plus.jpg",
+        summary: "536 × 250 × 250 mm · 3.3 mΩ IR · M8-Bolt · PPCP-FR.",
+        specs: [
+          ["Model", "Exide NXT+200"],
+          ["Rated Capacity @ 25°C (C20)", "200 Ah (12V)"],
+          ["Dimensions (± 3 mm)", "536 × 250 × 250 mm · 65 kg (± 5%)"],
+          ["IR & Max Discharge (5 sec)", "3.3 mΩ · 1200 A · 4431 A SCC"],
+          ["Terminal & Container", "M8-Bolt (12.3 N-m) · PPCP-FR"],
+          ["Warranty & Design Life", "36 Months · 10 Years Float Life"],
+        ],
       },
     ],
     specs: [

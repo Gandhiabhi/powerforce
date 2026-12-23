@@ -153,8 +153,9 @@ function ProcessTimeline() {
           const textBlock = (
             <div className={`space-y-2.5 ${textOnRight ? "md:text-left" : "md:text-right"}`}>
               <span
-                className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white transition-colors duration-300 ${active ? "bg-primary" : "bg-slate-300"
-                  }`}
+                className={`inline-flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold text-white transition-colors duration-300 ${
+                  active ? "bg-primary" : "bg-slate-300"
+                }`}
               >
                 {idx + 1}
               </span>
@@ -164,8 +165,9 @@ function ProcessTimeline() {
           );
           const iconBlock = (
             <div
-              className={`flex items-center justify-center transition-colors duration-300 ${active ? "text-primary" : "text-slate-300"
-                }`}
+              className={`flex items-center justify-center transition-colors duration-300 ${
+                active ? "text-primary" : "text-slate-300"
+              }`}
             >
               {icons[idx]}
             </div>
