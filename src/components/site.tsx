@@ -155,6 +155,16 @@ export function Header() {
   const [query, setQuery] = useState("");
   const [openMenu, setOpenMenu] = useState<string | null>(null);
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [searchItems, setSearchItems] = useState<
+    Array<{ label: string; subtitle?: string | undefined; to: string; searchText: string }>
+  >(() =>
+    products.map((p) => ({
+      label: p,
+      to: `/products/${productSlug(p)}`,
+      searchText: p.toLowerCase(),
+    })),
+  );
+  const searchLoadedRef = useRef(false);
   const lastY = useRef(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const navigate = useNavigate();
@@ -170,13 +180,25 @@ export function Header() {
     "/services": services.map((s) => ({ label: s, to: "/services/$slug", slug: slugify(s) })),
   };
 
-  const matches = query.trim()
-    ? products.filter((p) => p.toLowerCase().includes(query.trim().toLowerCase())).slice(0, 6)
-    : [];
+  const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  const matches =
+    terms.length > 0
+      ? searchItems.filter((item) => terms.every((t) => item.searchText.includes(t))).slice(0, 10)
+      : [];
 
   useEffect(() => {
     if (searchOpen) {
       inputRef.current?.focus();
+      if (!searchLoadedRef.current) {
+        searchLoadedRef.current = true;
+        void import("../lib/search-index")
+          .then((mod) => {
+            setSearchItems(mod.allSearchItems);
+          })
+          .catch(() => {
+            searchLoadedRef.current = false;
+          });
+      }
     }
   }, [searchOpen]);
 
@@ -344,7 +366,7 @@ export function Header() {
                   e.preventDefault();
                   const first = matches[0];
                   if (first) {
-                    navigate({ to: `/products/${productSlug(first)}` as "/products/comtech" });
+                    navigate({ to: first.to as "/products/comtech" });
                     setSearchOpen(false);
                     setQuery("");
                   }
@@ -373,18 +395,21 @@ export function Header() {
                 </button>
               </form>
               {matches.length > 0 && (
-                <div className="absolute right-0 mt-2 w-full min-w-56 overflow-hidden rounded-2xl border bg-white/95 py-1.5 shadow-lg backdrop-blur-md">
-                  {matches.map((p) => (
+                <div className="absolute right-0 mt-2 max-h-80 w-72 overflow-y-auto rounded-2xl border bg-white/95 py-1.5 shadow-lg backdrop-blur-md sm:w-80">
+                  {matches.map((item) => (
                     <Link
-                      key={p}
-                      to={`/products/${productSlug(p)}` as "/products/comtech"}
+                      key={item.to}
+                      to={item.to as "/products/comtech"}
                       onClick={() => {
                         setSearchOpen(false);
                         setQuery("");
                       }}
                       className="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-primary"
                     >
-                      {p}
+                      <span className="block font-medium text-slate-800">{item.label}</span>
+                      {item.subtitle && (
+                        <span className="block text-xs text-slate-500">{item.subtitle}</span>
+                      )}
                     </Link>
                   ))}
                 </div>
@@ -739,20 +764,6 @@ export const productImages: Record<string, string> = {
   "servo-stabilizer": "/products/servo-stabilizers.jpg",
   "static-stabilizer": "/products/static-stabilizer.jpg",
   "ultra-isolation-transformers": "/products/isolation-transformers.jpg",
-  "hitachi-ups": "/products/hitachi-ups.jpg",
-  "online-ups": "/products/online-ups.jpg?v=2",
-  "offline-ups": "/products/offline-ups.jpg",
-  "industrial-ups": "/products/industrial-ups.jpg",
-  "smf-batteries": "/products/smf-batteries.jpg?v=2",
-  "tubular-batteries": "/products/tubular-batteries.jpg",
-  "lithium-batteries": "/products/lithium-batteries.jpg",
-  "servo-stabilizers": "/products/servo-stabilizers.jpg",
-  inverters: "/products/inverters.jpg",
-  "solar-inverters": "/products/solar-inverters.jpg",
-  "isolation-transformers": "/products/isolation-transformers.jpg",
-  "power-conditioners": "/products/isolation-transformers.jpg",
-  "battery-racks": "/products/battery-racks.jpg",
-  "industrial-power-lines": "/products/industrial-power-lines.jpg",
 };
 
 export const solutionImages: Record<string, string> = {

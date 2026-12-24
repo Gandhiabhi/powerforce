@@ -17,7 +17,7 @@ export const servoStabilizerImages: Record<string, string> = {
   "servo-stabilizer-for-home": "/servo-stabilizer/servo-stabilizer-for-home.png",
   "industrial-servo-voltage-stabilizer":
     "/servo-stabilizer/industrial-servo-voltage-stabilizer.png",
-  "digital-servo-voltage-stabilizer": "/servo-stabilizer/digital-servo-voltage-stabilizer.png",
+  "digital-servo-voltage-stabilizer": "/servo-stabilizer/digital-servo-voltage-stabilizer.jpg",
   "comtech-servo-voltage-stabilizer-3-phase":
     "/servo-stabilizer/comtech-servo-voltage-stabilizer-3-phase.jpg",
   "comtech-servo-voltage-stabilizer-1-phase":

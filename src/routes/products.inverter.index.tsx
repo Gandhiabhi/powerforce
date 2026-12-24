@@ -267,7 +267,7 @@ function InverterPage() {
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {inverterProducts.map((item) => {
-          const img = inverterImages[item.slug] ?? "/products/tubular-batteries.jpg";
+          const img = inverterImages[item.slug] ?? "/logo/exide 1.png";
           return (
             <Link
               key={item.slug}

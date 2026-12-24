@@ -81,9 +81,9 @@ function VertivProductDetailPage() {
   const image =
     vertivImages[slug] ??
     (parent ? vertivImages[parent.slug] : undefined) ??
-    "/vertiv/liebert-ita2-5kva---40kva---image00.png";
+    "/vertiv/liebert-ita2-5kva---40kva---image00.jpg";
   const parentImage = parent
-    ? (vertivImages[parent.slug] ?? "/vertiv/liebert-ita2-5kva---40kva---image00.png")
+    ? (vertivImages[parent.slug] ?? "/vertiv/liebert-ita2-5kva---40kva---image00.jpg")
     : image;
   const variants =
     product && "variants" in product && product.variants

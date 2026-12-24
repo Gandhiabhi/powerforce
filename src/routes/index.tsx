@@ -384,6 +384,8 @@ function Index() {
                       <img
                         src={logo.src}
                         alt={b}
+                        loading="lazy"
+                        decoding="async"
                         className={`max-h-full max-w-full object-contain mix-blend-multiply brightness-110 contrast-125 drop-shadow-[0_0_1px_rgba(0,0,0,0.9)] ${logo.scale ?? ""}`}
                       />
                     </div>
@@ -426,6 +428,8 @@ function Index() {
                     <img
                       src={cat.image}
                       alt={cat.name}
+                      loading="lazy"
+                      decoding="async"
                       className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
                     />
                   </div>
@@ -476,6 +480,8 @@ function Index() {
                       <img
                         src={img}
                         alt={item}
+                        loading="lazy"
+                        decoding="async"
                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                     </div>
