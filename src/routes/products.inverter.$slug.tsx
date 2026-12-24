@@ -26,7 +26,7 @@ function InverterDetailPage() {
   const title = product?.name ?? slug.replace(/-/g, " ");
   const capacity = product?.capacity ?? "Tubular Inverter Battery";
   const phase = product?.warranty ?? "Exide Tubular";
-  const image = inverterImages[slug] ?? "/products/tubular-batteries.jpg";
+  const image = inverterImages[slug] ?? "/logo/exide 1.png";
 
   return (
     <ProductDetailView

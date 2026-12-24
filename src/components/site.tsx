@@ -739,20 +739,6 @@ export const productImages: Record<string, string> = {
   "servo-stabilizer": "/products/servo-stabilizers.jpg",
   "static-stabilizer": "/products/static-stabilizer.jpg",
   "ultra-isolation-transformers": "/products/isolation-transformers.jpg",
-  "hitachi-ups": "/products/hitachi-ups.jpg",
-  "online-ups": "/products/online-ups.jpg?v=2",
-  "offline-ups": "/products/offline-ups.jpg",
-  "industrial-ups": "/products/industrial-ups.jpg",
-  "smf-batteries": "/products/smf-batteries.jpg?v=2",
-  "tubular-batteries": "/products/tubular-batteries.jpg",
-  "lithium-batteries": "/products/lithium-batteries.jpg",
-  "servo-stabilizers": "/products/servo-stabilizers.jpg",
-  inverters: "/products/inverters.jpg",
-  "solar-inverters": "/products/solar-inverters.jpg",
-  "isolation-transformers": "/products/isolation-transformers.jpg",
-  "power-conditioners": "/products/isolation-transformers.jpg",
-  "battery-racks": "/products/battery-racks.jpg",
-  "industrial-power-lines": "/products/industrial-power-lines.jpg",
 };
 
 export const solutionImages: Record<string, string> = {
