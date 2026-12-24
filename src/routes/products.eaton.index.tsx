@@ -9,7 +9,7 @@ export const eatonImages: Record<string, string> = {
   "eaton-5s-ups": "/eaton/eaton-5s-ups.jpg",
   "eaton-5s-workstation-ups": "/eaton/eaton-5s-ups.jpg",
   "eaton-9sx-ups": "/eaton/eaton-9sx-ups.jpg",
-  "eaton-5sc-ups": "/products/online-ups.jpg",
+  "eaton-5sc-ups": "/eaton/eaton-5sc-ups.png",
   "tripp-lite-series-smartpro-ups": "/eaton/tripp-lite-series-smartpro-ups.jpg",
   "eaton-dxrt-15-20kw-ups": "/eaton/eaton-dxrt-15-20kw-ups.jpg",
   "eaton-bladeups": "/eaton/eaton-bladeups.jpg",

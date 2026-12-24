@@ -142,7 +142,7 @@ function AboutPage() {
                   loop
                   controls
                   playsInline
-                  preload="auto"
+                  preload="metadata"
                   className="max-h-[480px] w-full object-contain"
                 >
                   Your browser does not support the video tag.

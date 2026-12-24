@@ -4,7 +4,7 @@ import { Page, card } from "../components/site";
 
 export const vertivImages: Record<string, string> = {
   "liebert-exl-s1": "/vertiv/liebert-exs-family.webp",
-  "vertiv-liebert-ita2": "/vertiv/liebert-ita2-5kva---40kva---image00.png",
+  "vertiv-liebert-ita2": "/vertiv/liebert-ita2-5kva---40kva---image00.jpg",
   "vertiv-trinergy-cube":
     "/vertiv/trinergy-1500-1600-1000x1000-qleft-vertiv-ups-web-optimized.webp",
   "vertiv-powerups-9000": "/vertiv/1000x1000-powerups9000.webp",
@@ -31,7 +31,7 @@ export const vertivImages: Record<string, string> = {
   "liebert-super-400d": "/vertiv/800x600-cp-ups-in-liebert-s600e.webp",
   "liebert-80-enet": "/vertiv/cp-ups-in-508x635-liebert-sx-60kva-200kva-lsa.jfif",
   "vertiv-hpl-lithium-ion": "/vertiv/1000x1000-hpl-li-bess.webp",
-  "liebert-ita2-10-kva": "/vertiv/liebert-ita2-5kva---40kva---image00.png",
+  "liebert-ita2-10-kva": "/vertiv/liebert-ita2-5kva---40kva---image00.jpg",
   "liebert-apm-150-300": "/vertiv/cp-ups-508x635-in-apm_30-300kva-lsa.jfif",
   "vertiv-edge": "/vertiv/800x600-31324-2-models.webp",
   "liebert-micro-pod": "/vertiv/800x600-af4.jfif",
@@ -42,7 +42,7 @@ export const vertivImages: Record<string, string> = {
   "liebert-gxt-mt-plus-1-3-kva": "/vertiv/800x600-gxt-mtgen2-vertiv.webp",
   "liebert-gxt-mt-plus-6-10-kva": "/vertiv/cp-ups-800x600-liebert_gxt_mt-6-10kva-rsa.webp",
   "liebert-nxa": "/vertiv/800x600-vertiv-liebert-mtp-60-200-kva.webp",
-  "liebert-ita2-ups": "/vertiv/liebert-ita2-5kva---40kva---image00.png",
+  "liebert-ita2-ups": "/vertiv/liebert-ita2-5kva---40kva---image00.jpg",
   "liebert-hipulse-e": "/vertiv/cp-ups-508x635-in-hipulse-ex-80-200kva-f.webp",
   "liebert-gxt-rt-plus": "/vertiv/gxtmt_plus-lx_800x600_296885.webp",
   "liebert-gxt-mt-plus-20-kva-3ph": "/vertiv/liebert-gxt-mtx-6kva.png",
@@ -408,7 +408,7 @@ function VertivPage() {
     >
       <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {vertivProducts.map((item) => {
-          const img = vertivImages[item.slug] ?? "/vertiv/liebert-ita2-5kva---40kva---image00.png";
+          const img = vertivImages[item.slug] ?? "/vertiv/liebert-ita2-5kva---40kva---image00.jpg";
           return (
             <Link
               key={item.slug}
