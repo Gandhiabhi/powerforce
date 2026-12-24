@@ -309,4 +309,30 @@
   <url><loc>https://www.powerforceindia.com/products/schneider/gvsups100krhs</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/schneider/gvsups120khs</loc><priority>0.7</priority></url>
   <url><loc>https://www.powerforceindia.com/products/schneider/gvsups120kmhs</loc><priority>0.7</priority></url>
+
+  <!-- Schneider Electric Easy UPS On-Line -->
+  <url><loc>https://www.powerforceindia.com/products/schneider/easy-ups-on-line</loc><priority>0.8</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv1kl-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv2kl-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv2kril-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv2kuxi-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv3kl-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv3kril-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv3krilx901</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv3kuxi-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv5kl-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv5kril-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv5kuxi-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv6kl-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv6kril</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv6kril-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv6kuxi-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv6kri</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv6kil</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv10kril-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv10kuxi-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv15kuxi-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv20kuxi-in</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv72rbp-9a</loc><priority>0.7</priority></url>
+  <url><loc>https://www.powerforceindia.com/products/schneider/srv240rbp-9a</loc><priority>0.7</priority></url>
 </urlset>
