@@ -4,7 +4,14 @@ import { Page, productCategories, productImages, slugify, card } from "../compon
 
 export const Route = createFileRoute("/products/stabilizer")({
   head: () => ({
-    meta: [{ title: "Stabilizer | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Servo & Static Voltage Stabilizers | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Air-cooled, oil-cooled, and digital servo voltage stabilizers plus IGBT static stabilizers engineered for industrial and commercial voltage regulation.",
+      },
+    ],
   }),
   component: CategoryPage,
 });

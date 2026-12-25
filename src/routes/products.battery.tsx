@@ -4,7 +4,14 @@ import { Page, productCategories, productImages, productSlug, card } from "../co
 
 export const Route = createFileRoute("/products/battery")({
   head: () => ({
-    meta: [{ title: "Battery | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Industrial & Inverter Batteries | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "SMF VRLA, solar tubular, inverter batteries, and 2V VRLA energy storage solutions from Exide & Luminous supplied by Powerforce Energy Solution.",
+      },
+    ],
   }),
   component: CategoryPage,
 });

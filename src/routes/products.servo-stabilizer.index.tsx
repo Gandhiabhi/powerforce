@@ -675,7 +675,14 @@ export const servoStabilizerProducts: ServoStabilizerProduct[] = [
 
 export const Route = createFileRoute("/products/servo-stabilizer/")({
   head: () => ({
-    meta: [{ title: "Servo Stabilizers | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Servo Voltage Stabilizers | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Air-cooled, oil-cooled, single-phase, three-phase, and digital servo voltage stabilizers manufactured and supported by Powerforce.",
+      },
+    ],
   }),
   component: ServoStabilizerPage,
 });

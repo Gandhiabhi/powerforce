@@ -2164,7 +2164,14 @@ export const apcProducts: ApcProduct[] = [
 
 export const Route = createFileRoute("/products/schneider/")({
   head: () => ({
-    meta: [{ title: "Schneider Electric UPS | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Schneider Electric UPS | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Schneider Electric Easy UPS On-Line, Easy UPS 3S, Galaxy VS, Galaxy VL, and Galaxy VM 1-phase & 3-phase UPS systems supplied and supported by Powerforce.",
+      },
+    ],
   }),
   component: ApcPage,
 });

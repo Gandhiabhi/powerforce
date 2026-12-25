@@ -218,7 +218,7 @@ function Index() {
             {/* Left Column */}
             <div className="animate-fade-up relative z-10 lg:col-span-6">
               <h1 className="text-4xl font-bold leading-[1.08] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-                <span className="whitespace-nowrap">Power your operations</span>{" "}
+                <span className="sm:whitespace-nowrap">Power your operations</span>{" "}
                 <span className="whitespace-nowrap font-serif font-normal italic text-primary">
                   non-stop
                 </span>
@@ -228,7 +228,7 @@ function Index() {
                 installed, and supported 24/7 by Powerforce across Gujarat &amp; India.
               </p>
 
-              <div className="mt-[88px] flex flex-col items-start gap-3">
+              <div className="mt-8 flex flex-col items-start gap-3 lg:mt-[88px]">
                 <Link
                   to="/quote"
                   className="inline-flex items-center gap-2.5 rounded-full bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-md"

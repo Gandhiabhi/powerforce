@@ -47,7 +47,14 @@ export const twoVoltVrlaProducts: TwoVoltVrlaProduct[] = [
 
 export const Route = createFileRoute("/products/two-volt-vrla/")({
   head: () => ({
-    meta: [{ title: "Two Volt VRLA | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Two Volt VRLA Batteries | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Exide 2V VRLA high-capacity AGM & Gel industrial battery banks for telecom, substations, and large UPS installations.",
+      },
+    ],
   }),
   component: TwoVoltVrlaPage,
 });

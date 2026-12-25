@@ -66,7 +66,14 @@ export const ultraIsolationProducts: UltraIsolationProduct[] = [
 
 export const Route = createFileRoute("/products/ultra-isolation-transformers/")({
   head: () => ({
-    meta: [{ title: "Ultra Isolation Transformers | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Ultra Isolation Transformers | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Electrostatic-shielded ultra isolation transformers for galvanic isolation, spike attenuation, and clean power on sensitive loads.",
+      },
+    ],
   }),
   component: UltraIsolationPage,
 });

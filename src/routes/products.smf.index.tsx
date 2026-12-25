@@ -538,7 +538,14 @@ export const smfProducts: SmfProduct[] = [
 
 export const Route = createFileRoute("/products/smf/")({
   head: () => ({
-    meta: [{ title: "SMF Batteries | Powerforce Energy Solution" }],
+    meta: [
+      { title: "SMF VRLA Batteries | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Exide Powersafe Plus, NXT+, EHP Top Terminal, and EHP Front Access SMF VRLA batteries for UPS and data center backup applications.",
+      },
+    ],
   }),
   component: SmfPage,
 });
@@ -560,12 +567,12 @@ function SmfPage() {
               className={`${card} group flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
             >
               <div>
-                <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
+                <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-white p-2">
                   <img
                     src={img}
                     alt={item.name}
                     loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
                 <div className="flex items-center justify-between gap-2">

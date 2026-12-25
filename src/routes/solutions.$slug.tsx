@@ -6,7 +6,15 @@ export const Route = createFileRoute("/solutions/$slug")({
   head: ({ params }) => {
     const match = solutions.find(([t]) => slugify(t) === params.slug);
     return {
-      meta: [{ title: `${match?.[0] ?? "Solution"} | Powerforce Energy Solution` }],
+      meta: [
+        { title: `${match?.[0] ?? "Solution"} | Powerforce Energy Solution` },
+        {
+          name: "description",
+          content:
+            match?.[1] ??
+            "Tailored UPS, battery, and voltage stabilization solutions by Powerforce Energy Solution Pvt. Ltd.",
+        },
+      ],
     };
   },
   component: SolutionDetailPage,
@@ -73,11 +81,11 @@ function SolutionDetailPage() {
       </div>
       <div className="grid gap-8 lg:grid-cols-12">
         <div className={`${card} space-y-6 lg:col-span-8`}>
-          <div className="h-72 w-full overflow-hidden rounded-xl bg-slate-50 md:h-80">
+          <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
             <img
               src={solutionImages[slug] ?? "/solutions/home-office.jpg"}
               alt={title}
-              className="h-full w-full object-cover"
+              className="h-full w-full object-contain"
             />
           </div>
           <div>
@@ -134,7 +142,7 @@ function SolutionDetailPage() {
             Discuss Your Requirement <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="lg:col-span-4">
+        <div className="lg:col-span-4 lg:sticky lg:top-28 lg:self-start">
           <DetailSidebar title="Discuss Your Setup" />
         </div>
       </div>

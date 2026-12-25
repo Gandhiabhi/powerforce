@@ -4,7 +4,14 @@ import { Page, productCategories, productImages, productSlug, card } from "../co
 
 export const Route = createFileRoute("/products/ups")({
   head: () => ({
-    meta: [{ title: "UPS | Powerforce Energy Solution" }],
+    meta: [
+      { title: "UPS Systems | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Authorized supplier of Online UPS, line-interactive UPS, and industrial backup systems from Schneider Electric, Vertiv, Eaton, Hitachi, Comtech, and Luminous across Gujarat & India.",
+      },
+    ],
   }),
   component: CategoryPage,
 });

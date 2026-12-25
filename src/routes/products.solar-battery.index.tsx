@@ -48,7 +48,14 @@ export const solarBatteryProducts: SolarBatteryProduct[] = [
 
 export const Route = createFileRoute("/products/solar-battery/")({
   head: () => ({
-    meta: [{ title: "Solar Batteries | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Solar Tubular Batteries | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Exide Solar Blitz and Solar Tubular C10 deep-cycle batteries engineered for solar hybrid and off-grid power systems.",
+      },
+    ],
   }),
   component: SolarBatteryPage,
 });
