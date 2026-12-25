@@ -143,7 +143,7 @@ export function BrandLogo() {
     <img
       src="/powerforce-logo.png"
       alt="Powerforce Energy Solution Pvt. Ltd."
-      className="h-[76px] w-auto object-contain"
+      className="h-12 w-auto object-contain xl:h-[76px]"
     />
   );
 }
@@ -224,15 +224,15 @@ export function Header() {
         visible ? "translate-y-0" : "-translate-y-full"
       }`}
     >
-      <div className="flex w-full items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
+      <div className="flex w-full items-center justify-between gap-2 px-4 py-3.5 sm:px-6 xl:gap-3">
         <Link
           to="/"
           aria-label="Powerforce Home"
-          className={`shrink-0 transition-all duration-300 sm:ml-14 ${
+          className={`shrink-0 transition-all duration-300 xl:ml-14 ${
             searchOpen ? "hidden sm:block" : ""
           } ${
             scrolled
-              ? "rounded-full bg-white/45 px-4 py-1.5 shadow-sm ring-1 ring-slate-900/10 backdrop-blur-lg"
+              ? "rounded-full bg-white/45 px-3 py-1 shadow-sm ring-1 ring-slate-900/10 backdrop-blur-lg xl:px-4 xl:py-1.5"
               : "bg-transparent px-0 py-1.5"
           }`}
         >
@@ -240,7 +240,7 @@ export function Header() {
         </Link>
 
         {/* Center pill nav with dot separators + dropdowns */}
-        <nav className="hidden items-center gap-3 rounded-full bg-white/95 px-7 py-3 text-[15px] font-medium text-slate-800 shadow-md ring-1 ring-slate-900/10 backdrop-blur-md lg:ml-auto lg:flex">
+        <nav className="hidden items-center gap-2 rounded-full bg-white/95 px-4 py-2 text-[13px] font-medium text-slate-800 shadow-md ring-1 ring-slate-900/10 backdrop-blur-md lg:ml-auto lg:flex xl:gap-3 xl:px-7 xl:py-3 xl:text-[15px]">
           {nav.map(([to, n], idx) => {
             const items = submenus[to];
             const isOpen = openMenu === to;
@@ -248,12 +248,15 @@ export function Header() {
             return (
               <div
                 key={to}
-                className="relative flex items-center gap-3"
+                className="relative flex items-center gap-2 xl:gap-3"
                 onMouseEnter={() => items && setOpenMenu(to)}
                 onMouseLeave={() => items && setOpenMenu(null)}
               >
                 {idx > 0 && (
-                  <span className="h-1.5 w-1.5 rounded-full bg-slate-300" aria-hidden="true" />
+                  <span
+                    className="hidden h-1.5 w-1.5 rounded-full bg-slate-300 xl:block"
+                    aria-hidden="true"
+                  />
                 )}
                 {items ? (
                   <div className="inline-flex items-center gap-0.5">
@@ -433,9 +436,9 @@ export function Header() {
           )}
           <Link
             to="/quote"
-            className="hidden items-center gap-2.5 rounded-full bg-white/95 py-2 pr-5 pl-2 text-[15px] font-semibold text-primary shadow-md ring-1 ring-primary/25 backdrop-blur-md sm:inline-flex"
+            className="hidden shrink-0 items-center gap-2 whitespace-nowrap rounded-full bg-white/95 py-1.5 pr-4 pl-1.5 text-[13px] font-semibold text-primary shadow-md ring-1 ring-primary/25 backdrop-blur-md sm:inline-flex xl:gap-2.5 xl:py-2 xl:pr-5 xl:pl-2 xl:text-[15px]"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary text-primary-foreground">
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary text-primary-foreground xl:h-8 xl:w-8">
               <ArrowRight className="h-4 w-4" />
             </span>
             <span>Get a Quote</span>
