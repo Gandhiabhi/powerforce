@@ -229,6 +229,8 @@ export function Header() {
           to="/"
           aria-label="Powerforce Home"
           className={`shrink-0 transition-all duration-300 sm:ml-14 ${
+            searchOpen ? "hidden sm:block" : ""
+          } ${
             scrolled
               ? "rounded-full bg-white/45 px-4 py-1.5 shadow-sm ring-1 ring-slate-900/10 backdrop-blur-lg"
               : "bg-transparent px-0 py-1.5"
@@ -358,9 +360,13 @@ export function Header() {
         </nav>
 
         {/* Right actions: expandable search + pill CTA */}
-        <div className="relative flex shrink-0 items-center gap-3">
+        <div
+          className={`relative flex items-center gap-2 sm:gap-3 ${
+            searchOpen ? "min-w-0 flex-1 justify-end sm:flex-initial" : "shrink-0"
+          }`}
+        >
           {searchOpen ? (
-            <div className="relative">
+            <div className="relative min-w-0 flex-1 sm:flex-initial">
               <form
                 onSubmit={(e) => {
                   e.preventDefault();
@@ -371,7 +377,7 @@ export function Header() {
                     setQuery("");
                   }
                 }}
-                className="flex items-center gap-2 rounded-full bg-white/95 px-4 py-3 shadow-md ring-1 ring-slate-900/10 backdrop-blur-md"
+                className="flex w-full items-center gap-2 rounded-full bg-white/95 px-4 py-3 shadow-md ring-1 ring-slate-900/10 backdrop-blur-md"
               >
                 <Search className="h-4.5 w-4.5 shrink-0 text-primary" />
                 <input
@@ -380,7 +386,7 @@ export function Header() {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="Search products..."
-                  className="w-28 bg-transparent text-[15px] leading-none text-slate-800 outline-none placeholder:text-slate-400 sm:w-44"
+                  className="min-w-0 flex-1 bg-transparent text-[15px] leading-none text-slate-800 outline-none placeholder:text-slate-400 sm:w-44 sm:flex-initial"
                 />
                 <button
                   type="button"
@@ -395,7 +401,7 @@ export function Header() {
                 </button>
               </form>
               {matches.length > 0 && (
-                <div className="absolute right-0 mt-2 max-h-80 w-72 max-w-[calc(100vw-2rem)] overflow-y-auto rounded-2xl border bg-white/95 py-1.5 shadow-lg backdrop-blur-md sm:w-80">
+                <div className="absolute left-0 right-0 mt-2 max-h-80 overflow-y-auto rounded-2xl border bg-white/95 py-1.5 shadow-lg backdrop-blur-md sm:left-auto sm:right-0 sm:w-80">
                   {matches.map((item) => (
                     <Link
                       key={item.to}
