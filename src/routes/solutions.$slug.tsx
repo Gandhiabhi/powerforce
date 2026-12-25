@@ -6,7 +6,15 @@ export const Route = createFileRoute("/solutions/$slug")({
   head: ({ params }) => {
     const match = solutions.find(([t]) => slugify(t) === params.slug);
     return {
-      meta: [{ title: `${match?.[0] ?? "Solution"} | Powerforce Energy Solution` }],
+      meta: [
+        { title: `${match?.[0] ?? "Solution"} | Powerforce Energy Solution` },
+        {
+          name: "description",
+          content:
+            match?.[1] ??
+            "Tailored UPS, battery, and voltage stabilization solutions by Powerforce Energy Solution Pvt. Ltd.",
+        },
+      ],
     };
   },
   component: SolutionDetailPage,
@@ -134,7 +142,7 @@ function SolutionDetailPage() {
             Discuss Your Requirement <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="lg:col-span-4">
+        <div className="lg:col-span-4 lg:sticky lg:top-28 lg:self-start">
           <DetailSidebar title="Discuss Your Setup" />
         </div>
       </div>

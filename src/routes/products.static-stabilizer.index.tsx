@@ -185,7 +185,14 @@ export const staticStabilizerProducts: StaticStabilizerProduct[] = [
 
 export const Route = createFileRoute("/products/static-stabilizer/")({
   head: () => ({
-    meta: [{ title: "Static Stabilizers | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Static Voltage Stabilizers | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "IGBT-based 1-phase and 3-phase static voltage stabilizers offering fast millisecond regulation for CNC, medical, and lab loads.",
+      },
+    ],
   }),
   component: StaticStabilizerPage,
 });

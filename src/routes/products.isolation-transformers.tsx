@@ -4,7 +4,14 @@ import { Page, productCategories, productImages, slugify, card } from "../compon
 
 export const Route = createFileRoute("/products/isolation-transformers")({
   head: () => ({
-    meta: [{ title: "Isolation Transformers | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Ultra Isolation Transformers | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Galvanic isolation and noise-free clean power transformers for CNC machines, medical imaging, and sensitive industrial loads.",
+      },
+    ],
   }),
   component: CategoryPage,
 });

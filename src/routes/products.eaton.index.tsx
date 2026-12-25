@@ -354,7 +354,14 @@ export const eatonProducts = [
 
 export const Route = createFileRoute("/products/eaton/")({
   head: () => ({
-    meta: [{ title: "Eaton UPS | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Eaton UPS | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Eaton 5P, 5S, 5SC, 9SX, 9PX, 9E-IN, DXRT, 93E, and 93PM enterprise & industrial UPS systems with installation and AMC support from Powerforce.",
+      },
+    ],
   }),
   component: EatonPage,
 });

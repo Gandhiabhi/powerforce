@@ -5,7 +5,15 @@ import { DetailSidebar, Page, card, company, dealers, slugify } from "../compone
 export const Route = createFileRoute("/dealers/$slug")({
   head: ({ params }) => {
     const title = dealers.find((d) => slugify(d) === params.slug) ?? "Regional Dealers";
-    return { meta: [{ title: `${title} | Powerforce Energy Solution` }] };
+    return {
+      meta: [
+        { title: `${title} | Powerforce Energy Solution` },
+        {
+          name: "description",
+          content: `Authorized Powerforce UPS, battery, and stabilizer dealer network and service support across ${title}.`,
+        },
+      ],
+    };
   },
   component: DealerDetailPage,
 });

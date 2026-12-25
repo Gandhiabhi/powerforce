@@ -5,7 +5,15 @@ import { DetailSidebar, Page, card, serviceImages, services, slugify } from "../
 export const Route = createFileRoute("/services/$slug")({
   head: ({ params }) => {
     const title = services.find((s) => slugify(s) === params.slug) ?? "Service Details";
-    return { meta: [{ title: `${title} | Powerforce Energy Solution` }] };
+    return {
+      meta: [
+        { title: `${title} | Powerforce Energy Solution` },
+        {
+          name: "description",
+          content: `${title} for UPS systems, batteries, and servo stabilizers by Powerforce Energy Solution Pvt. Ltd. across Ahmedabad, Gujarat & India.`,
+        },
+      ],
+    };
   },
   component: ServiceDetailPage,
 });
@@ -160,7 +168,7 @@ function ServiceDetailPage() {
             Schedule Service <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
-        <div className="lg:col-span-4">
+        <div className="lg:col-span-4 lg:sticky lg:top-28 lg:self-start">
           <DetailSidebar title="Book This Service" />
         </div>
       </div>

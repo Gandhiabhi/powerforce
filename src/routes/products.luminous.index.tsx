@@ -160,7 +160,14 @@ export const luminousProducts = [
 
 export const Route = createFileRoute("/products/luminous/")({
   head: () => ({
-    meta: [{ title: "Luminous UPS | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Luminous UPS | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Luminous online & commercial UPS systems (LB, LD, LDT, LDIN, and PRO series) supplied and serviced by Powerforce Energy Solution.",
+      },
+    ],
   }),
   component: LuminousPage,
 });

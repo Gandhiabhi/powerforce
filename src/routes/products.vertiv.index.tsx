@@ -395,7 +395,14 @@ export const vertivProducts = [
 
 export const Route = createFileRoute("/products/vertiv/")({
   head: () => ({
-    meta: [{ title: "Vertiv | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Vertiv Liebert UPS | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Vertiv Liebert online UPS systems including ITA2, GXT5, GXT MT+, EXM2, APM2, and EXL S1 for data centers, offices, and industrial plants across Gujarat.",
+      },
+    ],
   }),
   component: VertivPage,
 });

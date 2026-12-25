@@ -254,7 +254,14 @@ export { commonInverterFeatures };
 
 export const Route = createFileRoute("/products/inverter/")({
   head: () => ({
-    meta: [{ title: "Inverter Battery | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Inverter Batteries | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Exide InvaTubular, InvaMaster, InvaPlus, and InvaRed tall tubular inverter batteries for long backup and heavy power cuts.",
+      },
+    ],
   }),
   component: InverterPage,
 });

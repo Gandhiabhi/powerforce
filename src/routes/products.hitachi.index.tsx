@@ -344,7 +344,14 @@ export const hitachiProducts: HitachiProduct[] = [
 
 export const Route = createFileRoute("/products/hitachi/")({
   head: () => ({
-    meta: [{ title: "Hitachi Hi-Rel UPS | Powerforce Energy Solution" }],
+    meta: [
+      { title: "Hitachi Hi-Rel UPS | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Hitachi Hi-Rel industrial online UPS systems, i4/i6 series, itPower UPS, Stallion DC chargers, and DRUPS solutions supplied across Gujarat & India.",
+      },
+    ],
   }),
   component: HitachiPage,
 });

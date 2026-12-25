@@ -538,7 +538,14 @@ export const smfProducts: SmfProduct[] = [
 
 export const Route = createFileRoute("/products/smf/")({
   head: () => ({
-    meta: [{ title: "SMF Batteries | Powerforce Energy Solution" }],
+    meta: [
+      { title: "SMF VRLA Batteries | Powerforce Energy Solution" },
+      {
+        name: "description",
+        content:
+          "Exide Powersafe Plus, NXT+, EHP Top Terminal, and EHP Front Access SMF VRLA batteries for UPS and data center backup applications.",
+      },
+    ],
   }),
   component: SmfPage,
 });

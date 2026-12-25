@@ -380,7 +380,7 @@ export function Header() {
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                   placeholder="Search products..."
-                  className="w-32 bg-transparent text-[15px] leading-none text-slate-800 outline-none placeholder:text-slate-400 sm:w-44"
+                  className="w-28 bg-transparent text-[15px] leading-none text-slate-800 outline-none placeholder:text-slate-400 sm:w-44"
                 />
                 <button
                   type="button"
@@ -395,7 +395,7 @@ export function Header() {
                 </button>
               </form>
               {matches.length > 0 && (
-                <div className="absolute right-0 mt-2 max-h-80 w-72 overflow-y-auto rounded-2xl border bg-white/95 py-1.5 shadow-lg backdrop-blur-md sm:w-80">
+                <div className="absolute right-0 mt-2 max-h-80 w-72 max-w-[calc(100vw-2rem)] overflow-y-auto rounded-2xl border bg-white/95 py-1.5 shadow-lg backdrop-blur-md sm:w-80">
                   {matches.map((item) => (
                     <Link
                       key={item.to}

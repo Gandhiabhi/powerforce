@@ -6,6 +6,7 @@ export const Route = createFileRoute("/thank-you")({
   head: () => ({
     meta: [
       { title: "Thank You | Powerforce Energy Solution" },
+      { name: "robots", content: "noindex, nofollow" },
       {
         name: "description",
         content:
