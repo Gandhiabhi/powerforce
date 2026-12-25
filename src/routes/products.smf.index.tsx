@@ -560,12 +560,12 @@ function SmfPage() {
               className={`${card} group flex flex-col justify-between transition-all duration-300 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md`}
             >
               <div>
-                <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
+                <div className="mb-4 aspect-[4/3] w-full overflow-hidden rounded-xl bg-white p-2">
                   <img
                     src={img}
                     alt={item.name}
                     loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
                   />
                 </div>
                 <div className="flex items-center justify-between gap-2">

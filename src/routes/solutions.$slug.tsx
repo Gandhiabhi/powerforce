@@ -73,11 +73,11 @@ function SolutionDetailPage() {
       </div>
       <div className="grid gap-8 lg:grid-cols-12">
         <div className={`${card} space-y-6 lg:col-span-8`}>
-          <div className="h-72 w-full overflow-hidden rounded-xl bg-slate-50 md:h-80">
+          <div className="aspect-[4/3] w-full overflow-hidden rounded-xl bg-slate-50">
             <img
               src={solutionImages[slug] ?? "/solutions/home-office.jpg"}
               alt={title}
-              className="h-full w-full object-cover"
+              className="h-full w-full object-contain"
             />
           </div>
           <div>
